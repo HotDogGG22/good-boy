@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION on every release so phones pick up new code.
-const VERSION = 'gb-1.1.1';
+const VERSION = 'gb-1.2.0';
 const SHELL = [
   './',
   './index.html',
@@ -9,6 +9,10 @@ const SHELL = [
   './js/session.js',
   './js/stats.js',
   './js/store.js',
+  './js/cloud.js',
+  './js/config.js',
+  './js/sync.js',
+  './js/social.js',
   './manifest.webmanifest',
   './icons/logo.svg',
   './icons/apple-touch-icon.png',

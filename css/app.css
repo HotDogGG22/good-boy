@@ -275,7 +275,7 @@ details.table td, details.table th { text-align: left; padding: 4px 0; border-bo
 .seg button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
 .stepper { display: inline-flex; align-items: center; gap: 10px; }
 .stepper b { min-width: 28px; text-align: center; font-size: 18px; }
-input[type="text"], textarea, select {
+input[type="text"], input[type="email"], input[type="password"], textarea, select {
   width: 100%; border: 1px solid var(--line); background: var(--surface);
   border-radius: 14px; padding: 12px 14px; font-size: 17px;
 }
@@ -356,6 +356,47 @@ input[type="range"] { width: 140px; accent-color: var(--accent); }
 }
 .banner { display: flex; gap: 12px; align-items: flex-start; }
 .banner .e { font-size: 26px; line-height: 1; }
+
+/* Friends, accounts and challenges */
+.hero-emoji { font-size: 44px; letter-spacing: 4px; margin: 4px 0 10px; }
+.field { display: grid; gap: 6px; margin-top: 12px; font-size: 14px; font-weight: 700; color: var(--text-2); }
+.field input { font-weight: 400; color: var(--text); }
+.field-label { font-size: 14px; font-weight: 700; color: var(--text-2); margin: 16px 0 8px; }
+.form-error { margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: var(--bad-bg); color: var(--bad); font-weight: 600; font-size: 15px; }
+form .btn.primary { margin-top: 16px; }
+.emoji-pick { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; margin-top: 12px; }
+.emoji { border: 2px solid transparent; background: var(--surface-2); border-radius: 12px; font-size: 22px; aspect-ratio: 1; padding: 0; }
+.emoji[aria-pressed="true"] { border-color: var(--accent); background: var(--surface); }
+.avatar { width: 48px; height: 48px; flex: none; border-radius: 50%; background: var(--surface-2); display: grid; place-items: center; font-size: 28px; line-height: 1; }
+.avatar.sm { width: 38px; height: 38px; font-size: 22px; }
+.avatar.xl { width: 84px; height: 84px; font-size: 50px; margin: 0 auto; }
+.code-box { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 12px 14px; border-radius: 16px; background: var(--grad-soft); }
+.code { font-size: 26px; font-weight: 800; letter-spacing: .12em; font-variant-numeric: tabular-nums; }
+.add-friend { display: flex; gap: 10px; align-items: center; padding: 12px; }
+.add-friend input { flex: 1; min-width: 0; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+.add-friend input::placeholder { text-transform: none; letter-spacing: normal; font-weight: 400; }
+.section-row { margin: 22px 4px 8px; }
+.section-row .section-title { margin: 0; }
+.item.me { background: var(--surface-2); }
+.lb .rank { width: 30px; flex: none; text-align: center; font-size: 22px; }
+.lb .num { font-size: 15px; font-weight: 800; color: var(--text-2); }
+.pts { display: grid; text-align: right; line-height: 1.1; }
+.pts b { font-size: 20px; }
+.pts span { font-size: 12px; color: var(--text-2); }
+.chev { color: var(--text-3); font-weight: 700; font-size: 15px; }
+.challenge .ch-row { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+.progress.thin { height: 8px; margin-top: 4px; flex: none; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.choice { display: flex; align-items: center; gap: 8px; border: 2px solid var(--line); background: var(--surface); border-radius: 14px; padding: 12px; text-align: left; font-size: 16px; }
+.choice[aria-pressed="true"] { border-color: var(--accent); background: var(--surface-2); }
+.check { width: 24px; height: 24px; flex: none; accent-color: var(--accent); }
+label.item { cursor: pointer; }
+.news { box-shadow: 0 0 0 2px var(--accent), var(--shadow); }
+.word .from { font-size: 15px; color: var(--text-2); background: var(--surface-2); border-radius: 12px; padding: 8px 12px; }
+.sentence-item { display: grid; gap: 6px; }
+.sentence-item .fb { background: var(--good-bg); border-radius: 12px; padding: 8px 12px; font-size: 15px; white-space: pre-line; }
+.sentence-item .fb.new { box-shadow: 0 0 0 2px var(--good); }
+.btn.danger { color: var(--bad); }
 
 @keyframes up { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }

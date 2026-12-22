@@ -7,7 +7,7 @@ export const DEFAULT_SETTINGS = {
   zh: 'tap',
   autoSpeak: true,
   modes: { flashcard: true, mcq: true, typing: true, listen: true, cloze: true, sentence: true, reverse: true },
-  decks: { daily: true, academic: true, speaking: true, finance: true, politics: true, scythe: true },
+  decks: { personal: true, friends: true, daily: true, academic: true, speaking: true, finance: true, politics: true, scythe: true },
   accent: 'en-AU',
   rate: 0.95,
   theme: 'auto',
@@ -21,7 +21,8 @@ function fresh() {
     settings: JSON.parse(JSON.stringify(DEFAULT_SETTINGS)),
     sentences: [],
     inbox: [],
-    meta: { created: Date.now(), bestStreak: 0, lastAdjustDay: 0, lastOpenDay: 0, wordsVersion: '' },
+    extra: {},
+    meta: { created: Date.now(), bestStreak: 0, lastAdjustDay: 0, lastOpenDay: 0, wordsVersion: '', coach: false },
   };
 }
 
@@ -34,10 +35,16 @@ export function hydrate(data) {
     ...data,
     cards: data.cards || {},
     logs: data.logs || {},
-    sentences: data.sentences || [],
-    inbox: data.inbox || [],
+    sentences: Array.isArray(data.sentences) ? data.sentences : [],
+    inbox: Array.isArray(data.inbox) ? data.inbox : [],
+    extra: data.extra && typeof data.extra === 'object' ? data.extra : {},
     settings: { ...base.settings, ...s, modes: { ...base.settings.modes, ...s.modes }, decks: { ...base.settings.decks, ...s.decks } },
-    meta: { ...base.meta, ...data.meta },
+    meta: {
+      ...base.meta,
+      ...data.meta,
+      // Progress saved before accounts existed came from the owner's own phone, coached by Claude.
+      coach: data.meta?.coach ?? (Object.keys(data.cards || {}).length > 0 || (data.sentences || []).length > 0),
+    },
   };
 }
 

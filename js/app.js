@@ -2,14 +2,22 @@ import { dayNumber, newCard, schedule, preview, markKnown, formatIvl, MASTERED_I
 import { MODES, MODE_LABELS, Session, chooseMode, checkAnswer, distractors, pickNew, shuffle, termRegex } from './session.js';
 import { emptyLog, streak, accuracy, activity, forecast, counts, weakest, adaptNewPerDay } from './stats.js';
 import { load, save, hydrate, reset as resetStore } from './store.js';
+import * as cloud from './cloud.js';
+import { isoDay, newId, mergeState } from './sync.js';
+import { EMOJIS, GOALS, weekStart, addDays, liveStreak, leaderboard, standings, sanitizeWord, inviteText } from './social.js';
 
-const APP_VERSION = '1.1.1';
-const DECKS = { daily: 'Daily life', academic: 'Academic', speaking: 'Speaking', finance: 'Finance', politics: 'Politics', scythe: 'Scythe' };
+const APP_VERSION = '1.2.0';
+const DECKS = {
+  personal: 'Just for you', friends: 'From friends',
+  daily: 'Daily life', academic: 'Academic', speaking: 'Speaking', finance: 'Finance', politics: 'Politics', scythe: 'Scythe',
+};
+const INVITE_KEY = 'goodboy.invite';
 const PRAISE = ['Good boy! 🐶', 'Pawsome!', 'Nailed it!', 'Woof, correct!', 'Smart pup!', 'Yes! 🎉'];
 const OOPS = ['Ruff… not quite', 'Not this time', 'Oops!'];
 const ACCENTS = { 'en-AU': '🇦🇺 AU', 'en-GB': '🇬🇧 UK', 'en-US': '🇺🇸 US' };
 
 let state = load();
+let baseWords = [];
 let words = [];
 let byId = new Map();
 let wordsLoaded = false;
@@ -104,8 +112,14 @@ const speakBtn = (text, label = '🔊') => `<button class="btn icon speak" data-
 
 // ---------- words ----------
 
+// The shared word list, plus words just for this person (from Claude or friends) first in line.
 function setWords(data) {
-  words = (data?.words || []).filter(w => w && w.id && w.term && w.def);
+  if (data?.words) baseWords = data.words.filter(w => w && w.id && w.term && w.def);
+  const baseIds = new Set(baseWords.map(w => w.id));
+  const extra = Object.values(state.extra || {})
+    .filter(w => w && w.id && w.term && w.def && !baseIds.has(w.id))
+    .sort((a, b) => (a.at || 0) - (b.at || 0));
+  words = [...extra, ...baseWords];
   byId = new Map(words.map(w => [w.id, w]));
   wordsLoaded = words.length > 0;
   if (data?.version) state.meta.wordsVersion = data.version;
@@ -201,6 +215,7 @@ function wordHTML(w, { term = true } = {}) {
       ${w.formality ? `<span class="formality ${esc(w.formality)}">${esc(w.formality)}</span>` : ''}
       ${deck ? `<span class="tag">${esc(DECKS[deck] || deck)}</span>` : ''}
     </div>
+    ${w.from ? `<p class="from">${esc(w.fromEmoji || '🐾')} Sent by ${esc(w.from)}${w.fromNote ? `: “${esc(w.fromNote)}”` : ''}</p>` : ''}
     <p class="def">${esc(w.def)}</p>
     ${zhHTML(w)}
     ${ex ? `<ul>${ex}</ul>` : ''}
@@ -216,9 +231,13 @@ function render() {
   document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-current', b.dataset.tab === tab ? 'page' : 'false'));
   if (tab === 'today') view.innerHTML = renderToday();
   else if (tab === 'words') view.innerHTML = renderWords();
+  else if (tab === 'friends') view.innerHTML = renderFriends();
   else if (tab === 'stats') view.innerHTML = renderStats();
   else view.innerHTML = renderSettings();
 }
+
+// Decks that actually have words, so empty personal/friends decks stay out of the way.
+const decksInUse = () => Object.entries(DECKS).filter(([k]) => words.some(w => w.tags?.[0] === k));
 
 function ring(pct) {
   const r = 46, c = 2 * Math.PI * r;
@@ -238,8 +257,13 @@ function renderToday() {
   const t = today();
   const st = streak(state.logs, t);
   const p = todayProgress();
-  const pendingSentences = state.sentences.filter(s => !s.sent).length;
-  const pendingWords = state.inbox.filter(s => !s.sent).length;
+  const coach = state.meta.coach;
+  const viaCloud = coach && signedIn();
+  const pendingSentences = coach && !viaCloud ? state.sentences.filter(s => !s.sent && !s.synced).length : 0;
+  const pendingWords = coach && !viaCloud ? state.inbox.filter(s => !s.sent && !s.synced).length : 0;
+  const unread = viaCloud ? state.sentences.filter(s => s.feedback && !s.seen).length : 0;
+  const waiting = viaCloud ? state.sentences.filter(s => s.synced && !s.feedback).length : 0;
+  const requested = viaCloud ? state.inbox.filter(r => r.synced && !r.done).length : 0;
   const learnedToday = Object.values(state.cards).filter(c => c.seen === t && c.status !== 'known' && byId.has(c.id));
 
   let action;
@@ -294,6 +318,22 @@ function renderToday() {
     <span style="font-size:26px">📥</span>
     <div class="grow"><b>${pendingWords} word${pendingWords > 1 ? 's' : ''} waiting for Claude</b><p class="small muted">Send them to me and I’ll add full cards.</p></div>
     <button class="btn small" data-act="inbox">View</button>
+  </section>` : ''}
+  ${unread ? `
+  <section class="card row news">
+    <span style="font-size:26px">✍️</span>
+    <div class="grow"><b>Claude checked ${unread} sentence${unread > 1 ? 's' : ''}</b><p class="small muted">Tap to read the feedback.</p></div>
+    <button class="btn small" data-act="sentences">Read</button>
+  </section>` : waiting ? `
+  <section class="card row">
+    <span style="font-size:26px">⏳</span>
+    <div class="grow"><b>${waiting} sentence${waiting > 1 ? 's' : ''} with Claude</b><p class="small muted">Feedback arrives on Telegram and here.</p></div>
+    <button class="btn small" data-act="sentences">View</button>
+  </section>` : ''}
+  ${requested ? `
+  <section class="card row">
+    <span style="font-size:26px">📥</span>
+    <div class="grow"><b>${requested} word${requested > 1 ? 's' : ''} with Claude</b><p class="small muted">Full cards will appear in your new words.</p></div>
   </section>` : ''}`;
 }
 
@@ -323,13 +363,13 @@ function wordListHTML() {
 function renderWords() {
   const filters = [['all', 'All'], ['learning', 'Learning'], ['mastered', 'Mastered'], ['known', 'Known'], ['new', 'Not started']];
   return `
-  <header class="top"><h1>Words</h1><div class="spacer"></div><button class="btn small" data-act="add-word">＋ Add a word</button></header>
+  <header class="top"><h1>Words</h1><div class="spacer"></div>${state.meta.coach ? '<button class="btn small" data-act="add-word">＋ Add a word</button>' : ''}</header>
   <input class="search" type="search" placeholder="Search ${words.length} words and phrases" value="${esc(libQuery)}" data-input="lib-search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
   <div class="chips">${filters.map(([k, l]) => `<button class="chip" aria-pressed="${libFilter === k}" data-filter="${k}">${l}</button>`).join('')}</div>
-  <div class="chips">${[['all', 'All decks'], ...Object.entries(DECKS)].map(([k, l]) => `<button class="chip" aria-pressed="${libDeck === k}" data-deck="${k}">${l}</button>`).join('')}</div>
+  <div class="chips">${[['all', 'All decks'], ...decksInUse()].map(([k, l]) => `<button class="chip" aria-pressed="${libDeck === k}" data-deck="${k}">${l}</button>`).join('')}</div>
   <div class="legend"><span><i class="dot learning"></i>Learning</span><span><i class="dot mastered"></i>Mastered</span><span><i class="dot known"></i>Already known</span><span><i class="dot"></i>Not started</span></div>
   <div class="list" data-list>${wordListHTML()}</div>
-  <p class="small muted center" style="margin-top:14px">💬 Send me words on Telegram any time. I’ll add them here quietly.</p>`;
+  ${state.meta.coach ? '<p class="small muted center" style="margin-top:14px">💬 Send me words on Telegram any time. I’ll add them here quietly.</p>' : ''}`;
 }
 
 // Single-series bar chart: thin bars with rounded data-ends, selective labels, tap for values.
@@ -437,14 +477,15 @@ function renderSettings() {
   <h2 class="section-title">Practice modes</h2>
   <section class="card">${MODES.map(m => sw(`mode:${m}`, s.modes[m], MODE_LABELS[m])).join('')}</section>
   <h2 class="section-title">Decks for new words</h2>
-  <section class="card">${Object.entries(DECKS).map(([k, l]) => sw(`deck:${k}`, s.decks[k] !== false, l)).join('')}</section>
+  <section class="card">${decksInUse().map(([k, l]) => sw(`deck:${k}`, s.decks[k] !== false, l)).join('')}</section>
   <h2 class="section-title">Appearance</h2>
   <section class="card"><div class="setting"><div class="l">Theme</div>${seg('theme', s.theme, { auto: 'Auto', light: 'Light', dark: 'Dark' })}</div></section>
-  <h2 class="section-title">Reminders & sync</h2>
+  ${cloud.enabled ? `<h2 class="section-title">Account</h2>
+  <section class="card">${accountHTML()}</section>` : ''}
+  <h2 class="section-title">Reminders</h2>
   <section class="card">
-    <div class="setting"><div class="l"><div>Telegram reminder</div><div class="h">Claude messages you at 2:00 pm daily</div></div><span class="tag">On</span></div>
-    <div class="setting"><div class="l"><div>iPhone notifications</div><div class="h">Coming in the next update</div></div><span class="tag">Soon</span></div>
-    <div class="setting"><div class="l"><div>Cloud sync</div><div class="h">Coming soon. For now, progress lives on this phone, so export a backup now and then.</div></div><span class="tag">Soon</span></div>
+    ${state.meta.coach ? '<div class="setting"><div class="l"><div>Telegram reminder</div><div class="h">Claude messages you at 2:00 pm daily</div></div><span class="tag">On</span></div>' : ''}
+    <div class="setting"><div class="l"><div>iPhone notifications</div><div class="h">Coming in a later update</div></div><span class="tag">Soon</span></div>
   </section>
   <h2 class="section-title">Backup</h2>
   <section class="card">
@@ -482,13 +523,15 @@ function showWord(id) {
   else if (c.status === 'known') status = 'Marked as already known';
   else status = `${c.ivl >= MASTERED_IVL ? 'Mastered' : 'Learning'} · next review ${c.due <= t ? 'today' : 'in ' + formatIvl(c.due - t)}${c.lapses ? ` · forgotten ${c.lapses}×` : ''}`;
   const queued = (state.meta.priority || []).includes(id);
+  const canSend = signedIn() && social.friendIds.length > 0;
   openSheet(`${wordHTML(w)}
     <p class="small muted" style="margin:14px 0">${esc(status)}</p>
     <div class="btn-row">
       ${!c ? `<button class="btn small" data-act="learn-next" data-id="${esc(id)}" ${queued ? 'disabled' : ''}>${queued ? 'Queued next' : 'Learn this next'}</button>` : ''}
       ${c && c.status !== 'known' ? `<button class="btn small" data-act="mark-known" data-id="${esc(id)}">I know this</button>` : ''}
       ${c ? `<button class="btn small" data-act="reset-word" data-id="${esc(id)}">Reset</button>` : ''}
-    </div>`);
+    </div>
+    ${canSend ? `<button class="btn block" data-act="send-word" data-id="${esc(id)}" style="margin-top:10px">🐶 Send to a friend</button>` : ''}`);
 }
 
 function sentencesText(list) {
@@ -496,6 +539,18 @@ function sentencesText(list) {
 }
 
 function showSentences() {
+  if (signedIn() && state.meta.coach) {
+    const recent = state.sentences.filter(s => s.synced || s.feedback).slice(-30).reverse();
+    openSheet(`<h2>Your sentences</h2>
+      ${recent.length ? `<div class="list">${recent.map(s => `<div class="item sentence-item">
+        <div class="t">${esc(s.term)}</div><div>${esc(s.text)}</div>
+        ${s.feedback ? `<div class="fb${s.seen ? '' : ' new'}"><b>Claude:</b> ${esc(s.feedback)}</div>` : '<div class="small muted">⏳ Waiting for Claude (needs the PC to be on)</div>'}
+      </div>`).join('')}</div>` : '<p class="muted">No sentences yet. You’ll write some during practice. ✍️</p>'}`);
+    let changed = false;
+    for (const s of state.sentences) if (s.feedback && !s.seen) { s.seen = true; changed = true; }
+    if (changed) { persist(); if (tab === 'today' && !session) render(); }
+    return;
+  }
   const list = state.sentences.filter(s => !s.sent);
   openSheet(`<h2>Sentences for Claude</h2>
     ${list.length ? `<div class="list" style="margin-bottom:14px">${list.map(s => `<div class="item" style="display:block"><div class="t">${esc(s.term)}</div><div>${esc(s.text)}</div></div>`).join('')}</div>
@@ -512,7 +567,9 @@ function showInbox() {
 
 function showAddWord() {
   openSheet(`<h2>Add a word</h2>
-    <p class="small muted" style="margin-bottom:12px">Saw a word you want to learn? Save it here and send it to me. I’ll add a full card with meaning, Chinese, examples and audio.</p>
+    <p class="small muted" style="margin-bottom:12px">${signedIn()
+      ? 'Saw a word you want to learn? Send it to Claude and a full card (meaning, Chinese, examples, audio) appears in your new words, usually within a few minutes while the PC is on.'
+      : 'Saw a word you want to learn? Save it here and send it to me. I’ll add a full card with meaning, Chinese, examples and audio.'}</p>
     <input type="text" data-input="add-term" placeholder="Word or phrase" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next">
     <textarea data-input="add-context" placeholder="Where did you see it? (optional, e.g. the sentence from Scythe)" style="margin-top:10px"></textarea>
     <button class="btn primary block" data-act="save-word" style="margin-top:12px">Save</button>`);
@@ -742,18 +799,23 @@ const RENDER = {
       <div class="head row"><div class="big-term grow" style="text-align:left;margin:8px 0">${esc(w.term)}</div>${speakBtn(w.term)}</div>
       <p class="prompt-def">${esc(w.def)}</p>
       ${zhHTML(w)}
-      <textarea class="answer" data-input="sentence" placeholder="Write a sentence about your life, uni, the news…" style="margin-top:12px;font-size:18px"></textarea>
+      <textarea class="answer" data-input="sentence" maxlength="500" placeholder="Write a sentence about your life, uni, the news…" style="margin-top:12px;font-size:18px"></textarea>
       <div class="btn-row" style="margin-top:12px"><button class="btn" data-act="sentence-skip">Skip</button><button class="btn primary" data-act="sentence-save">Save</button></div>
       <div data-reveal hidden style="margin-top:18px"></div>`;
     sFoot().innerHTML = '';
     session.onSentence = text => {
-      state.sentences.push({ id: w.id, term: w.term, text, day: today(), sent: false });
+      state.sentences.push({ cid: newId(), id: w.id, term: w.term, text, day: today(), sent: false, synced: false });
       persist();
+      const viaCloud = signedIn() && state.meta.coach;
+      const message = viaCloud ? 'Sent to Claude. Feedback comes on Telegram (and here) in a minute or two while the PC is on. Meanwhile, compare with these examples:'
+        : state.meta.coach ? 'I’ll check it when you send it to me on Telegram. Compare with these examples:'
+        : 'Compare with these examples:';
       const reveal = $('[data-reveal]', layer);
       reveal.hidden = false;
-      reveal.innerHTML = `<div class="feedback right"><div class="h">Saved! ✍️</div><div class="a">I’ll check it when you send it to me on Telegram. Compare with these examples:</div></div>
+      reveal.innerHTML = `<div class="feedback right"><div class="h">Saved! ✍️</div><div class="a">${message}</div></div>
         <ul style="padding-left:20px;display:grid;gap:6px">${(w.examples || []).map(e => `<li>${highlight(e, w.term)}</li>`).join('')}</ul>`;
       sFoot().innerHTML = gradeButtons(card);
+      if (viaCloud) pushQueue().then(sent => sent && pollReplies()).catch(() => {});
     };
   },
 };
@@ -879,6 +941,7 @@ function closeSession() {
   document.body.style.overflow = '';
   if (reloadPending) { location.reload(); return; }
   render();
+  if (signedIn()) sync();
 }
 
 function paws() {
@@ -889,6 +952,694 @@ function paws() {
     `<span style="left:${Math.random() * 100}%;animation-duration:${2 + Math.random() * 2}s;animation-delay:${Math.random() * 0.6}s">${pick(['🐾', '🐾', '🦴', '✨'])}</span>`).join('');
   document.body.appendChild(el);
   setTimeout(() => el.remove(), 5000);
+}
+
+// ---------- cloud sync ----------
+
+const signedIn = () => Boolean(cloud.currentUser());
+const uid = () => cloud.currentUser()?.id;
+const todayIso = () => isoDay(today());
+const isoToDay = iso => Math.round(Date.parse(`${iso}T00:00:00Z`) / 86400000);
+const appUrl = () => new URL('.', location.href).href;
+const emptySocial = () => ({ me: null, people: [], friendIds: [], daily: [], challenges: [], members: [], loadedAt: 0, loading: null, error: '' });
+
+let syncing = null;
+let syncAgain = false;
+let lastSync = 0;
+let pollTimer = null;
+let pollUntil = 0;
+let social = emptySocial();
+const draft = { emoji: '🐶', goal: 'new_words:30', days: 7, friends: new Set() };
+
+// Re-render after background work, unless the person is studying or typing.
+function safeRender() {
+  if (session) return;
+  const a = document.activeElement;
+  if (a && view.contains(a) && /^(INPUT|TEXTAREA)$/.test(a.tagName)) return;
+  render();
+}
+
+function profileStats() {
+  const t = today();
+  const st = streak(state.logs, t);
+  const n = counts(state.cards);
+  return {
+    streak: st,
+    streak_day: st ? isoDay(state.logs[t]?.met ? t : t - 1) : null,
+    best_streak: Math.max(st, state.meta.bestStreak || 0),
+    learned: n.learning + n.mastered,
+    mastered: n.mastered,
+  };
+}
+
+// This phone's daily counts in the shape friends see (cards = new words + reviews, as in Stats).
+function localDaily(id, from = today() - 13) {
+  const rows = [];
+  for (let d = from; d <= today(); d++) {
+    const l = state.logs[d];
+    if (!l || !(l.new || l.reviews || l.met)) continue;
+    rows.push({ user_id: id, day: isoDay(d), new_words: Math.min(1000, l.new || 0), cards: Math.min(20000, (l.new || 0) + (l.reviews || 0)), goal_met: Boolean(l.met) });
+  }
+  return rows;
+}
+
+// Sends new sentences and word requests to Claude (only for the account Claude coaches).
+async function pushQueue() {
+  if (!signedIn() || !state.meta.coach) return false;
+  const id = uid();
+  let sent = false;
+  for (const s of state.sentences) if (!s.cid && !s.sent) s.cid = newId();
+  for (const r of state.inbox) if (!r.cid && !r.sent) r.cid = newId();
+  const sentences = state.sentences.filter(s => s.cid && !s.synced && !s.sent);
+  if (sentences.length) {
+    await cloud.db.insert('sentences', sentences.map(s => ({
+      user_id: id, client_id: s.cid, word_id: String(s.id).slice(0, 120), term: String(s.term).slice(0, 120), text: String(s.text).slice(0, 500),
+    })), { onConflict: 'user_id,client_id', ignore: true });
+    sentences.forEach(s => { s.synced = true; });
+    sent = true;
+  }
+  const requests = state.inbox.filter(r => r.cid && !r.synced && !r.sent);
+  if (requests.length) {
+    await cloud.db.insert('word_requests', requests.map(r => ({
+      user_id: id, client_id: r.cid, term: String(r.term).slice(0, 80), context: String(r.context || '').slice(0, 500) || null,
+    })), { onConflict: 'user_id,client_id', ignore: true });
+    requests.forEach(r => { r.synced = true; });
+    sent = true;
+  }
+  if (sent) persist();
+  return sent;
+}
+
+// Claude's feedback on sentences, and word requests Claude has turned into cards.
+async function pullReplies() {
+  const news = [];
+  const since = (key, col) => (state.meta[key] ? `&${col}=gt.${encodeURIComponent(state.meta[key])}` : '');
+  const checked = await cloud.db.select('sentences', `select=client_id,feedback,checked_at&status=eq.checked&order=checked_at.asc&limit=50${since('feedbackAt', 'checked_at')}`);
+  for (const r of checked || []) {
+    const s = state.sentences.find(x => x.cid === r.client_id);
+    if (s && !s.feedback && r.feedback) {
+      Object.assign(s, { feedback: String(r.feedback).slice(0, 2000), checkedAt: r.checked_at, seen: false });
+      news.push('sentence');
+    }
+    state.meta.feedbackAt = r.checked_at;
+  }
+  const done = await cloud.db.select('word_requests', `select=client_id,reply,done_at&status=eq.done&order=done_at.asc&limit=50${since('requestsAt', 'done_at')}`);
+  for (const r of done || []) {
+    const item = state.inbox.find(x => x.cid === r.client_id);
+    if (item && !item.done) {
+      Object.assign(item, { done: true, reply: String(r.reply || '').slice(0, 500), doneAt: r.done_at });
+      news.push('word');
+    }
+    state.meta.requestsAt = r.done_at;
+  }
+  return news;
+}
+
+// Adds a word from Claude or a friend. Words already in the shared list just move to the front.
+function addExtra(word, src, more = {}) {
+  let w = word;
+  const base = byId.get(w.id);
+  if (base && !state.extra[w.id]) {
+    if (base.term.toLowerCase() === w.term.toLowerCase()) {
+      if (!state.cards[w.id]) state.meta.priority = [w.id, ...(state.meta.priority || []).filter(id => id !== w.id)];
+      return;
+    }
+    w = { ...w, id: `${w.id}-${src}-${Date.now().toString(36)}` };
+  }
+  const deck = src === 'personal' ? 'personal' : 'friends';
+  state.extra[w.id] = { ...w, ...more, tags: [deck, ...(w.tags || []).filter(t => t !== 'personal' && t !== 'friends')], src, at: Date.now() };
+}
+
+async function peopleById(ids) {
+  const map = new Map(social.people.map(p => [p.id, p]));
+  const missing = [...new Set(ids)].filter(id => !map.has(id));
+  if (missing.length) {
+    const rows = await cloud.db.select('profiles', `select=id,name,emoji&id=in.(${missing.join(',')})`).catch(() => []);
+    for (const p of rows || []) map.set(p.id, p);
+  }
+  return map;
+}
+
+async function pullWords() {
+  const added = [];
+  const personal = await cloud.db.select('personal_words', `select=id,word&id=gt.${Number(state.meta.personalMax) || 0}&order=id.asc&limit=100`);
+  for (const r of personal || []) {
+    state.meta.personalMax = Math.max(Number(state.meta.personalMax) || 0, Number(r.id));
+    const w = sanitizeWord(r.word);
+    if (!w) continue;
+    addExtra(w, 'personal');
+    added.push({ term: w.term });
+  }
+  const shared = await cloud.db.select('shared_words', `select=id,word,note,from_user&to_user=eq.${uid()}&received=is.false&order=id.asc&limit=20`);
+  if (shared?.length) {
+    const senders = await peopleById(shared.map(r => r.from_user));
+    for (const r of shared) {
+      const w = sanitizeWord(r.word);
+      if (!w) continue;
+      const p = senders.get(r.from_user) || { name: 'A friend', emoji: '🐾' };
+      addExtra(w, 'friend', { from: String(p.name).slice(0, 30), fromEmoji: String(p.emoji || '🐾').slice(0, 8), fromNote: typeof r.note === 'string' ? r.note.slice(0, 200) : '' });
+      added.push({ term: w.term, from: p });
+    }
+    await cloud.db.update('shared_words', `id=in.(${shared.map(r => Number(r.id)).join(',')})`, { received: true });
+  }
+  if (added.length) setWords();
+  return added;
+}
+
+function notifyNews(replies, added) {
+  const fromFriend = added.find(a => a.from);
+  const fromClaude = added.filter(a => !a.from);
+  const sentences = replies.filter(r => r === 'sentence').length;
+  if (fromFriend) toast(`${fromFriend.from.emoji || '🐾'} ${fromFriend.from.name} sent you “${fromFriend.term}”`);
+  else if (sentences) toast(`✍️ Claude checked ${sentences > 1 ? `${sentences} sentences` : 'your sentence'}`);
+  else if (fromClaude.length) toast(`📚 New from Claude: “${fromClaude[0].term}”${fromClaude.length > 1 ? ` and ${fromClaude.length - 1} more` : ''}`);
+  else if (replies.includes('word')) toast('📚 Claude added your word');
+}
+
+// Backs up progress, shares today's counts with friends, and collects anything new.
+// Returns true when everything went through.
+function sync({ quiet = true } = {}) {
+  if (!signedIn()) return Promise.resolve(false);
+  if (syncing) {
+    syncAgain = true;
+    return syncing;
+  }
+  syncing = (async () => {
+    const id = uid();
+    let changed = false;
+    try {
+      if (!session) {
+        const rows = await cloud.db.select('progress', `select=data&user_id=eq.${id}`);
+        const remote = rows?.[0]?.data;
+        if (remote?.meta?.syncRev && remote.meta.syncRev !== state.meta.syncRev) {
+          state = hydrate(mergeState(state, remote));
+          setWords();
+          changed = true;
+        }
+      }
+      state.meta.uid = id;
+      const me = (await cloud.db.select('profiles', `select=*&id=eq.${id}`))?.[0];
+      if (me) {
+        social.me = { ...social.me, ...me };
+        if (me.coached && !state.meta.coach) { state.meta.coach = true; changed = true; }
+        await cloud.db.update('profiles', `id=eq.${id}`, profileStats());
+        const rows = localDaily(id);
+        if (rows.length) await cloud.db.insert('daily', rows, { onConflict: 'user_id,day', merge: true });
+      }
+      await pushQueue();
+      const replies = state.meta.coach ? await pullReplies() : [];
+      const added = await pullWords();
+      // Back up last, so the cloud copy includes everything collected above.
+      state.meta.syncRev = newId();
+      persist();
+      await cloud.db.insert('progress', [{ user_id: id, data: state, updated_at: new Date().toISOString() }], { onConflict: 'user_id', merge: true });
+      state.meta.syncedAt = Date.now();
+      lastSync = Date.now();
+      persist();
+      notifyNews(replies, added);
+      if (changed || replies.length || added.length || tab === 'settings') safeRender();
+      return true;
+    } catch (e) {
+      if (!quiet) toast(e.message);
+      if (!signedIn()) safeRender();
+      return false;
+    }
+  })().finally(() => {
+    syncing = null;
+    if (syncAgain) {
+      syncAgain = false;
+      sync();
+    }
+  });
+  return syncing;
+}
+
+// After sending something to Claude, check for the reply every 20 seconds for a few minutes.
+function pollReplies() {
+  pollUntil = Date.now() + 6 * 60 * 1000;
+  if (pollTimer) return;
+  pollTimer = setInterval(async () => {
+    if (Date.now() > pollUntil || !signedIn()) {
+      clearInterval(pollTimer);
+      pollTimer = null;
+      return;
+    }
+    if (document.hidden) return;
+    try {
+      const replies = await pullReplies();
+      const added = replies.includes('word') ? await pullWords() : [];
+      if (replies.length || added.length) {
+        persist();
+        notifyNews(replies, added);
+        safeRender();
+      }
+    } catch {}
+  }, 20000);
+}
+
+// ---------- friends ----------
+
+function loadSocial(force = false) {
+  if (!signedIn()) return Promise.resolve();
+  if (social.loading) return social.loading;
+  if (!force && social.loadedAt && Date.now() - social.loadedAt < 30000) return Promise.resolve();
+  social.loading = (async () => {
+    try {
+      const id = uid();
+      const [people, friends, challenges] = await Promise.all([
+        cloud.db.select('profiles', 'select=id,name,emoji,invite_code,coached,streak,streak_day,best_streak,learned,mastered'),
+        cloud.db.select('friendships', 'select=friend_id&order=created_at.asc'),
+        cloud.db.select('challenges', 'select=id,title,metric,target,starts_on,ends_on&order=id.desc&limit=20'),
+      ]);
+      const from = [weekStart(todayIso()), ...challenges.map(c => c.starts_on)].sort()[0];
+      const [members, daily] = await Promise.all([
+        challenges.length ? cloud.db.select('challenge_members', `select=challenge_id,user_id&challenge_id=in.(${challenges.map(c => Number(c.id)).join(',')})`) : [],
+        cloud.db.select('daily', `select=user_id,day,new_words,cards,goal_met&day=gte.${from}&limit=5000`),
+      ]);
+      social = { ...social, people, friendIds: friends.map(f => f.friend_id), challenges, members, daily, from, me: people.find(p => p.id === id) || null, loadedAt: Date.now(), error: '' };
+      if (social.me?.coached && !state.meta.coach) {
+        state.meta.coach = true;
+        persist();
+      }
+    } catch (e) {
+      social.error = e.message;
+    } finally {
+      social.loading = null;
+    }
+    if (tab === 'friends') safeRender();
+  })();
+  return social.loading;
+}
+
+const pendingInvite = () => { try { return localStorage.getItem(INVITE_KEY) || ''; } catch { return ''; } };
+const clearInvite = () => { try { localStorage.removeItem(INVITE_KEY); } catch {} };
+
+function readInvite() {
+  const code = new URLSearchParams(location.search).get('invite');
+  if (!code) return;
+  try { localStorage.setItem(INVITE_KEY, code.trim().toUpperCase().slice(0, 8)); } catch {}
+  history.replaceState(null, '', location.pathname);
+  tab = 'friends';
+}
+
+function ago(ms) {
+  const s = Math.round((Date.now() - ms) / 1000);
+  if (s < 60) return 'just now';
+  if (s < 3600) return `${Math.round(s / 60)} min ago`;
+  if (s < 86400) return `${Math.round(s / 3600)} h ago`;
+  return `${Math.round(s / 86400)} days ago`;
+}
+
+function accountHTML() {
+  const u = cloud.currentUser();
+  if (!u) {
+    return `<div class="setting"><div class="l"><div>Cloud backup & friends</div><div class="h">Back up your progress and study with friends</div></div>
+      <button class="btn small" data-act="auth" data-mode="signin">Sign in</button></div>`;
+  }
+  return `<div class="setting"><div class="l"><div>${esc(u.email)}</div><div class="h">${state.meta.syncedAt ? `Backed up ${ago(state.meta.syncedAt)}` : 'Not backed up yet'}</div></div>
+      <button class="btn small" data-act="sync-now">Sync now</button></div>
+    <div class="btn-row" style="margin-top:12px"><button class="btn small" data-act="sign-out">Sign out</button><button class="btn small danger" data-act="delete-account">Delete account</button></div>`;
+}
+
+function profileFields(name = '', emoji = '🐶') {
+  draft.emoji = emoji;
+  return `<label class="field"><span>Your name</span><input type="text" data-input="profile-name" maxlength="30" autocomplete="nickname" placeholder="What friends will see" value="${esc(name)}"></label>
+    <div class="emoji-pick" role="group" aria-label="Pick an emoji">${EMOJIS.map(e => `<button type="button" class="emoji" data-emoji="${e}" aria-pressed="${e === emoji}" aria-label="${e}">${e}</button>`).join('')}</div>`;
+}
+
+function renderFriends() {
+  const head = `<header class="top"><h1>Friends</h1><div class="spacer"></div>${signedIn() ? '<button class="btn icon" data-act="social-refresh" aria-label="Refresh">↻</button>' : ''}</header>`;
+  if (!cloud.enabled) {
+    return `${head}<section class="card center"><div class="hero-emoji">🐶🤝🐱</div><p class="muted">Studying with friends is almost ready. Check back soon!</p></section>`;
+  }
+  if (!signedIn()) {
+    return `${head}<section class="card soft center">
+      <div class="hero-emoji">🐶🤝🐱</div>
+      <h2 style="margin-bottom:6px">Study with friends</h2>
+      <p class="muted" style="margin-bottom:16px">Add friends with a code, see who studied most this week, race each other in challenges and send each other words.</p>
+      <button class="btn primary block" data-act="auth" data-mode="signup">Create an account</button>
+      <button class="btn ghost block" data-act="auth" data-mode="signin" style="margin-top:6px">I already have an account</button>
+      <p class="small muted" style="margin-top:10px">Your progress is backed up too, so a new phone picks up where you left off.</p>
+    </section>`;
+  }
+  if (!social.loadedAt) {
+    return `${head}<section class="card center">${social.error
+      ? `<p class="muted" style="margin-bottom:12px">${esc(social.error)}</p><button class="btn small" data-act="social-refresh">Try again</button>`
+      : '<p class="muted">Loading your friends…</p>'}</section>`;
+  }
+  const me = social.me;
+  if (!me) {
+    return `${head}<section class="card"><h2 style="margin-bottom:6px">Set up your profile</h2>
+      <p class="small muted" style="margin-bottom:12px">Pick a name and an emoji. This is what friends see.</p>
+      ${profileFields('', draft.emoji)}<button class="btn primary block" data-act="create-profile" style="margin-top:14px">Save</button></section>`;
+  }
+  const t = todayIso();
+  const from = [weekStart(t), ...social.challenges.map(c => c.starts_on)].sort()[0];
+  const daily = [...social.daily.filter(r => r.user_id !== me.id), ...localDaily(me.id, isoToDay(from))];
+  const meRow = { ...me, ...profileStats() };
+  const people = social.people.map(p => (p.id === me.id ? meRow : p));
+  const friends = social.friendIds.map(id => people.find(p => p.id === id)).filter(Boolean);
+  const invite = pendingInvite();
+  return `${head}
+  <section class="card">
+    <div class="row">
+      <span class="avatar">${esc(me.emoji)}</span>
+      <div class="grow"><b>${esc(me.name)}</b><div class="small muted">🔥 ${liveStreak(meRow, t)} day streak · ${meRow.learned} words learned</div></div>
+      <button class="btn small" data-act="edit-profile">Edit</button>
+    </div>
+    <div class="code-box">
+      <div class="grow"><div class="small muted">Your friend code</div><div class="code">${esc(me.invite_code)}</div></div>
+      <button class="btn small" data-act="share-code">Invite</button>
+    </div>
+  </section>
+  ${invite && invite !== me.invite_code ? `<section class="card row news"><span style="font-size:26px">💌</span>
+    <div class="grow"><b>Add friend ${esc(invite)}?</b><p class="small muted">From the invite link you opened.</p></div>
+    <button class="btn small" data-act="accept-invite">Add</button><button class="btn icon ghost" data-act="dismiss-invite" aria-label="Dismiss">✕</button></section>` : ''}
+  <section class="card add-friend">
+    <input type="text" data-input="friend-code" maxlength="8" placeholder="Friend’s code" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" aria-label="Friend’s code">
+    <button class="btn small" data-act="add-friend">Add friend</button>
+  </section>
+  <h2 class="section-title">This week</h2>
+  ${leaderboardHTML(leaderboard([meRow, ...friends], daily, weekStart(t), t), me.id, t)}
+  <div class="row between section-row"><h2 class="section-title">Challenges</h2>${friends.length ? '<button class="btn ghost small" data-act="new-challenge">＋ New</button>' : ''}</div>
+  ${challengesHTML(people, daily, me.id, t, friends.length)}
+  <h2 class="section-title">Friends</h2>
+  ${friendsHTML(friends, daily, t)}`;
+}
+
+function leaderboardHTML(board, meId, t) {
+  if (board.length < 2) {
+    return '<section class="card"><p class="muted small">Add a friend to see who studies most each week. The board resets every Monday.</p></section>';
+  }
+  const medal = r => (r.cards ? ['🥇', '🥈', '🥉'][r.rank - 1] : '') || `<span class="num">${r.rank}</span>`;
+  return `<div class="list">${board.map(r => `
+    <button class="item lb${r.id === meId ? ' me' : ''}" ${r.id === meId ? 'data-act="edit-profile"' : `data-friend="${esc(r.id)}"`}>
+      <span class="rank">${medal(r)}</span>
+      <span class="avatar sm">${esc(r.emoji)}</span>
+      <div class="grow"><div class="t">${r.id === meId ? 'You' : esc(r.name)}</div><div class="d">${r.newWords} new word${r.newWords === 1 ? '' : 's'} · 🔥 ${liveStreak(r, t)}</div></div>
+      <div class="pts"><b>${r.cards}</b><span>cards</span></div>
+    </button>`).join('')}</div>
+    <p class="small muted" style="margin:8px 4px 0">Cards studied since Monday (new words + reviews).</p>`;
+}
+
+function challengesHTML(people, daily, meId, t, friendCount) {
+  const visible = social.challenges.filter(c => c.ends_on >= addDays(t, -7));
+  if (!visible.length) {
+    return `<section class="card"><p class="muted small">${friendCount ? 'Race a friend: the first to learn 30 new words wins.' : 'Once you’ve added a friend, you can race each other here.'}</p>
+      ${friendCount ? '<button class="btn small" data-act="new-challenge" style="margin-top:12px">Start a challenge</button>' : ''}</section>`;
+  }
+  return visible.map(c => {
+    const ids = social.members.filter(m => m.challenge_id === c.id).map(m => m.user_id);
+    const s = standings(c, ids, people, daily, t);
+    const unit = c.metric === 'cards' ? 'cards' : 'new words';
+    const winnerNames = s.rows.filter(r => s.winners.includes(r.id)).map(r => (r.id === meId ? 'You' : esc(r.name)));
+    const status = s.decided ? `🏆 ${winnerNames.join(' & ')} won${s.winners.length > 1 ? ' (a tie)' : ''}!`
+      : s.ended ? 'Ended with no points'
+      : `First to ${c.target} ${unit} wins · ${s.daysLeft} day${s.daysLeft === 1 ? '' : 's'} left`;
+    return `<section class="card challenge">
+      <b>${c.metric === 'cards' ? '💪' : '🏁'} ${esc(c.title)}</b>
+      <p class="small muted" style="margin:2px 0 10px">${status}</p>
+      ${s.rows.map(r => `<div class="ch-row">
+        <span class="avatar sm">${esc(r.emoji)}</span>
+        <div class="grow">
+          <div class="row between small"><span>${r.id === meId ? 'You' : esc(r.name)}${s.winners.includes(r.id) ? ' 🏆' : r.finishedOn ? ' ✅' : ''}</span><span class="muted">${r.value}/${c.target}</span></div>
+          <div class="progress thin" role="img" aria-label="${r.value} of ${c.target}"><i style="width:${Math.round(r.pct * 100)}%"></i></div>
+        </div></div>`).join('')}
+      <div style="text-align:right;margin-top:6px"><button class="btn ghost small" data-act="leave-challenge" data-id="${Number(c.id)}">${s.decided || s.ended ? 'Remove' : 'Leave'}</button></div>
+    </section>`;
+  }).join('');
+}
+
+function friendsHTML(friends, daily, t) {
+  if (!friends.length) return '<section class="card"><p class="muted small">No friends yet. Tap <b>Invite</b> to send your code, or type a friend’s code above.</p></section>';
+  return `<div class="list">${friends.map(f => {
+    const d = daily.find(r => r.user_id === f.id && r.day === t);
+    const now = d?.goal_met ? '✅ done today' : d?.cards ? `${d.cards} cards today` : 'not yet today';
+    return `<button class="item" data-friend="${esc(f.id)}">
+      <span class="avatar sm">${esc(f.emoji)}</span>
+      <div class="grow"><div class="t">${esc(f.name)}</div><div class="d">🔥 ${liveStreak(f, t)} · ${Number(f.learned) || 0} words · ${now}</div></div>
+      <span class="chev" aria-hidden="true">›</span>
+    </button>`;
+  }).join('')}</div>`;
+}
+
+function showAuth(mode) {
+  const signup = mode === 'signup';
+  openSheet(`<form data-form="auth" data-mode="${signup ? 'signup' : 'signin'}" novalidate>
+    <h2>${signup ? 'Create your account' : 'Welcome back'}</h2>
+    ${signup ? profileFields('', draft.emoji) : ''}
+    <label class="field"><span>Email</span><input type="email" data-input="auth-email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="email"></label>
+    <label class="field"><span>Password${signup ? ' (8+ characters)' : ''}</span><input type="password" data-input="auth-password" autocomplete="${signup ? 'new-password' : 'current-password'}"></label>
+    <p class="form-error" data-auth-error role="alert" hidden></p>
+    <button class="btn primary block" type="submit" data-auth-submit>${signup ? 'Create account' : 'Sign in'}</button>
+    <button class="btn ghost block" type="button" data-act="auth" data-mode="${signup ? 'signin' : 'signup'}" style="margin-top:6px">${signup ? 'I already have an account' : 'Create a new account'}</button>
+    ${signup ? '<p class="small muted" style="margin-top:10px">Friends only see your name, emoji, streak and how much you study. Your words, answers and sentences stay private.</p>' : ''}
+  </form>`);
+}
+
+function authMessage(e) {
+  const m = String(e?.message || '');
+  if (/already (been )?registered|already exists/i.test(m)) return 'That email already has an account. Tap “I already have an account”.';
+  if (/invalid login credentials/i.test(m)) return 'Wrong email or password.';
+  if (/password/i.test(m) && /(characters|weak|short|length)/i.test(m)) return 'Choose a longer password (at least 8 characters).';
+  if (/rate limit|too many/i.test(m)) return 'Too many tries. Wait a minute, then try again.';
+  return m || 'Something went wrong. Please try again.';
+}
+
+async function submitAuth(form) {
+  const signup = form.dataset.mode === 'signup';
+  const email = $('[data-input="auth-email"]', form).value.trim();
+  const password = $('[data-input="auth-password"]', form).value;
+  const name = signup ? $('[data-input="profile-name"]', form).value.trim() : '';
+  const err = $('[data-auth-error]', form);
+  const btn = $('[data-auth-submit]', form);
+  const fail = msg => {
+    err.textContent = msg;
+    err.hidden = false;
+    btn.disabled = false;
+  };
+  if (signup && !name) return fail('Add your name so friends know it’s you.');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('Check your email address.');
+  if (password.length < 8) return fail('Use at least 8 characters for your password.');
+  btn.disabled = true;
+  err.hidden = true;
+  try {
+    const user = signup ? await cloud.signUp(email, password) : await cloud.signIn(email, password);
+    if (signup) await cloud.db.insert('profiles', [{ id: user.id, name, emoji: draft.emoji }]).catch(() => {});
+    await afterSignIn(user);
+  } catch (e) {
+    fail(authMessage(e));
+  }
+}
+
+async function afterSignIn(user) {
+  if (state.meta.uid && state.meta.uid !== user.id) {
+    if (!confirm('This phone has progress from a different account. Switch to yours? (The other account’s progress is safe in its cloud backup.)')) {
+      await cloud.signOut();
+      closeSheet();
+      render();
+      return;
+    }
+    const { settings } = state;
+    state = resetStore();
+    state.settings = settings;
+    setWords();
+  }
+  social = emptySocial();
+  closeSheet();
+  tab = 'friends';
+  render();
+  toast('Signed in 🐶');
+  await sync({ quiet: false });
+  await acceptPendingInvite();
+  await loadSocial(true);
+}
+
+function showEditProfile() {
+  if (!social.me) return;
+  openSheet(`<h2>Your profile</h2>${profileFields(social.me.name, social.me.emoji)}
+    <button class="btn primary block" data-act="save-profile" style="margin-top:14px">Save</button>`);
+}
+
+async function saveProfile(create) {
+  const name = $('[data-input="profile-name"]')?.value.trim();
+  if (!name) return toast('Add your name first');
+  try {
+    if (create) await cloud.db.insert('profiles', [{ id: uid(), name, emoji: draft.emoji }]);
+    else await cloud.db.update('profiles', `id=eq.${uid()}`, { name, emoji: draft.emoji });
+    closeSheet();
+    toast('Saved 🐶');
+    await loadSocial(true);
+    if (create) sync();
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+async function shareCode() {
+  const code = social.me?.invite_code;
+  if (!code) return;
+  const text = inviteText(code, `${appUrl()}?invite=${encodeURIComponent(code)}`);
+  if (navigator.share) {
+    try {
+      await navigator.share({ text });
+      return;
+    } catch (e) {
+      if (e.name === 'AbortError') return;
+    }
+  }
+  if (await copyText(text)) toast('Invite copied. Paste it to a friend 🐶');
+}
+
+async function addFriend(raw) {
+  const code = String(raw || '').trim().toUpperCase().replace(/O/g, '0').replace(/[IL]/g, '1');
+  if (!/^[0-9A-F]{8}$/.test(code)) return toast('Friend codes are 8 letters and numbers, like 3FA94C0B');
+  try {
+    const f = await cloud.db.rpc('add_friend', { code });
+    const input = $('[data-input="friend-code"]');
+    if (input) input.value = '';
+    toast(`${f?.emoji || '🐶'} ${f?.name || 'Your friend'} is now your friend!`);
+    await loadSocial(true);
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+async function acceptPendingInvite() {
+  const code = pendingInvite();
+  if (!code || !signedIn()) return;
+  clearInvite();
+  if (code !== social.me?.invite_code) await addFriend(code);
+}
+
+function showFriend(id) {
+  const f = social.people.find(p => p.id === id);
+  if (!f) return;
+  const t = todayIso();
+  const week = leaderboard([f], social.daily, weekStart(t), t)[0];
+  const isFriend = social.friendIds.includes(id);
+  openSheet(`<div class="center">
+      <div class="avatar xl">${esc(f.emoji)}</div>
+      <h2 style="margin:8px 0 4px">${esc(f.name)}</h2>
+      <p class="muted">🔥 ${liveStreak(f, t)} day streak · best ${Number(f.best_streak) || 0}</p>
+    </div>
+    <div class="tiles" style="margin-top:16px">
+      <div class="tile"><div class="n">${Number(f.learned) || 0}</div><div class="t">Words learned</div></div>
+      <div class="tile"><div class="n">${Number(f.mastered) || 0}</div><div class="t">Mastered</div></div>
+      <div class="tile"><div class="n">${week.cards}</div><div class="t">Cards this week</div></div>
+      <div class="tile"><div class="n">${week.newWords}</div><div class="t">New words this week</div></div>
+    </div>
+    ${isFriend ? `<button class="btn primary block" data-act="new-challenge" data-id="${esc(id)}">Challenge ${esc(f.name)}</button>
+    <button class="btn ghost block" data-act="remove-friend" data-id="${esc(id)}" style="margin-top:8px;color:var(--bad)">Remove friend</button>` : ''}`);
+}
+
+async function removeFriend(id) {
+  const f = social.people.find(p => p.id === id);
+  if (!confirm(`Remove ${f?.name || 'this friend'}? You can add each other again with your codes.`)) return;
+  try {
+    await cloud.db.rpc('remove_friend', { other: id });
+    closeSheet();
+    toast('Friend removed');
+    await loadSocial(true);
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+function showNewChallenge(preselect) {
+  const friends = social.friendIds.map(id => social.people.find(p => p.id === id)).filter(Boolean);
+  if (!friends.length) return toast('Add a friend first');
+  draft.goal = GOALS[draft.goal] ? draft.goal : 'new_words:30';
+  draft.friends = new Set(preselect ? [preselect] : friends.length === 1 ? [friends[0].id] : []);
+  openSheet(`<h2>New challenge</h2>
+    <p class="field-label">Goal</p>
+    <div class="choices">${Object.entries(GOALS).map(([k, g]) => `<button type="button" class="choice" data-goal="${k}" aria-pressed="${k === draft.goal}"><span aria-hidden="true">${g.icon}</span><b>${g.label}</b></button>`).join('')}</div>
+    <p class="small muted" style="margin-top:8px">🏁 First to learn that many new words wins. 💪 Every card you study counts, reviews too.</p>
+    <p class="field-label">How long</p>
+    <div class="seg" role="group">${[3, 7, 14].map(d => `<button type="button" data-days="${d}" aria-pressed="${d === draft.days}">${d} days</button>`).join('')}</div>
+    <p class="field-label">Who’s in</p>
+    <div class="list">${friends.map(f => `<label class="item"><span class="avatar sm">${esc(f.emoji)}</span><span class="grow t">${esc(f.name)}</span>
+      <input type="checkbox" class="check" data-pick="${esc(f.id)}" ${draft.friends.has(f.id) ? 'checked' : ''}></label>`).join('')}</div>
+    <button class="btn primary block" data-act="create-challenge" style="margin-top:16px">Start challenge</button>`);
+}
+
+async function createChallenge(btn) {
+  const g = GOALS[draft.goal];
+  if (!draft.friends.size) return toast('Pick at least one friend');
+  btn.disabled = true;
+  try {
+    await cloud.db.rpc('create_challenge', {
+      p_title: g.title, p_metric: g.metric, p_target: g.target, p_days: draft.days, p_friends: [...draft.friends], p_today: todayIso(),
+    });
+    closeSheet();
+    toast('Challenge on! 🏁');
+    await loadSocial(true);
+  } catch (e) {
+    btn.disabled = false;
+    toast(e.message);
+  }
+}
+
+async function leaveChallenge(id) {
+  const c = social.challenges.find(x => Number(x.id) === Number(id));
+  if (c && c.ends_on >= todayIso() && !confirm('Leave this challenge? It disappears for you, and your friends won’t see your progress in it.')) return;
+  try {
+    await cloud.db.rpc('leave_challenge', { cid: Number(id) });
+    await loadSocial(true);
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+function showSendWord(id) {
+  const w = byId.get(id);
+  const friends = social.friendIds.map(f => social.people.find(p => p.id === f)).filter(Boolean);
+  if (!w || !friends.length) return;
+  openSheet(`<h2>Send “${esc(w.term)}”</h2>
+    <p class="small muted" style="margin-bottom:12px">It’ll show up first in their new words, with your note.</p>
+    <input type="text" data-input="send-note" maxlength="200" placeholder="Add a note (optional)" autocomplete="off">
+    <div class="list" style="margin-top:12px">${friends.map(f => `<button class="item" data-act="send-word-to" data-id="${esc(id)}" data-to="${esc(f.id)}">
+      <span class="avatar sm">${esc(f.emoji)}</span><span class="grow t">${esc(f.name)}</span><span class="chev">Send</span></button>`).join('')}</div>`);
+}
+
+async function sendWordTo(wordId, to, btn) {
+  const clean = sanitizeWord(byId.get(wordId));
+  const f = social.people.find(p => p.id === to);
+  if (!clean) return;
+  if (clean.tags) clean.tags = clean.tags.filter(t => t !== 'friends' && t !== 'personal');
+  btn.disabled = true;
+  try {
+    const note = $('[data-input="send-note"]')?.value.trim().slice(0, 200) || null;
+    await cloud.db.insert('shared_words', [{ from_user: uid(), to_user: to, word: clean, note }]);
+    closeSheet();
+    toast(`Sent to ${f?.name || 'your friend'} 🐶`);
+  } catch (e) {
+    btn.disabled = false;
+    toast(e.message);
+  }
+}
+
+async function signOutNow() {
+  await sync();
+  await cloud.signOut();
+  social = emptySocial();
+  render();
+  toast('Signed out. Your progress stays on this phone.');
+}
+
+async function deleteAccountNow() {
+  if (!confirm('Delete your Good Boy account? Your cloud backup, friends and challenges are removed for good. Progress on this phone stays.')) return;
+  try {
+    await cloud.deleteAccount();
+    state.meta.uid = '';
+    state.meta.syncRev = '';
+    persist();
+    social = emptySocial();
+    render();
+    toast('Account deleted');
+  } catch (e) {
+    toast(e.message);
+  }
 }
 
 // ---------- backup ----------
@@ -912,8 +1663,12 @@ async function importBackup(file) {
     const data = JSON.parse(await file.text());
     if (!data || typeof data.cards !== 'object') throw new Error('not a backup');
     if (!confirm('Replace your current progress with this backup?')) return;
+    const { uid: linked, syncRev } = state.meta;
     state = hydrate(data);
+    // Keep the cloud link, so the next sync replaces the cloud copy instead of merging it back in.
+    Object.assign(state.meta, { uid: linked, syncRev });
     persist();
+    if (signedIn()) sync();
     applyTheme();
     render();
     toast('Backup restored 🐶');
@@ -946,9 +1701,19 @@ document.addEventListener('click', async e => {
   if (el.dataset.tab) {
     tab = el.dataset.tab;
     window.scrollTo(0, 0);
-    return render();
+    render();
+    if (tab === 'friends') loadSocial();
+    return;
   }
   if (el.dataset.word) return showWord(el.dataset.word);
+  if (el.dataset.friend) return showFriend(el.dataset.friend);
+  if (el.dataset.emoji || el.dataset.goal || el.dataset.days) {
+    if (el.dataset.emoji) draft.emoji = el.dataset.emoji;
+    if (el.dataset.goal) draft.goal = el.dataset.goal;
+    if (el.dataset.days) draft.days = Number(el.dataset.days);
+    el.parentElement.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === el)));
+    return;
+  }
   if (el.dataset.filter) { libFilter = el.dataset.filter; return render(); }
   if (el.dataset.deck) { libDeck = el.dataset.deck; return render(); }
   if (el.dataset.opt) return chooseOption(el);
@@ -1025,12 +1790,40 @@ document.addEventListener('click', async e => {
       const term = $('[data-input="add-term"]').value.trim();
       const context = $('[data-input="add-context"]').value.trim();
       if (!term) return toast('Type a word first');
-      state.inbox.push({ term, context, day: today(), sent: false });
+      state.inbox.push({ cid: newId(), term: term.slice(0, 80), context: context.slice(0, 500), day: today(), sent: false, synced: false });
       persist();
       closeSheet();
       render();
+      if (signedIn() && state.meta.coach) {
+        return pushQueue()
+          .then(() => { toast('Sent to Claude 🐶 The card will appear in your new words.'); pollReplies(); safeRender(); })
+          .catch(() => toast('Saved. It goes to Claude when you’re back online.'));
+      }
       return toast('Saved. Send it to me from the Today tab 🐶');
     }
+    case 'auth': return showAuth(el.dataset.mode);
+    case 'social-refresh':
+      social.error = '';
+      render();
+      return sync().then(() => loadSocial(true));
+    case 'edit-profile': return showEditProfile();
+    case 'save-profile': return saveProfile(false);
+    case 'create-profile': return saveProfile(true);
+    case 'share-code': return shareCode();
+    case 'add-friend': return addFriend($('[data-input="friend-code"]')?.value);
+    case 'accept-invite': return acceptPendingInvite();
+    case 'dismiss-invite': clearInvite(); return render();
+    case 'remove-friend': return removeFriend(el.dataset.id);
+    case 'new-challenge': return showNewChallenge(el.dataset.id);
+    case 'create-challenge': return createChallenge(el);
+    case 'leave-challenge': return leaveChallenge(el.dataset.id);
+    case 'send-word': return showSendWord(el.dataset.id);
+    case 'send-word-to': return sendWordTo(el.dataset.id, el.dataset.to, el);
+    case 'sync-now':
+      toast('Syncing…');
+      return sync({ quiet: false }).then(ok => ok && toast('Backed up ✓'));
+    case 'sign-out': return signOutNow();
+    case 'delete-account': return deleteAccountNow();
     case 'learn-next': {
       state.meta.priority = [...new Set([el.dataset.id, ...(state.meta.priority || [])])];
       persist();
@@ -1060,10 +1853,13 @@ document.addEventListener('click', async e => {
     case 'import': return $('[data-input="import-file"]').click();
     case 'reset': {
       if (!confirm('Delete all progress? This can’t be undone. (Export a backup first if unsure.)')) return;
-      const settings = state.settings;
+      const { settings, meta } = state;
       state = resetStore();
       state.settings = settings;
+      Object.assign(state.meta, { uid: meta.uid, syncRev: meta.syncRev, coach: meta.coach });
       persist();
+      setWords();
+      if (signedIn()) sync();
       return render();
     }
   }
@@ -1094,6 +1890,16 @@ document.addEventListener('change', e => {
     speak('articulate');
   }
   if (el.dataset.input === 'import-file' && el.files?.[0]) importBackup(el.files[0]);
+  if (el.dataset.pick) {
+    if (el.checked) draft.friends.add(el.dataset.pick);
+    else draft.friends.delete(el.dataset.pick);
+  }
+});
+
+document.addEventListener('submit', e => {
+  if (e.target.dataset?.form !== 'auth') return;
+  e.preventDefault();
+  submitAuth(e.target);
 });
 
 document.addEventListener('input', e => {
@@ -1104,6 +1910,11 @@ document.addEventListener('input', e => {
 });
 
 document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && e.target.dataset?.input === 'friend-code') {
+    e.preventDefault();
+    addFriend(e.target.value);
+    return;
+  }
   if (e.key === 'Enter' && e.target.dataset?.input === 'answer') {
     e.preventDefault();
     if (session?.answered) {
@@ -1134,9 +1945,13 @@ document.addEventListener('pointerover', e => { if (e.target.classList?.contains
 document.addEventListener('pointerdown', e => { if (e.target.classList?.contains('hit')) showTip(e.target); });
 
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) return;
+  if (document.hidden) {
+    if (signedIn()) sync();
+    return;
+  }
   startDay();
   if (!session) render();
+  if (signedIn() && Date.now() - lastSync > 60000) sync().then(() => tab === 'friends' && loadSocial(true));
 });
 
 // ---------- startup ----------
@@ -1154,6 +1969,7 @@ function registerSW() {
 
 async function init() {
   applyTheme();
+  readInvite();
   try {
     const cached = JSON.parse(localStorage.getItem('goodboy.words') || 'null');
     if (cached) setWords(cached);
@@ -1163,6 +1979,11 @@ async function init() {
   if (await fetchWords() && !session) render();
   registerSW();
   try { navigator.storage?.persist?.(); } catch {}
+  if (signedIn()) {
+    await sync();
+    await acceptPendingInvite();
+    loadSocial();
+  }
 }
 
 init();
