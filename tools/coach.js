@@ -101,6 +101,10 @@ async function setup(name) {
   const pub = keys.find(k => k.type === 'publishable') || keys.find(k => k.name === 'anon');
   const sec = keys.find(k => k.type === 'secret') || keys.find(k => k.name === 'service_role');
   if (!pub?.api_key || !sec?.api_key || /·|\*/.test(sec.api_key)) fail('Could not read the API keys');
+  // The repo is public: only ever write the browser (anon / publishable) key into it.
+  const role = k => { try { return JSON.parse(Buffer.from(k.split('.')[1], 'base64url').toString()).role; } catch { return ''; } };
+  const isPublic = k => k.startsWith('sb_publishable_') || (k.split('.').length === 3 && role(k) === 'anon');
+  if (!isPublic(pub.api_key) || isPublic(sec.api_key)) fail('The keys look wrong (public vs secret): stopping before writing anything');
   console.log(`Keys: browser ${pub.type === 'legacy' ? 'anon' : pub.type} key, server ${sec.type === 'legacy' ? 'service_role' : sec.type} key`);
 
   await mgmt(`/projects/${ref}/database/query`, { method: 'POST', body: { query: readFileSync(join(root, 'supabase', 'schema.sql'), 'utf8') } });
@@ -156,9 +160,12 @@ async function sql(file) {
   }
 }
 
-async function listUsers() {
+// Temporary accounts made by the live test; never coached, deleted after the test.
+const TEST_EMAIL = /^goodboy-test-/;
+
+async function listUsers({ tests = false } = {}) {
   const data = await api('/auth/v1/admin/users?per_page=1000');
-  return data?.users || [];
+  return (data?.users || []).filter(u => tests || !TEST_EMAIL.test(u.email || ''));
 }
 
 async function coachedProfiles() {
