@@ -3,7 +3,7 @@ import { MODES, MODE_LABELS, Session, chooseMode, checkAnswer, distractors, pick
 import { emptyLog, streak, accuracy, activity, forecast, counts, weakest, adaptNewPerDay } from './stats.js';
 import { load, save, hydrate, reset as resetStore } from './store.js';
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 const DECKS = { daily: 'Daily life', academic: 'Academic', speaking: 'Speaking', finance: 'Finance', politics: 'Politics', scythe: 'Scythe' };
 const PRAISE = ['Good boy! 🐶', 'Pawsome!', 'Nailed it!', 'Woof, correct!', 'Smart pup!', 'Yes! 🎉'];
 const OOPS = ['Ruff… not quite', 'Not this time', 'Oops!'];
@@ -538,11 +538,12 @@ function startSession(kind) {
     toast(practice ? 'Learn a few words first 🐶' : 'Nothing left to study right now 🐶');
     return;
   }
-  session = { s: new Session({ reviews, fresh, practice }), item: null, mode: null, startedAt: Date.now() };
+  session = { s: new Session({ reviews, fresh, practice }), item: null, mode: null, startedAt: Date.now(), history: [] };
   const el = document.createElement('div');
   el.className = 'session';
   el.innerHTML = `<div class="bar">
       <button class="btn icon" data-act="quit" aria-label="Close">✕</button>
+      <button class="btn icon" data-act="undo" aria-label="Go back one card" disabled>↩︎</button>
       <div class="progress" role="progressbar" aria-label="Session progress"><i style="width:0%"></i></div>
       <span class="small muted" data-count></span>
     </div>
@@ -560,6 +561,7 @@ function updateBar() {
   const { s } = session;
   $('.progress i', layer).style.width = `${Math.round(s.progress * 100)}%`;
   $('[data-count]', layer).textContent = `${s.done}/${s.total}`;
+  updateUndo();
 }
 
 function nextItem() {
@@ -569,6 +571,7 @@ function nextItem() {
   if (!item) return finishSession();
   session.item = item;
   session.answered = false;
+  session.sentencesBefore = state.sentences.length;
   const w = byId.get(item.id);
   if (!w) {
     s.complete(item, GOOD);
@@ -590,7 +593,55 @@ function renderIntro(w) {
   if (state.settings.autoSpeak) speak(w.term);
 }
 
+// Snapshot everything an answer can change, so the back button can reverse it.
+function pushHistory() {
+  const { s, item, mode } = session;
+  const t = today();
+  session.history.push({
+    item: { ...item },
+    mode,
+    day: t,
+    card: state.cards[item.id] ? JSON.parse(JSON.stringify(state.cards[item.id])) : null,
+    log: state.logs[t] ? { ...state.logs[t] } : null,
+    s: JSON.parse(JSON.stringify(s)),
+    sentences: session.sentencesBefore ?? state.sentences.length,
+    priority: [...(state.meta.priority || [])],
+    best: state.meta.bestStreak,
+  });
+  if (session.history.length > 50) session.history.shift();
+}
+
+function updateUndo() {
+  const btn = $('[data-act="undo"]', layer);
+  if (btn) btn.disabled = !session.history.length;
+}
+
+function undo() {
+  const h = session?.history.pop();
+  if (!h) return;
+  if (h.card) state.cards[h.item.id] = h.card;
+  else delete state.cards[h.item.id];
+  if (h.log) state.logs[h.day] = h.log;
+  else delete state.logs[h.day];
+  state.sentences.length = Math.min(state.sentences.length, h.sentences);
+  state.meta.priority = h.priority;
+  state.meta.bestStreak = h.best;
+  Object.assign(session.s, h.s);
+  persist();
+  document.querySelectorAll('.paws').forEach(p => p.remove());
+  session.item = h.item;
+  session.mode = h.mode;
+  session.answered = false;
+  session.sentencesBefore = h.sentences;
+  updateBar();
+  const w = byId.get(h.item.id);
+  sBody().scrollTop = 0;
+  if (h.item.type === 'intro') renderIntro(w);
+  else RENDER[h.mode](w, state.cards[h.item.id]);
+}
+
 function introDone(known) {
+  pushHistory();
   const { s, item } = session;
   const t = today();
   const card = newCard(item.id, t);
@@ -773,6 +824,7 @@ function chooseOption(btn) {
 }
 
 function applyGrade(grade) {
+  pushHistory();
   const { s, item } = session;
   const t = today();
   if (!s.practice && !item.retry) {
@@ -914,6 +966,7 @@ document.addEventListener('click', async e => {
     case 'extra': return startSession('extra');
     case 'practice': return startSession('practice');
     case 'quit': return closeSession();
+    case 'undo': return undo();
     case 'intro-ok': return introDone(false);
     case 'intro-known': return introDone(true);
     case 'reveal': {

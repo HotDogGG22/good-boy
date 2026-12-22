@@ -13,9 +13,12 @@ export const MODE_LABELS = {
   reverse: 'Chinese → English',
 };
 
-// Early cards get recognition practice; mature cards get recall practice.
-const EARLY = { flashcard: 2, mcq: 2, reverse: 1 };
-const LATE = { typing: 3, cloze: 3, listen: 2, reverse: 2, mcq: 1, sentence: 1, flashcard: 1 };
+// Every stage mixes recognition and recall; recall gets heavier as a word matures.
+// Retries after a wrong answer stay easy so the correct answer sinks in.
+const FIRST = { mcq: 2, cloze: 2, typing: 1, reverse: 1, flashcard: 1, sentence: 1 };
+const LEARNING = { typing: 2, cloze: 2, listen: 2, mcq: 1, reverse: 1, sentence: 1, flashcard: 1 };
+const MATURE = { typing: 3, cloze: 3, listen: 2, reverse: 2, sentence: 1, mcq: 1, flashcard: 1 };
+const RETRY = { mcq: 2, flashcard: 1, reverse: 1 };
 const PLACEHOLDER = /\b(someone|something|somebody|one's|oneself)\b/i;
 
 export function shuffle(arr, rand = Math.random) {
@@ -33,8 +36,7 @@ export function typeable(text) {
 }
 
 export function chooseMode(word, card, enabled, ctx = {}, rand = Math.random) {
-  const early = ctx.retry || !card || card.reps === 0 || card.ivl < 4;
-  const weights = early ? EARLY : LATE;
+  const weights = ctx.retry ? RETRY : !card || card.reps === 0 ? FIRST : card.ivl < 7 ? LEARNING : MATURE;
   let pool = Object.keys(weights).filter(m => enabled[m] && fits(m, word, ctx));
   if (pool.length > 1 && ctx.lastMode) pool = pool.filter(m => m !== ctx.lastMode);
   if (!pool.length) pool = MODES.filter(m => enabled[m] && fits(m, word, ctx));

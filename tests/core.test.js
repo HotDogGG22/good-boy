@@ -100,6 +100,20 @@ test('mode choice respects settings and word shape', () => {
   assert.equal(typeable('give someone a hand'), false);
 });
 
+test('recall modes (typing, fill-in, own sentence) appear from the first quiz; retries stay easy', () => {
+  const all = { flashcard: true, mcq: true, typing: true, listen: true, cloze: true, sentence: true, reverse: true };
+  const word = { term: 'aloof', zh: '冷漠', cloze: { text: 'She seemed ___ at first.', answer: 'aloof' } };
+  const fresh = new Set(), retry = new Set();
+  for (let i = 0; i < 400; i++) {
+    fresh.add(chooseMode(word, { reps: 0, ivl: 0 }, all, {}));
+    retry.add(chooseMode(word, { reps: 0, ivl: 0 }, all, { retry: true }));
+  }
+  for (const m of ['typing', 'cloze', 'sentence', 'mcq']) assert.ok(fresh.has(m), `first quiz never used ${m}`);
+  assert.ok(!fresh.has('listen'));
+  assert.deepEqual([...retry].sort(), ['flashcard', 'mcq', 'reverse']);
+  assert.ok(chooseMode(word, { reps: 1, ivl: 1 }, { ...Object.fromEntries(Object.keys(all).map(k => [k, false])), listen: true }, {}) === 'listen');
+});
+
 test('new words respect deck toggles and skip started words', () => {
   const words = [{ id: 'a', tags: ['finance'] }, { id: 'b', tags: ['daily'] }, { id: 'c', tags: ['finance'] }];
   assert.deepEqual(pickNew(words, { a: {} }, { finance: true, daily: false }, 5), ['c']);
