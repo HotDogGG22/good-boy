@@ -282,6 +282,11 @@ end $$;
 revoke all on table public.profiles, public.progress, public.daily, public.sentences, public.word_requests,
   public.friendships, public.challenges, public.challenge_members, public.shared_words, public.personal_words
   from anon, authenticated;
+grant usage on schema public to authenticated, service_role;
+grant all on table public.profiles, public.progress, public.daily, public.sentences, public.word_requests,
+  public.friendships, public.challenges, public.challenge_members, public.shared_words, public.personal_words
+  to service_role;
+grant usage, select on all sequences in schema public to service_role;
 grant select, insert, update on public.profiles, public.progress, public.daily to authenticated;
 grant select, insert on public.sentences, public.word_requests, public.shared_words to authenticated;
 grant update (received) on public.shared_words to authenticated;
