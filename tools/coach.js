@@ -143,8 +143,13 @@ export const SUPABASE_KEY = '${pub.api_key}';
   } catch (e) {
     if (!(e instanceof ApiError)) throw e;
   }
-  const auth = await call(`${url}/auth/v1/settings`, { headers: { apikey: pub.api_key } });
-  if (!auth?.external?.email || !auth.mailer_autoconfirm || auth.disable_signup) fail(`Check failed: sign-up settings ${JSON.stringify(auth)}`);
+  // Auth settings take a few seconds to apply after the change above.
+  for (let i = 0; ; i++) {
+    const auth = await call(`${url}/auth/v1/settings`, { headers: { apikey: pub.api_key } });
+    if (auth?.external?.email && auth.mailer_autoconfirm && !auth.disable_signup) break;
+    if (i >= 12) fail(`Check failed: sign-up settings ${JSON.stringify({ email: auth?.external?.email, mailer_autoconfirm: auth?.mailer_autoconfirm, disable_signup: auth?.disable_signup })}`);
+    await sleep(5000);
+  }
   console.log('Checks passed: server key works, signed-out visitors are blocked, sign-up needs no email');
 }
 
