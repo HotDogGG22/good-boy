@@ -120,6 +120,28 @@ export const SUPABASE_KEY = '${pub.api_key}';
 `);
   saveEnv({ SUPABASE_URL: url, SUPABASE_SECRET_KEY: sec.api_key, SUPABASE_PROJECT_REF: ref });
   console.log('Saved: js/config.js (public key, goes online) and .env (secret key, stays on this PC)');
+
+  // Self-check, the way the app and this tool will use the project.
+  const secret = { apikey: sec.api_key, ...(sec.api_key.split('.').length === 3 ? { Authorization: `Bearer ${sec.api_key}` } : {}) };
+  for (let i = 0; ; i++) {
+    try {
+      await call(`${url}/rest/v1/profiles?select=id&limit=1`, { headers: secret });
+      break;
+    } catch (e) {
+      if (i >= 6) fail(`Check failed: the server key can't read the tables (${e.message}). Is the Data API turned on for the public schema?`);
+      await sleep(3000);
+    }
+  }
+  await call(`${url}/auth/v1/admin/users?per_page=1`, { headers: secret });
+  try {
+    await call(`${url}/rest/v1/profiles?select=id&limit=1`, { headers: { apikey: pub.api_key } });
+    fail('Check failed: signed-out visitors can read profiles');
+  } catch (e) {
+    if (!(e instanceof ApiError)) throw e;
+  }
+  const auth = await call(`${url}/auth/v1/settings`, { headers: { apikey: pub.api_key } });
+  if (!auth?.external?.email || !auth.mailer_autoconfirm || auth.disable_signup) fail(`Check failed: sign-up settings ${JSON.stringify(auth)}`);
+  console.log('Checks passed: server key works, signed-out visitors are blocked, sign-up needs no email');
 }
 
 async function sql(file) {
@@ -186,9 +208,9 @@ async function wait() {
 
 async function reply(file) {
   const items = JSON.parse(readFileSync(file, 'utf8'));
-  const now = new Date().toISOString();
   for (const it of items) {
     const text = String(it.text || '').trim();
+    const now = new Date().toISOString();
     if (it.type === 'sentence') {
       if (!text) fail(`Sentence ${it.id}: feedback is empty`);
       await api(`/rest/v1/sentences?id=eq.${Number(it.id)}`, { method: 'PATCH', body: { status: 'checked', feedback: text, checked_at: now }, prefer: 'return=minimal' });

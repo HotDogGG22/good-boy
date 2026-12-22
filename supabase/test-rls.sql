@@ -180,6 +180,31 @@ begin
   select count(*) into n from public.profiles;
   if n = 1 then passed := passed + 1; else failed := failed || 'B still visible after leaving the challenge'; end if;
 
+  -- The server (service key, on the owner's PC) saves feedback, adds cards and marks the owner as coached.
+  perform set_config('role', 'service_role', true);
+  perform set_config('request.jwt.claims', '', true);
+  update public.sentences set status = 'checked', feedback = 'Natural ✅', checked_at = now() where user_id = a and status = 'new';
+  get diagnostics n = row_count;
+  if n = 1 then passed := passed + 1; else failed := failed || 'server could not save feedback'; end if;
+  insert into public.personal_words (user_id, word) values (a, '{"id":"serendipity","term":"serendipity"}')
+    on conflict (user_id, word_id) do update set word = excluded.word;
+  insert into public.personal_words (user_id, word) values (a, '{"id":"serendipity","term":"serendipity!"}')
+    on conflict (user_id, word_id) do update set word = excluded.word;
+  update public.profiles set coached = true where id = a;
+  select coached into ok from public.profiles where id = a;
+  if ok then passed := passed + 1; else failed := failed || 'server could not set coached'; end if;
+
+  perform set_config('role', 'authenticated', true);
+  perform set_config('request.jwt.claims', json_build_object('sub', a, 'role', 'authenticated')::text, true);
+  select count(*) into n from public.sentences where feedback is not null;
+  if n = 1 then passed := passed + 1; else failed := failed || 'owner can''t read feedback'; end if;
+  select count(*) into n from public.personal_words where word ->> 'term' = 'serendipity!';
+  if n = 1 then passed := passed + 1; else failed := failed || 'owner can''t read the updated personal card'; end if;
+  perform set_config('request.jwt.claims', json_build_object('sub', b, 'role', 'authenticated')::text, true);
+  select count(*) into n from public.personal_words;
+  if n = 0 then passed := passed + 1; else failed := failed || 'B sees A''s personal cards'; end if;
+  perform set_config('request.jwt.claims', json_build_object('sub', a, 'role', 'authenticated')::text, true);
+
   -- Signed-out visitors get nothing.
   perform set_config('role', 'anon', true);
   begin
@@ -200,11 +225,6 @@ begin
   select (select count(*) from auth.users where id = a) + (select count(*) from public.profiles where id = a)
     + (select count(*) from public.sentences where user_id = a) + (select count(*) from public.daily where user_id = a) into n;
   if n = 0 then passed := passed + 1; else failed := failed || 'account deletion left data behind'; end if;
-
-  -- The server (service key) can mark someone as coached.
-  update public.profiles set coached = true where id = b;
-  select coached into ok from public.profiles where id = b;
-  if ok then passed := passed + 1; else failed := failed || 'server could not set coached'; end if;
 
   raise exception 'RLS TEST: % passed, % failed%', passed, coalesce(array_length(failed, 1), 0),
     case when array_length(failed, 1) > 0 then ': ' || array_to_string(failed, ' | ') else '' end;

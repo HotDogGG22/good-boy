@@ -1033,7 +1033,8 @@ async function pushQueue() {
 // Claude's feedback on sentences, and word requests Claude has turned into cards.
 async function pullReplies() {
   const news = [];
-  const since = (key, col) => (state.meta[key] ? `&${col}=gt.${encodeURIComponent(state.meta[key])}` : '');
+  // gte, not gt: replies saved in the same instant must not be skipped (repeats are ignored below).
+  const since = (key, col) => (state.meta[key] ? `&${col}=gte.${encodeURIComponent(state.meta[key])}` : '');
   const checked = await cloud.db.select('sentences', `select=client_id,feedback,checked_at&status=eq.checked&order=checked_at.asc&limit=50${since('feedbackAt', 'checked_at')}`);
   for (const r of checked || []) {
     const s = state.sentences.find(x => x.cid === r.client_id);

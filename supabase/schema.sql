@@ -300,3 +300,6 @@ grant execute on function public.is_friend(uuid), public.in_challenge(bigint), p
   public.add_friend(text), public.remove_friend(uuid), public.leave_challenge(bigint), public.delete_my_account(),
   public.create_challenge(text, text, int, int, uuid[], date)
   to authenticated;
+
+-- Tell the API to pick up the changes now.
+notify pgrst, 'reload schema';
