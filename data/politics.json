@@ -1,0 +1,1872 @@
+[
+  {
+    "id": "brinkmanship",
+    "term": "brinkmanship",
+    "kind": "word",
+    "pos": "noun",
+    "def": "pushing a dangerous situation to the edge of disaster to force the other side to back down",
+    "zh": "边缘政策；冒险施压策略",
+    "examples": [
+      "Both parties engaged in last-minute brinkmanship over the budget, refusing to compromise until hours before the deadline.",
+      "Analysts warned that nuclear brinkmanship between the two rivals could spiral out of control through a simple miscalculation."
+    ],
+    "cloze": {
+      "text": "Threatening to walk out of the treaty talks at the final hour was classic ___, and it nearly backfired.",
+      "answer": "brinkmanship"
+    },
+    "syn": [
+      "game of chicken",
+      "high-stakes bluffing"
+    ],
+    "ant": [
+      "conciliation",
+      "de-escalation"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Common collocations: 'nuclear brinkmanship', 'budget brinkmanship', 'engage in brinkmanship'. Usually critical in tone."
+  },
+  {
+    "id": "pander",
+    "term": "pander",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to tell people what they want to hear, or offer what pleases them, just to win support",
+    "zh": "迎合；讨好；投其所好",
+    "examples": [
+      "Critics accused the candidate of pandering to older voters by promising tax cuts the budget could not afford.",
+      "The film panders to its audience instead of challenging them, so it feels safe and forgettable."
+    ],
+    "cloze": {
+      "text": "Rather than ___ to the loudest voices on social media, the council chose to consult the whole community.",
+      "answer": "pandering"
+    },
+    "syn": [
+      "cater to",
+      "play to",
+      "curry favour with"
+    ],
+    "ant": [
+      "defy",
+      "challenge"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Always followed by 'to': pander to voters, pander to prejudice. Strongly disapproving."
+  },
+  {
+    "id": "backflip",
+    "term": "backflip",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a sudden, complete reversal of a policy or promise, especially by a government",
+    "zh": "政策大逆转；出尔反尔；180度大转弯",
+    "examples": [
+      "The government's backflip on the fuel tax came just two days after the treasurer insisted it would stay.",
+      "After weeks of complaints from parents, the school did a backflip and brought back the old uniform policy."
+    ],
+    "cloze": {
+      "text": "Opposition MPs mocked the minister's ___ on visa rules, reminding her she had called the policy 'non-negotiable' only last month.",
+      "answer": "backflip"
+    },
+    "syn": [
+      "U-turn",
+      "about-face",
+      "climbdown",
+      "reversal"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Australian media favourite; Britain prefers 'U-turn', America 'flip-flop'. Collocation: 'do a backflip on something'."
+  },
+  {
+    "id": "stonewall",
+    "term": "stonewall",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to deliberately delay or block an inquiry or discussion by refusing to answer or cooperate",
+    "zh": "拖延阻挠；拒不配合；搪塞",
+    "examples": [
+      "The department stonewalled journalists for months, refusing to release the documents until a tribunal ordered it to.",
+      "Whenever I ask my landlord about the broken heater, he just stonewalls me and changes the subject."
+    ],
+    "cloze": {
+      "text": "Committee members grew frustrated as the witness continued to ___, answering every question with 'I don't recall'.",
+      "answer": "stonewall"
+    },
+    "syn": [
+      "obstruct",
+      "stall",
+      "evade"
+    ],
+    "ant": [
+      "cooperate",
+      "come clean"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Collocations: 'stonewall an inquiry', 'stonewalling tactics'. Suggests stubborn, deliberate obstruction rather than honest ignorance."
+  },
+  {
+    "id": "grandstand",
+    "term": "grandstand",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to act or speak showily to impress an audience or the media, rather than to achieve anything",
+    "zh": "作秀；哗众取宠；装腔作势",
+    "examples": [
+      "Instead of asking the witness useful questions, several senators grandstanded for the cameras with long speeches.",
+      "Stop grandstanding in group meetings and help us actually finish the assignment."
+    ],
+    "cloze": {
+      "text": "The mayor accused councillors of ___ on the issue just to get their faces on the evening news.",
+      "answer": "grandstanding"
+    },
+    "syn": [
+      "showboat",
+      "posture",
+      "play to the gallery"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Literally the main seating area at a sports ground. Political use is always critical: 'political grandstanding'."
+  },
+  {
+    "id": "optics",
+    "term": "optics",
+    "kind": "word",
+    "pos": "noun",
+    "def": "how an action or situation looks to the public, regardless of its actual substance",
+    "zh": "公众观感；外界印象",
+    "examples": [
+      "Flying business class to a conference on poverty was bad optics, even though the trip was officially approved.",
+      "The optics of a closed-door meeting with lobbyists worried advisers, so they released the guest list."
+    ],
+    "cloze": {
+      "text": "The policy itself was sound, but the ___ of announcing it at a luxury resort were disastrous.",
+      "answer": "optics"
+    },
+    "syn": [
+      "appearances",
+      "public perception",
+      "image"
+    ],
+    "ant": [
+      "substance"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Usually paired with 'good' or 'bad': 'the optics are bad'. Implies style over substance."
+  },
+  {
+    "id": "disingenuous",
+    "term": "disingenuous",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "insincere; pretending to know less, or be more honest, than you really are",
+    "zh": "虚伪的；不真诚的；故作天真的",
+    "examples": [
+      "It is disingenuous for the minister to claim surprise at the report, since her office received it weeks ago.",
+      "Saying you 'just asked a question' is a bit disingenuous when the question was clearly meant to embarrass him."
+    ],
+    "cloze": {
+      "text": "The spokesperson's claim that nobody had read the warning was ___, given the emails that later surfaced.",
+      "answer": "disingenuous"
+    },
+    "syn": [
+      "insincere",
+      "duplicitous",
+      "misleading"
+    ],
+    "ant": [
+      "candid",
+      "sincere",
+      "ingenuous"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 3,
+    "note": "Stronger than 'insincere': suggests calculated pretence. Don't confuse with 'ingenuous' (innocently naive)."
+  },
+  {
+    "id": "equivocate",
+    "term": "equivocate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to use vague or ambiguous language deliberately to avoid committing yourself or telling the truth",
+    "zh": "含糊其辞；模棱两可；支吾搪塞",
+    "examples": [
+      "Asked directly whether he would serve a full term, the premier equivocated, saying only that 'nobody can predict the future'.",
+      "When I asked my flatmate if she had eaten my leftovers, she equivocated long enough for me to know the answer."
+    ],
+    "cloze": {
+      "text": "Voters want a clear yes or no on the new dam, but the candidates keep choosing to ___.",
+      "answer": "equivocate"
+    },
+    "syn": [
+      "hedge",
+      "prevaricate",
+      "waffle",
+      "beat around the bush"
+    ],
+    "ant": [
+      "commit",
+      "speak plainly"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "Not quite lying: you avoid a clear answer. Noun: 'equivocation'. Adjective 'unequivocal' means completely clear."
+  },
+  {
+    "id": "whitewash",
+    "term": "whitewash",
+    "kind": "word",
+    "pos": "noun",
+    "def": "an attempt to hide wrongdoing or make it seem less serious, often through a biased official inquiry",
+    "zh": "粉饰；掩盖真相；洗白",
+    "examples": [
+      "Victims' families dismissed the internal review as a whitewash that cleared every senior officer of blame.",
+      "Some historians argue that the museum's exhibition whitewashes the colonial era by leaving out the violence."
+    ],
+    "cloze": {
+      "text": "Unless the investigation is truly independent, the public will see it as a ___ designed to protect the agency.",
+      "answer": "whitewash"
+    },
+    "syn": [
+      "cover-up",
+      "glossing over",
+      "sanitising"
+    ],
+    "ant": [
+      "exposé",
+      "full disclosure"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Also a verb: 'whitewash history'. Compare 'greenwash' (fake environmental claims) and 'sportswashing'."
+  },
+  {
+    "id": "gaffe",
+    "term": "gaffe",
+    "kind": "word",
+    "pos": "noun",
+    "def": "an embarrassing public mistake, especially a careless remark by a politician",
+    "zh": "失言；失态；出洋相",
+    "examples": [
+      "The candidate's campaign never recovered from a gaffe in which he forgot the name of his own electorate.",
+      "Calling my lecturer 'Mum' in front of the whole class was my biggest gaffe of the semester."
+    ],
+    "cloze": {
+      "text": "The foreign minister's ___, calling the visiting leader by the wrong country's name, went viral within minutes.",
+      "answer": "gaffe"
+    },
+    "syn": [
+      "blunder",
+      "slip",
+      "faux pas"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Collocations: 'make a gaffe', 'gaffe-prone politician'. Lighter than 'scandal': embarrassing, not usually wrongdoing."
+  },
+  {
+    "id": "demagogue",
+    "term": "demagogue",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a leader who wins support by exploiting people's fears and prejudices rather than using reasoned argument",
+    "zh": "煽动家；蛊惑民心的政客",
+    "examples": [
+      "History offers many examples of demagogues who rose to power by blaming minorities for a nation's problems.",
+      "The novel's villain is a charismatic demagogue who turns a peaceful town against its newcomers."
+    ],
+    "cloze": {
+      "text": "A skilled ___ can turn economic anxiety into anger at outsiders with just a few slogans.",
+      "answer": "demagogue"
+    },
+    "syn": [
+      "rabble-rouser",
+      "agitator",
+      "firebrand"
+    ],
+    "ant": [
+      "statesman"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Related: 'demagoguery' (the tactics). Stronger and more negative than 'populist'."
+  },
+  {
+    "id": "oust",
+    "term": "oust",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to force someone out of a position of power, often suddenly or by a vote",
+    "zh": "罢免；赶下台；驱逐",
+    "examples": [
+      "The party room ousted its leader in a late-night ballot, just eighteen months after the election win.",
+      "The football club's members voted to oust the entire board after a disastrous season."
+    ],
+    "cloze": {
+      "text": "The general who seized power in the coup had himself been ___ by rival officers within a year.",
+      "answer": "ousted"
+    },
+    "syn": [
+      "topple",
+      "depose",
+      "unseat",
+      "remove"
+    ],
+    "ant": [
+      "install",
+      "reinstate",
+      "appoint"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Headline favourite because it is short. Often passive: 'was ousted as leader'. Noun: 'ouster' (mainly American)."
+  },
+  {
+    "id": "incumbent",
+    "term": "incumbent",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the person currently holding an official position, especially one seeking re-election",
+    "zh": "现任者；在任者",
+    "examples": [
+      "Incumbents usually enjoy an advantage because voters already know their names and their record.",
+      "The incumbent mayor lost her seat to a first-time candidate who campaigned on housing."
+    ],
+    "cloze": {
+      "text": "Defeating a popular ___ is hard, so the challenger focused on suburbs where frustration with the council was growing.",
+      "answer": "incumbent"
+    },
+    "syn": [
+      "officeholder",
+      "sitting member",
+      "current holder"
+    ],
+    "ant": [
+      "challenger",
+      "newcomer"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Also an adjective: 'the incumbent government'. 'Incumbency advantage' means the built-in edge of already being in office."
+  },
+  {
+    "id": "mandate",
+    "term": "mandate",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the authority voters give an elected government to carry out the policies it promised",
+    "zh": "选民授权；执政授权；委托",
+    "examples": [
+      "After winning by a huge margin, the new government claimed a clear mandate for its tax reforms.",
+      "The student union president said she had no mandate to support the strike without consulting members first."
+    ],
+    "cloze": {
+      "text": "Critics argued that winning just 35 per cent of the vote hardly gave the party a ___ for such radical change.",
+      "answer": "mandate"
+    },
+    "syn": [
+      "authority",
+      "endorsement",
+      "licence"
+    ],
+    "ant": [],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Collocations: 'claim a mandate', 'a mandate for change'. As a verb, 'mandate' means to officially require."
+  },
+  {
+    "id": "gerrymander",
+    "term": "gerrymander",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to redraw electoral boundaries unfairly so that one party gains an advantage",
+    "zh": "不公正地划分选区；操纵选区划分",
+    "examples": [
+      "The court ruled that the state's new map was gerrymandered to dilute the votes of minority communities.",
+      "Independent boundary commissions exist precisely so that politicians cannot gerrymander their own seats."
+    ],
+    "cloze": {
+      "text": "By packing opposition voters into a few districts, the ruling party managed to ___ its way to a majority.",
+      "answer": "gerrymander"
+    },
+    "syn": [
+      "rig",
+      "manipulate boundaries"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "Also a noun ('a gerrymander'). Australia now limits it through independent electoral boundary commissions."
+  },
+  {
+    "id": "bellwether",
+    "term": "bellwether",
+    "kind": "word",
+    "pos": "noun",
+    "def": "something that reliably signals future trends, such as an electorate that usually votes for the winning side",
+    "zh": "风向标；领头羊；指标性选区",
+    "examples": [
+      "Both leaders spent the final week in the bellwether seat, which has backed every winning government for decades.",
+      "Our tutor treats the first assignment as a bellwether for how the rest of the semester will go."
+    ],
+    "cloze": {
+      "text": "Pollsters watch the outer-suburban seat closely because it has been a reliable ___ of the national mood.",
+      "answer": "bellwether"
+    },
+    "syn": [
+      "barometer",
+      "indicator",
+      "litmus test"
+    ],
+    "ant": [],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "Originally the lead sheep wearing a bell. Typical collocations: 'bellwether seat', 'bellwether state'."
+  },
+  {
+    "id": "preselection",
+    "term": "preselection",
+    "kind": "word",
+    "pos": "noun",
+    "def": "in Australia, a party's internal process of choosing its official candidate for a particular seat",
+    "zh": "党内预选；候选人提名",
+    "examples": [
+      "The sitting member lost preselection to a local councillor after a bitter branch vote.",
+      "She spent years volunteering for the party before finally winning preselection for a winnable seat."
+    ],
+    "cloze": {
+      "text": "Factional bosses were accused of stacking local branches to make sure their ally won ___ for the safe seat.",
+      "answer": "preselection"
+    },
+    "syn": [
+      "nomination",
+      "candidate selection"
+    ],
+    "ant": [
+      "deselection"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Mainly Australian; the US equivalent is a 'primary'. Collocations: 'win', 'lose' or 'contest preselection'."
+  },
+  {
+    "id": "filibuster",
+    "term": "filibuster",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a tactic of giving extremely long speeches in a legislature to delay or block a vote",
+    "zh": "冗长发言阻挠议事；拉布；拖延战术",
+    "examples": [
+      "Opponents of the bill launched a filibuster, with one senator speaking for more than fifteen hours straight.",
+      "My groupmate filibustered our whole meeting, talking about his weekend until the room booking ran out."
+    ],
+    "cloze": {
+      "text": "Because the rules allow unlimited debate, a single determined senator can use a ___ to stall legislation for days.",
+      "answer": "filibuster"
+    },
+    "syn": [
+      "stalling tactic",
+      "obstruction",
+      "talking out"
+    ],
+    "ant": [
+      "cloture",
+      "guillotine"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Strongly linked to the US Senate. In Westminster parliaments, a 'guillotine' motion cuts debate short."
+  },
+  {
+    "id": "backbencher",
+    "term": "backbencher",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a member of parliament who is not a minister or a senior opposition spokesperson",
+    "zh": "后座议员；普通议员",
+    "examples": [
+      "Several government backbenchers privately warned that the policy would cost them their seats.",
+      "Despite being a backbencher for twenty years, he became one of parliament's most respected voices on health."
+    ],
+    "cloze": {
+      "text": "As a newly elected ___, she had little influence over policy but plenty of time for her constituents.",
+      "answer": "backbencher"
+    },
+    "syn": [
+      "rank-and-file MP",
+      "ordinary member"
+    ],
+    "ant": [
+      "frontbencher",
+      "minister"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Westminster term from where they sit. 'Backbench revolt' means ordinary MPs turning against their own leaders."
+  },
+  {
+    "id": "crossbench",
+    "term": "crossbench",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the independent and minor-party members of parliament who belong to neither the government nor the main opposition",
+    "zh": "中立议席；独立及小党议员",
+    "examples": [
+      "Without a Senate majority, the government needs support from the crossbench to pass any legislation.",
+      "Crossbench senators won extra funding for regional hospitals in exchange for their votes."
+    ],
+    "cloze": {
+      "text": "With twelve independents now sitting on the ___, neither major party can afford to ignore their demands.",
+      "answer": "crossbench"
+    },
+    "syn": [
+      "independents",
+      "minor parties"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "A member is a 'crossbencher'. Often decisive in Australia's Senate, where it frequently holds the balance of power."
+  },
+  {
+    "id": "table",
+    "term": "table",
+    "kind": "word",
+    "pos": "verb",
+    "def": "in British and Australian usage, to formally present a document or proposal for discussion",
+    "zh": "提交（议案、报告）；提出讨论",
+    "examples": [
+      "The minister tabled the long-awaited report in parliament on Tuesday, making its findings public.",
+      "At the club meeting, I tabled a proposal to move our events from Friday to Thursday nights."
+    ],
+    "cloze": {
+      "text": "The independent MP plans to ___ a private member's bill next week to strengthen whistleblower protections.",
+      "answer": "table"
+    },
+    "syn": [
+      "present",
+      "submit",
+      "put forward",
+      "introduce"
+    ],
+    "ant": [
+      "withdraw"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "Confusable! In American English, 'table' means the opposite: to postpone discussion indefinitely."
+  },
+  {
+    "id": "bipartisan",
+    "term": "bipartisan",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "supported by or involving both major political parties, which usually disagree",
+    "zh": "两党的；两党共同支持的；跨党派的",
+    "examples": [
+      "The bill to protect wetlands passed with rare bipartisan support after months of quiet negotiation.",
+      "Defence policy has traditionally been bipartisan, though that consensus is starting to fray."
+    ],
+    "cloze": {
+      "text": "A ___ committee, with equal members from both major parties, will review the electoral funding rules.",
+      "answer": "bipartisan"
+    },
+    "syn": [
+      "cross-party",
+      "two-party"
+    ],
+    "ant": [
+      "partisan",
+      "one-sided"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "'Cross-party' is the common British and Australian alternative. 'Non-partisan' means not linked to any party."
+  },
+  {
+    "id": "mandarin",
+    "term": "mandarin",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a powerful senior public servant, often portrayed as part of an unelected bureaucratic elite",
+    "zh": "高级官员；政府要员",
+    "examples": [
+      "Treasury mandarins reportedly warned the government that the scheme would cost far more than announced.",
+      "Ministers come and go, but the mandarins who run the department often stay for decades."
+    ],
+    "cloze": {
+      "text": "Canberra's most senior ___ were summoned to explain why the department had ignored repeated warnings.",
+      "answer": "mandarins"
+    },
+    "syn": [
+      "senior official",
+      "top bureaucrat",
+      "apparatchik"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "Same word as the language, from imperial Chinese officials. Often mildly critical: 'Canberra mandarins'."
+  },
+  {
+    "id": "powerbroker",
+    "term": "powerbroker",
+    "kind": "word",
+    "pos": "noun",
+    "def": "an influential person who controls support behind the scenes, especially in deciding who gets party positions",
+    "zh": "权力掮客；幕后操盘手；实权人物",
+    "examples": [
+      "Factional powerbrokers met over dinner to decide who would replace the retiring senator.",
+      "In the village, the old landowner was the real powerbroker, deciding who got jobs and favours."
+    ],
+    "cloze": {
+      "text": "Nobody becomes party leader without the support of a few ___ who quietly control the biggest blocs of votes.",
+      "answer": "powerbrokers"
+    },
+    "syn": [
+      "kingmaker",
+      "string-puller",
+      "fixer"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Common in Australian reporting on party factions. Also spelled 'power broker'. Slightly negative, implying backroom influence."
+  },
+  {
+    "id": "enshrine",
+    "term": "enshrine",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to protect a right, principle or idea by formally writing it into law or a constitution",
+    "zh": "（以法律）确立；载入（宪法）；奉为神圣",
+    "examples": [
+      "Freedom of the press is enshrined in many national constitutions, but Australia's has no explicit protection.",
+      "The club's founding values of inclusion are enshrined in its charter and repeated at every meeting."
+    ],
+    "cloze": {
+      "text": "Advocates want the right to a healthy environment to be ___ in law so future governments cannot simply remove it.",
+      "answer": "enshrined"
+    },
+    "syn": [
+      "codify",
+      "entrench",
+      "embed"
+    ],
+    "ant": [
+      "abolish",
+      "repeal"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Usually passive: 'enshrined in law', 'enshrined in the constitution'. Implies strong, lasting protection."
+  },
+  {
+    "id": "disenfranchise",
+    "term": "disenfranchise",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to take away someone's right to vote, or to make a group feel powerless and excluded",
+    "zh": "剥夺选举权；剥夺公民权；使失去话语权",
+    "examples": [
+      "Closing rural polling booths could disenfranchise voters who live hours from the nearest town.",
+      "Many young people feel disenfranchised, convinced that politicians never listen to anyone under thirty."
+    ],
+    "cloze": {
+      "text": "In some countries, prisoners are ___ for the length of their sentence and cannot vote at all.",
+      "answer": "disenfranchised"
+    },
+    "syn": [
+      "deprive of the vote",
+      "marginalise",
+      "exclude"
+    ],
+    "ant": [
+      "enfranchise",
+      "empower"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Often used loosely as 'disenfranchised' meaning alienated. 'Enfranchise' means to give the vote; 'franchise' can mean voting rights."
+  },
+  {
+    "id": "sabre-rattling",
+    "term": "sabre-rattling",
+    "kind": "word",
+    "pos": "noun",
+    "def": "aggressive threats or displays of military power meant to intimidate, without actually fighting",
+    "zh": "武力恫吓；炫耀武力",
+    "examples": [
+      "Large military drills near the border were widely seen as sabre-rattling ahead of the peace talks.",
+      "The union's talk of a nationwide strike is mostly sabre-rattling; members want a deal, not a fight."
+    ],
+    "cloze": {
+      "text": "Despite months of ___ and missile tests, neither government appears to want a real war.",
+      "answer": "sabre-rattling"
+    },
+    "syn": [
+      "posturing",
+      "muscle-flexing",
+      "brinkmanship"
+    ],
+    "ant": [
+      "conciliation",
+      "de-escalation"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "American spelling is 'saber-rattling'. Implies the threats are largely for show, unlike 'brinkmanship', which risks real conflict."
+  },
+  {
+    "id": "rapprochement",
+    "term": "rapprochement",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the re-establishment of friendly relations between two countries or groups after a period of hostility",
+    "zh": "和解；恢复友好关系；修好",
+    "examples": [
+      "The surprise visit signalled a cautious rapprochement between the two neighbours after a decade of frozen ties.",
+      "After years of not speaking, the two brothers reached a quiet rapprochement at their father's funeral."
+    ],
+    "cloze": {
+      "text": "Trade talks and the reopening of embassies suggest a genuine ___ is under way between the former rivals.",
+      "answer": "rapprochement"
+    },
+    "syn": [
+      "reconciliation",
+      "détente",
+      "thaw"
+    ],
+    "ant": [
+      "estrangement",
+      "rupture",
+      "hostility"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "French loanword; pronounced 'ra-PROSH-mon'. Close to 'détente', which means an easing of tension rather than friendship."
+  },
+  {
+    "id": "realpolitik",
+    "term": "realpolitik",
+    "kind": "word",
+    "pos": "noun",
+    "def": "politics based on practical power and national interest rather than on moral principles or ideology",
+    "zh": "现实政治；权力政治；务实外交",
+    "examples": [
+      "Signing a trade deal with a regime it had condemned for abuses was pure realpolitik, critics said.",
+      "In a world of realpolitik, small nations often have to choose between principles and protection."
+    ],
+    "cloze": {
+      "text": "Idealists wanted sanctions, but the foreign ministry's cold ___ won out: the gas contracts were simply too important.",
+      "answer": "realpolitik"
+    },
+    "syn": [
+      "pragmatism",
+      "power politics",
+      "political realism"
+    ],
+    "ant": [
+      "idealism",
+      "moralism"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "academic"
+    ],
+    "level": 3,
+    "note": "German loanword. Can be neutral (hard-headed pragmatism) or critical (abandoning values for advantage)."
+  },
+  {
+    "id": "pariah",
+    "term": "pariah",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a person, group or country that is rejected and avoided by others because of its behaviour",
+    "zh": "被排斥者；遭唾弃者；国际弃儿",
+    "examples": [
+      "After the coup, the military government became an international pariah, shunned by its neighbours and trading partners.",
+      "Once the leaked messages appeared, the former influencer became a pariah in the online community he had built."
+    ],
+    "cloze": {
+      "text": "Diplomats feared that rejecting the treaty would turn the small nation into a ___, isolated from its allies.",
+      "answer": "pariah"
+    },
+    "syn": [
+      "outcast",
+      "persona non grata",
+      "untouchable"
+    ],
+    "ant": [
+      "darling",
+      "favourite"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Common collocations: 'pariah state', 'international pariah', 'treated like a pariah'."
+  },
+  {
+    "id": "groundswell",
+    "term": "groundswell",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a sudden, widespread growth of public feeling or support, usually rising from ordinary people",
+    "zh": "（民意）高涨；激增的支持；民意浪潮",
+    "examples": [
+      "A groundswell of support from local residents forced the council to save the historic library.",
+      "The independent candidate rode a groundswell of frustration with the major parties all the way to parliament."
+    ],
+    "cloze": {
+      "text": "What began as a single student's petition turned into a national ___ of anger over rising rents.",
+      "answer": "groundswell"
+    },
+    "syn": [
+      "upsurge",
+      "surge",
+      "wave",
+      "outpouring"
+    ],
+    "ant": [
+      "apathy",
+      "decline"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Usually 'a groundswell of support', 'opposition' or 'anger'. Suggests grassroots energy, not top-down organisation."
+  },
+  {
+    "id": "agitate",
+    "term": "agitate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to campaign publicly and persistently to bring about a political or social change",
+    "zh": "鼓动；奔走呼吁；煽动",
+    "examples": [
+      "For decades, women's groups agitated for the right to vote, holding rallies and lobbying sympathetic MPs.",
+      "Students have been agitating for cheaper public transport passes since the fares went up last year."
+    ],
+    "cloze": {
+      "text": "Residents began to ___ for a new traffic light after a child was nearly hit outside the school.",
+      "answer": "agitate"
+    },
+    "syn": [
+      "campaign",
+      "push",
+      "lobby",
+      "press"
+    ],
+    "ant": [
+      "acquiesce"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Use 'agitate for' (a change) or 'against'. The noun 'agitator' is often negative, suggesting a troublemaker."
+  },
+  {
+    "id": "tokenism",
+    "term": "tokenism",
+    "kind": "word",
+    "pos": "noun",
+    "def": "making only a symbolic effort, such as including one minority member, to appear fair or inclusive",
+    "zh": "装点门面；象征性举措；表面文章",
+    "examples": [
+      "Appointing a single young person to the advisory board was dismissed as tokenism by youth groups.",
+      "The festival wants real diversity on stage, not tokenism that disappears once the photos are taken."
+    ],
+    "cloze": {
+      "text": "Activists said one consultation meeting with residents was mere ___, since the plans had already been approved.",
+      "answer": "tokenism"
+    },
+    "syn": [
+      "window dressing",
+      "lip service",
+      "box-ticking"
+    ],
+    "ant": [
+      "genuine inclusion",
+      "substantive change"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Adjective: 'token', as in 'a token gesture' or 'the token woman on the panel'."
+  },
+  {
+    "id": "astroturfing",
+    "term": "astroturfing",
+    "kind": "word",
+    "pos": "noun",
+    "def": "creating a fake grassroots campaign while hiding who is really organising and funding it",
+    "zh": "伪草根运动；人造民意；水军造势",
+    "examples": [
+      "Researchers traced thousands of 'concerned parent' accounts to a single marketing firm, a textbook case of astroturfing.",
+      "The so-called community campaign was exposed as astroturfing, secretly funded by a developer who wanted the land rezoned."
+    ],
+    "cloze": {
+      "text": "Hundreds of identical letters supposedly from 'ordinary voters' raised suspicions of ___ by an industry lobby group.",
+      "answer": "astroturfing"
+    },
+    "syn": [
+      "fake grassroots",
+      "manufactured support",
+      "sock-puppetry"
+    ],
+    "ant": [
+      "grassroots activism"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "A pun on AstroTurf, a brand of artificial grass: fake 'grassroots'. Common with bots and fake reviews."
+  },
+  {
+    "id": "cronyism",
+    "term": "cronyism",
+    "kind": "word",
+    "pos": "noun",
+    "def": "unfairly giving jobs, contracts or favours to friends and political allies rather than the best candidates",
+    "zh": "任人唯亲；裙带关系",
+    "examples": [
+      "The appointment of three former party staffers to the tribunal sparked accusations of cronyism.",
+      "Promotions at the company depend more on cronyism than talent, so the best people keep leaving."
+    ],
+    "cloze": {
+      "text": "An independent panel now vets board appointments to prevent ___ and restore public trust.",
+      "answer": "cronyism"
+    },
+    "syn": [
+      "favouritism",
+      "nepotism",
+      "patronage",
+      "jobs for the boys"
+    ],
+    "ant": [
+      "meritocracy",
+      "impartiality"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "'Nepotism' specifically favours family members; 'cronyism' favours friends and associates."
+  },
+  {
+    "id": "pork-barrelling",
+    "term": "pork-barrelling",
+    "kind": "word",
+    "pos": "noun",
+    "def": "directing public money to particular electorates to win votes rather than according to genuine need",
+    "zh": "政治分肥；拨款拉票",
+    "examples": [
+      "An audit found most community grants flowed to marginal seats just before the election, fuelling claims of pork-barrelling.",
+      "Both major parties have been accused of pork-barrelling, promising car parks and sports clubs in seats they need to win."
+    ],
+    "cloze": {
+      "text": "Funding a new stadium in a swinging electorate weeks before polling day looked like blatant ___ to most commentators.",
+      "answer": "pork-barrelling"
+    },
+    "syn": [
+      "vote-buying",
+      "patronage",
+      "rorting"
+    ],
+    "ant": [
+      "needs-based funding"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "US spelling 'pork-barreling'. Australian media also use the slang 'rort' for misusing public money."
+  },
+  {
+    "id": "walk-back",
+    "term": "walk back",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to retreat from or soften something you said earlier, without fully admitting it was wrong",
+    "zh": "收回（言论）；改口；软化立场",
+    "examples": [
+      "The spokesperson walked back the minister's comments, saying she had been 'misunderstood' by reporters.",
+      "After the backlash, the café walked back its plan to charge extra for oat milk."
+    ],
+    "cloze": {
+      "text": "Within hours, aides were scrambling to ___ the senator's claim that the scheme would be scrapped.",
+      "answer": "walk back"
+    },
+    "syn": [
+      "backtrack on",
+      "row back on",
+      "retract",
+      "soften"
+    ],
+    "ant": [
+      "double down",
+      "reaffirm"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Separable: 'walk the comments back' or 'walk back the comments'. Noun: 'a walk-back'. Softer than 'retract'."
+  },
+  {
+    "id": "double-down",
+    "term": "double down",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to become even more committed to a position or action, especially after it has been criticised",
+    "zh": "变本加厉；加倍坚持；一意孤行",
+    "examples": [
+      "Rather than apologise, the candidate doubled down on his controversial remarks at the next rally.",
+      "When my parents questioned my plan to switch degrees, I doubled down and enrolled in two extra subjects."
+    ],
+    "cloze": {
+      "text": "Facing a storm of criticism, the government chose to ___ on the policy instead of reconsidering it.",
+      "answer": "double down"
+    },
+    "syn": [
+      "dig in",
+      "stick to your guns",
+      "intensify"
+    ],
+    "ant": [
+      "walk back",
+      "back down",
+      "backtrack"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 1,
+    "note": "From blackjack, where you double your bet. Usually 'double down on something'; often implies stubbornness."
+  },
+  {
+    "id": "dog-whistle",
+    "term": "dog whistle",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "coded political language that seems harmless to most people but sends a hidden message to a targeted group",
+    "zh": "狗哨政治；隐晦的煽动信号；政治暗语",
+    "examples": [
+      "Commentators argued that the slogan was a dog whistle designed to stir up resentment without saying anything openly offensive.",
+      "The phrase sounded innocent to me, but my friend explained it was a well-known dog whistle online."
+    ],
+    "cloze": {
+      "text": "Experts on extremism said the coded reference in the advertisement was a ___ aimed at a small, radical audience.",
+      "answer": "dog whistle"
+    },
+    "syn": [
+      "coded message",
+      "code word",
+      "veiled appeal"
+    ],
+    "ant": [
+      "plain speaking"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Like a whistle only dogs can hear. Also 'dog-whistle politics' and the verb 'to dog-whistle'."
+  },
+  {
+    "id": "water-down",
+    "term": "water down",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to weaken a plan, law or statement, usually to make it more acceptable to opponents",
+    "zh": "削弱；淡化；打折扣",
+    "examples": [
+      "The final climate bill was heavily watered down to win the support of crossbench senators.",
+      "The landlord watered down his promise of a full renovation to 'a fresh coat of paint'."
+    ],
+    "cloze": {
+      "text": "Activists accused the minister of trying to ___ the integrity commission's powers before it had even begun work.",
+      "answer": "water down"
+    },
+    "syn": [
+      "dilute",
+      "weaken",
+      "soften",
+      "tone down"
+    ],
+    "ant": [
+      "strengthen",
+      "toughen"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 1,
+    "note": "Very common as an adjective: 'a watered-down version of the bill'. Implies the result disappoints."
+  },
+  {
+    "id": "lame-duck",
+    "term": "lame duck",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "an official or government still in office but with little power, usually because their term is ending",
+    "zh": "跛脚鸭；任期将满的失势官员",
+    "examples": [
+      "Having already announced his retirement, the leader was a lame duck, unable to push any major reforms through.",
+      "Nobody listened to the outgoing captain at training; with two weeks left, he was a lame duck."
+    ],
+    "cloze": {
+      "text": "Once his successor was chosen, the outgoing chairman became a ___ whose decisions nobody took seriously.",
+      "answer": "lame duck"
+    },
+    "syn": [
+      "outgoing leader",
+      "spent force"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Often hyphenated before a noun: 'a lame-duck government', 'a lame-duck session'."
+  },
+  {
+    "id": "toe-the-party-line",
+    "term": "toe the party line",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to publicly support your party's official position, even if you personally disagree",
+    "zh": "遵循党的路线；与党保持一致",
+    "examples": [
+      "Several MPs privately oppose the plan, but in public they continue to toe the party line.",
+      "Junior ministers who refuse to toe the party line rarely stay in cabinet for long."
+    ],
+    "cloze": {
+      "text": "Despite her doubts about the bill, the senator decided to ___ and voted with her colleagues.",
+      "answer": "toe the party line"
+    },
+    "syn": [
+      "fall into line",
+      "follow the party line",
+      "stay on message"
+    ],
+    "ant": [
+      "cross the floor",
+      "rebel",
+      "break ranks"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 1,
+    "note": "Spelled 'toe', not 'tow': you put your toes on the line. Shorter: 'toe the line'."
+  },
+  {
+    "id": "cross-the-floor",
+    "term": "cross the floor",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "in parliament, to vote with the opposing side against your own party",
+    "zh": "倒戈投票；投票反对本党",
+    "examples": [
+      "Two government senators crossed the floor to vote against the bill, embarrassing their own leadership.",
+      "In some parties, MPs who cross the floor risk losing preselection or even being expelled."
+    ],
+    "cloze": {
+      "text": "Rather than support a policy she believed would hurt her electorate, the backbencher decided to ___.",
+      "answer": "cross the floor"
+    },
+    "syn": [
+      "break ranks",
+      "rebel",
+      "defect"
+    ],
+    "ant": [
+      "toe the party line"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Westminster term: MPs physically move across the chamber. In Britain it can also mean switching parties."
+  },
+  {
+    "id": "hung-parliament",
+    "term": "hung parliament",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a result in which no single party wins enough seats to govern with a majority",
+    "zh": "悬浮议会；无多数议会",
+    "examples": [
+      "The election produced a hung parliament, leaving both major parties scrambling to win over independents.",
+      "Polls suggest a hung parliament is likely, so the crossbench could decide who forms government."
+    ],
+    "cloze": {
+      "text": "Because neither side won a majority, the country faced its first ___ in decades.",
+      "answer": "hung parliament"
+    },
+    "syn": [
+      "minority parliament",
+      "balanced parliament"
+    ],
+    "ant": [
+      "majority government"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Usually leads to a 'minority government' or 'coalition'. Like a 'hung jury', it means no clear decision."
+  },
+  {
+    "id": "leadership-spill",
+    "term": "leadership spill",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "in Australia, a party-room vote that declares the top positions vacant so rivals can challenge",
+    "zh": "党内领导层改选；党魁挑战投票",
+    "examples": [
+      "Just two years into the term, backbenchers called a leadership spill and replaced the prime minister overnight.",
+      "Foreign visitors are often baffled by how often leadership spills topple Australian prime ministers between elections."
+    ],
+    "cloze": {
+      "text": "Rumours of a ___ swept Parliament House after the leader's approval rating fell to a record low.",
+      "answer": "leadership spill"
+    },
+    "syn": [
+      "leadership challenge",
+      "party-room coup"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Distinctly Australian. 'Call a spill', 'survive a spill'. Britain says 'leadership contest' or 'challenge'."
+  },
+  {
+    "id": "captains-call",
+    "term": "captain's call",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a decision a leader makes alone, without consulting colleagues, often controversially",
+    "zh": "独断决定；领导拍板",
+    "examples": [
+      "The decision to cancel the project was a captain's call, and several cabinet ministers learned about it from the media.",
+      "We couldn't agree on a restaurant, so our group leader made a captain's call and booked dumplings."
+    ],
+    "cloze": {
+      "text": "Colleagues were furious that such a major appointment was made as a ___, with no discussion in cabinet.",
+      "answer": "captain's call"
+    },
+    "syn": [
+      "unilateral decision",
+      "executive decision"
+    ],
+    "ant": [
+      "consensus decision",
+      "collective decision"
+    ],
+    "formality": "casual",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Common in Australian politics, borrowed from sport. Usually implies arrogance; in casual use it can be neutral."
+  },
+  {
+    "id": "kick-the-can-down-the-road",
+    "term": "kick the can down the road",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to delay dealing with a difficult problem, leaving it for later or for someone else",
+    "zh": "拖延问题；把难题推给以后",
+    "examples": [
+      "By ordering yet another review, the government is simply kicking the can down the road on aged-care reform.",
+      "I keep kicking the can down the road with my thesis, and now the deadline is next week."
+    ],
+    "cloze": {
+      "text": "Every new government promises to fix the water crisis, but most just ___ to avoid unpopular decisions.",
+      "answer": "kick the can down the road"
+    },
+    "syn": [
+      "put off",
+      "procrastinate",
+      "stall",
+      "defer"
+    ],
+    "ant": [
+      "bite the bullet",
+      "grasp the nettle",
+      "tackle head-on"
+    ],
+    "formality": "casual",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 1,
+    "note": "Implies the problem will grow while ignored. 'Grasp the nettle' (British) means tackling it bravely instead."
+  },
+  {
+    "id": "political-capital",
+    "term": "political capital",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "the trust, goodwill and influence a politician builds up and can use to achieve goals",
+    "zh": "政治资本；政治信誉",
+    "examples": [
+      "The new premier spent much of her political capital on the unpopular hospital merger in her first year.",
+      "Winning the student union election gave her enough political capital to push through the club funding changes."
+    ],
+    "cloze": {
+      "text": "After the scandal, the minister had little ___ left and struggled to win support for any new idea.",
+      "answer": "political capital"
+    },
+    "syn": [
+      "clout",
+      "goodwill",
+      "credibility",
+      "leverage"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Treated like money: you 'spend', 'build up', 'squander' or 'run out of' political capital."
+  },
+  {
+    "id": "trial-balloon",
+    "term": "trial balloon",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "an idea or plan released informally to test public reaction before officially committing to it",
+    "zh": "试探性气球；试探舆论的风声",
+    "examples": [
+      "The leaked plan to ban phones in all schools looked like a trial balloon, floated to gauge public reaction.",
+      "Before proposing a group holiday officially, I floated a trial balloon in the chat to see who was interested."
+    ],
+    "cloze": {
+      "text": "Officials floated the idea of a congestion charge as a ___, then quietly dropped it after angry talkback calls.",
+      "answer": "trial balloon"
+    },
+    "syn": [
+      "feeler",
+      "test of opinion",
+      "kite-flying"
+    ],
+    "ant": [
+      "formal announcement"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "Usually 'float a trial balloon'. British journalists also say 'fly a kite' for the same tactic."
+  },
+  {
+    "id": "political-football",
+    "term": "political football",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "an issue that parties fight over for their own advantage instead of genuinely trying to solve it",
+    "zh": "政治皮球；政治角力的工具",
+    "examples": [
+      "Health workers begged both sides to stop turning hospital waiting lists into a political football.",
+      "The new stadium has become a political football, with each council blaming the other for the delays."
+    ],
+    "cloze": {
+      "text": "Childcare funding has become a ___, kicked back and forth between federal and state governments for years.",
+      "answer": "political football"
+    },
+    "syn": [
+      "bone of contention",
+      "hot potato",
+      "wedge issue"
+    ],
+    "ant": [
+      "bipartisan issue"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 2,
+    "note": "Usually critical, suggesting real people suffer while politicians score points. 'Play politics with' is similar."
+  },
+  {
+    "id": "hold-the-balance-of-power",
+    "term": "hold the balance of power",
+    "kind": "collocation",
+    "pos": "verb phrase",
+    "def": "to have enough votes, as a small group, to decide which side wins or which laws pass",
+    "zh": "掌握关键票；举足轻重；左右大局",
+    "examples": [
+      "With the Senate evenly split, three independents hold the balance of power on every contested bill.",
+      "In our share house, the cat-loving flatmate holds the balance of power whenever we vote on pets."
+    ],
+    "cloze": {
+      "text": "Minor parties are expected to ___ in the upper house, giving them real leverage over the budget.",
+      "answer": "hold the balance of power"
+    },
+    "syn": [
+      "be the swing vote",
+      "be the kingmaker"
+    ],
+    "ant": [],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Common in Australian Senate reporting; those who hold it are often called 'kingmakers'."
+  },
+  {
+    "id": "wedge-issue",
+    "term": "wedge issue",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a divisive topic raised deliberately to split an opponent's supporters or expose disagreements within their party",
+    "zh": "楔子议题；分化性议题",
+    "examples": [
+      "Strategists saw energy policy as the perfect wedge issue, forcing rivals to choose between city and country voters.",
+      "The opposition leader defused the wedge issue by allowing a conscience vote, so her party could not be split."
+    ],
+    "cloze": {
+      "text": "By forcing a vote on the controversial topic, the government hoped to turn it into a ___ that would divide the opposition.",
+      "answer": "wedge issue"
+    },
+    "syn": [
+      "hot-button issue",
+      "divisive issue"
+    ],
+    "ant": [
+      "unifying issue",
+      "consensus issue"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Related: 'wedge politics' and the verb 'to wedge' an opponent, both common in Australian reporting."
+  },
+  {
+    "id": "extend-an-olive-branch",
+    "term": "extend an olive branch",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to make a gesture or offer showing you want peace or reconciliation with an opponent",
+    "zh": "伸出橄榄枝；示好求和",
+    "examples": [
+      "The new president extended an olive branch to the neighbouring country by releasing its detained fishermen.",
+      "After our argument, I extended an olive branch by buying my housemate her favourite bubble tea."
+    ],
+    "cloze": {
+      "text": "Hoping to restart talks, the union ___ by dropping its demand for a four-day week.",
+      "answer": "extended an olive branch"
+    },
+    "syn": [
+      "make peace overtures",
+      "hold out a hand",
+      "offer a truce"
+    ],
+    "ant": [
+      "throw down the gauntlet",
+      "escalate"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 1,
+    "note": "Also 'offer' or 'hold out an olive branch'. Chinese uses the same image: 伸出橄榄枝."
+  },
+  {
+    "id": "soft-power",
+    "term": "soft power",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a country's ability to influence others through culture, values and attraction rather than force or money",
+    "zh": "软实力",
+    "examples": [
+      "Film, music and universities are major sources of soft power, attracting students and admirers from around the world.",
+      "Hosting the Olympics was partly an exercise in soft power, designed to improve the nation's image abroad."
+    ],
+    "cloze": {
+      "text": "Through scholarships for foreign students and a globally popular music industry, the small nation has built remarkable ___.",
+      "answer": "soft power"
+    },
+    "syn": [
+      "cultural influence",
+      "public diplomacy"
+    ],
+    "ant": [
+      "hard power",
+      "coercion"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "academic"
+    ],
+    "level": 1,
+    "note": "Opposite: 'hard power' (military or economic pressure). Collocations: 'exercise', 'project' or 'wield soft power'."
+  },
+  {
+    "id": "due-process",
+    "term": "due process",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "fair legal procedures that authorities must follow before punishing someone or taking away their rights",
+    "zh": "正当程序；正当法律程序",
+    "examples": [
+      "Human rights lawyers argued that detaining people for months without charge violated basic due process.",
+      "Even if the student cheated, the university must follow due process and let him respond to the evidence."
+    ],
+    "cloze": {
+      "text": "The court ruled that cancelling the visa without a hearing denied the applicant ___.",
+      "answer": "due process"
+    },
+    "syn": [
+      "procedural fairness",
+      "natural justice",
+      "fair hearing"
+    ],
+    "ant": [
+      "arbitrary punishment",
+      "summary justice"
+    ],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Australian law usually says 'procedural fairness' or 'natural justice'; 'due process' is the American constitutional term."
+  },
+  {
+    "id": "pay-lip-service",
+    "term": "pay lip service",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to say you support something without doing anything real to make it happen",
+    "zh": "口头支持；空口说白话；嘴上说说",
+    "examples": [
+      "Environmental groups say the summit merely paid lip service to climate action, with no binding targets.",
+      "My manager pays lip service to work-life balance but still emails us at midnight."
+    ],
+    "cloze": {
+      "text": "Politicians often ___ to the needs of regional towns during campaigns, then forget them once elected.",
+      "answer": "pay lip service"
+    },
+    "syn": [
+      "give token support",
+      "make empty promises",
+      "go through the motions"
+    ],
+    "ant": [
+      "follow through",
+      "walk the talk"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "speaking"
+    ],
+    "level": 1,
+    "note": "Always 'pay lip service to something'. Lip service is about words; 'tokenism' is about symbolic actions."
+  },
+  {
+    "id": "quid-pro-quo",
+    "term": "quid pro quo",
+    "kind": "phrase",
+    "pos": "noun phrase",
+    "def": "something given or done in exchange for something else, often implying an improper political deal",
+    "zh": "交换条件；利益交换",
+    "examples": [
+      "Investigators are examining whether the donation was part of a quid pro quo for the government contract.",
+      "Our study group runs on quid pro quo: I edit their essays and they explain statistics to me."
+    ],
+    "cloze": {
+      "text": "The senator denied any ___, insisting that her vote had nothing to do with the company's donation.",
+      "answer": "quid pro quo"
+    },
+    "syn": [
+      "trade-off",
+      "exchange",
+      "reciprocal deal"
+    ],
+    "ant": [],
+    "formality": "formal",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 2,
+    "note": "Latin for 'something for something'. Neutral in law and business, but suspicious in political reporting."
+  },
+  {
+    "id": "swinging-voter",
+    "term": "swinging voter",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a person who doesn't reliably support one party and may switch sides between elections",
+    "zh": "摇摆选民；游离选民",
+    "examples": [
+      "Both leaders spent the final week courting swinging voters in the outer suburbs.",
+      "As a swinging voter, my aunt reads every party's policies before deciding, which takes her weeks."
+    ],
+    "cloze": {
+      "text": "Campaign strategists ignore safe seats and pour money into ads aimed at ___ in marginal electorates.",
+      "answer": "swinging voters"
+    },
+    "syn": [
+      "swing voter",
+      "floating voter",
+      "undecided voter"
+    ],
+    "ant": [
+      "rusted-on voter",
+      "party loyalist"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Mainly Australian; Britain prefers 'floating voter', America 'swing voter'. Loyal supporters are 'rusted-on' voters."
+  },
+  {
+    "id": "tit-for-tat",
+    "term": "tit-for-tat",
+    "kind": "idiom",
+    "pos": "adjective phrase",
+    "def": "done in retaliation, with each side answering the other's harmful action with a similar one",
+    "zh": "以牙还牙的；针锋相对的",
+    "examples": [
+      "The two countries engaged in tit-for-tat expulsions, each sending home a dozen of the other's diplomats.",
+      "The siblings' tit-for-tat pranks escalated until their mum confiscated both their phones."
+    ],
+    "cloze": {
+      "text": "Each side closed a consulate in ___ moves that pushed relations to their lowest point in decades.",
+      "answer": "tit-for-tat"
+    },
+    "syn": [
+      "retaliatory",
+      "reciprocal",
+      "eye-for-an-eye"
+    ],
+    "ant": [
+      "conciliatory",
+      "de-escalatory"
+    ],
+    "formality": "neutral",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 1,
+    "note": "Hyphenated before a noun ('tit-for-tat sanctions'); as a noun it's 'tit for tat' without hyphens."
+  },
+  {
+    "id": "dorothy-dixer",
+    "term": "Dorothy Dixer",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "in Australian parliament, a pre-arranged question from a government MP, letting a minister boast or attack opponents",
+    "zh": "安排好的提问；托儿式提问",
+    "examples": [
+      "Question Time was dominated by Dorothy Dixers, with ministers reading prepared attacks on the opposition.",
+      "The interview felt like a Dorothy Dixer: the host lobbed easy questions and the CEO recited his talking points."
+    ],
+    "cloze": {
+      "text": "A backbencher asked the minister to 'update the House on the government's success', a classic ___ scripted by the minister's own staff.",
+      "answer": "Dorothy Dixer"
+    },
+    "syn": [
+      "planted question",
+      "patsy question",
+      "softball question"
+    ],
+    "ant": [
+      "gotcha question",
+      "hostile question"
+    ],
+    "formality": "casual",
+    "tags": [
+      "politics",
+      "reading"
+    ],
+    "level": 3,
+    "note": "Named after Dorothy Dix, an American advice columnist said to write her own readers' questions."
+  }
+]

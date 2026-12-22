@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "headwind",
+    "term": "headwind",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a factor that makes progress or growth harder, especially for a company, market or economy",
+    "zh": "不利因素；逆风；阻力",
+    "examples": [
+      "Management warned that currency headwinds could shave several percentage points off revenue growth this year.",
+      "As a new graduate entering a weak job market, she faced plenty of headwinds."
+    ],
+    "cloze": {
+      "text": "Despite strong user growth, the company flagged rising marketing costs as a key ___ for next year.",
+      "answer": "headwind"
+    },
+    "syn": ["obstacle", "drag", "impediment"],
+    "ant": ["tailwind"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "Usually plural in market news: 'faces headwinds'. Its opposite, 'tailwind', is a helpful force."
+  },
+  {
+    "id": "bellwether",
+    "term": "bellwether",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a company, stock or indicator seen as signalling the direction of a wider market or trend",
+    "zh": "风向标；领头羊；指标股",
+    "examples": [
+      "As a bellwether for global tech spending, the chipmaker's results can move the entire Nasdaq.",
+      "December retail sales are a bellwether for how confident households really feel."
+    ],
+    "cloze": {
+      "text": "Because it supplies almost every industry, the freight company is treated as a ___ for the whole economy.",
+      "answer": "bellwether"
+    },
+    "syn": ["barometer", "indicator", "trendsetter"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["finance", "reading"],
+    "level": 3,
+    "note": "Originally the lead sheep wearing a bell. Common pattern: 'seen as a bellwether for' something."
+  },
+  {
+    "id": "guidance",
+    "term": "guidance",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a company's own forecast of its future revenue or profit, given to investors",
+    "zh": "业绩指引；业绩预期",
+    "examples": [
+      "The stock jumped 15% after management raised its full-year revenue guidance.",
+      "Investors ignored the strong quarter and focused on the weak guidance for the next three months."
+    ],
+    "cloze": {
+      "text": "Even though profit beat expectations, shares fell because the company cut its ___ for the rest of the year.",
+      "answer": "guidance"
+    },
+    "syn": ["outlook", "forecast", "projection"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "Companies 'raise', 'reaffirm' or 'cut' guidance. Central banks give 'forward guidance' about future interest rates."
+  },
+  {
+    "id": "sandbag",
+    "term": "sandbag",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to deliberately downplay your ability or forecasts so that later results look impressive",
+    "zh": "故意压低预期；保守给出指引；故意隐藏实力",
+    "examples": [
+      "Some analysts think management sandbagged its guidance so it can beat forecasts again next quarter.",
+      "He sandbagged in the practice match, then surprised everyone with his speed in the final."
+    ],
+    "cloze": {
+      "text": "The company has beaten its own targets for twelve straight quarters, so investors suspect it likes to ___ its forecasts.",
+      "answer": "sandbag"
+    },
+    "syn": ["lowball", "underpromise", "play down"],
+    "ant": ["overpromise"],
+    "formality": "casual",
+    "tags": ["finance", "speaking"],
+    "level": 3,
+    "note": "The strategy is summed up as 'underpromise and overdeliver'. Informal; mostly used in business and sport."
+  },
+  {
+    "id": "price-in",
+    "term": "price in",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to already reflect an expected event in an asset's current value before the event happens",
+    "zh": "（市场）已消化；已计入价格",
+    "examples": [
+      "A rate cut next month is already priced in, so the announcement itself may barely move the market.",
+      "I'd already priced in a delay at the airport, so the two-hour wait didn't bother me."
+    ],
+    "cloze": {
+      "text": "The share price barely moved on the bad news because the market had ___ a weak quarter weeks ago.",
+      "answer": "priced in"
+    },
+    "syn": ["factor in", "discount", "anticipate"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "Often passive: 'already priced in', 'fully priced in'. Explains why prices sometimes fall on good news."
+  },
+  {
+    "id": "rout",
+    "term": "rout",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a sudden, heavy and widespread fall in prices as investors sell in a hurry",
+    "zh": "暴跌；溃败；大抛售",
+    "examples": [
+      "The tech rout wiped billions off the value of retirement savings in just two days.",
+      "Bitcoin's weekend rout dragged crypto-related shares sharply lower on Monday morning."
+    ],
+    "cloze": {
+      "text": "Bond yields spiked overnight, triggering a ___ in property stocks that erased a year of gains.",
+      "answer": "rout"
+    },
+    "syn": ["sell-off", "slump", "crash", "meltdown"],
+    "ant": ["rally"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Rhymes with 'out'; don't confuse with 'route'. Also means a crushing defeat in sport."
+  },
+  {
+    "id": "capitulation",
+    "term": "capitulation",
+    "kind": "word",
+    "pos": "noun",
+    "def": "giving in completely; in markets, the final wave of panic selling when investors give up",
+    "zh": "投降式抛售；恐慌性抛售；认输",
+    "examples": [
+      "Some analysts saw the record trading volume as a sign of capitulation, meaning the bottom might be near.",
+      "Dad's capitulation to our demands for a puppy took less than a week."
+    ],
+    "cloze": {
+      "text": "Traders waited for one last wave of panic selling, a true ___, before buying back into the market.",
+      "answer": "capitulation"
+    },
+    "syn": ["surrender", "giving in", "panic selling"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["finance", "reading"],
+    "level": 3,
+    "note": "Verb: 'capitulate' (to give in). Sounds formal or humorous in daily speech, where 'give in' is usual."
+  },
+  {
+    "id": "dead-cat-bounce",
+    "term": "dead cat bounce",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a brief, temporary recovery in a falling share price or market before it keeps dropping",
+    "zh": "死猫反弹；死猫跳",
+    "examples": [
+      "The stock jumped 12% on Tuesday, but many traders dismissed it as a dead cat bounce.",
+      "Sales picked up briefly after the scandal, but it was only a dead cat bounce before the brand collapsed."
+    ],
+    "cloze": {
+      "text": "Don't get excited about today's 5% rise; after a 60% collapse, it could easily be a ___.",
+      "answer": "dead cat bounce"
+    },
+    "syn": ["relief rally", "bear market rally", "false recovery"],
+    "ant": ["sustained recovery"],
+    "formality": "casual",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "From the grim joke that even a dead cat bounces if dropped from high enough. Usually judged in hindsight."
+  },
+  {
+    "id": "catch-a-falling-knife",
+    "term": "catch a falling knife",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to buy an asset while its price is still dropping fast, hoping to grab the bottom",
+    "zh": "接飞刀；在暴跌中抄底",
+    "examples": [
+      "The shares have halved in a week, and I'm not going to try to catch a falling knife.",
+      "Bargain hunters who tried to catch the falling knife in March are now sitting on heavy losses."
+    ],
+    "cloze": {
+      "text": "My advice is to wait until the price stabilises; buying now is like trying to ___.",
+      "answer": "catch a falling knife"
+    },
+    "syn": ["bottom-fish", "buy the dip"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["finance", "speaking"],
+    "level": 3,
+    "note": "Usually a warning: 'Don't try to catch a falling knife.' 'Buy the dip' sounds more optimistic."
+  },
+  {
+    "id": "frothy",
+    "term": "frothy",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "describing a market where prices have risen too fast, driven by excitement rather than real value",
+    "zh": "泡沫化的；过热的",
+    "examples": [
+      "With AI stocks trading at 80 times earnings, some fund managers warn the market looks frothy.",
+      "Prices for vintage sneakers look frothy to me; people are paying $2,000 for shoes they'll never wear."
+    ],
+    "cloze": {
+      "text": "When people with no investing experience start bragging about quick profits, it's a sign the market is getting ___.",
+      "answer": "frothy"
+    },
+    "syn": ["overheated", "bubbly", "overvalued", "speculative"],
+    "ant": ["depressed", "subdued"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Literally 'covered in small bubbles', so it hints at a bubble. Noun: 'froth', e.g. 'froth in the market'."
+  },
+  {
+    "id": "jittery",
+    "term": "jittery",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "nervous and easily frightened, so likely to react suddenly to bad news",
+    "zh": "紧张不安的；神经紧绷的",
+    "examples": [
+      "Jittery investors dumped bank shares after rumours spread about bad loans.",
+      "I always feel jittery before exams, especially after too much coffee."
+    ],
+    "cloze": {
+      "text": "Ahead of the jobs data, ___ traders moved money into cash and gold.",
+      "answer": "jittery"
+    },
+    "syn": ["nervous", "edgy", "anxious", "on edge"],
+    "ant": ["calm", "confident", "relaxed"],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "Common in headlines: 'jittery markets', 'jittery investors'. Noun: 'the jitters', e.g. 'market jitters'."
+  },
+  {
+    "id": "spook",
+    "term": "spook",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to frighten or unsettle people, especially investors, so they act nervously",
+    "zh": "使惊慌；吓到；使不安",
+    "examples": [
+      "Weak Chinese factory data spooked commodity markets, sending iron ore prices sharply lower.",
+      "The dog was spooked by the fireworks and hid under the bed all night."
+    ],
+    "cloze": {
+      "text": "The surprise resignation of the chief executive ___ investors, and the shares fell 12% by lunchtime.",
+      "answer": "spooked"
+    },
+    "syn": ["frighten", "unnerve", "rattle", "scare"],
+    "ant": ["reassure", "calm"],
+    "formality": "casual",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "Usually passive or with a market as object: 'markets were spooked by', 'spooked investors'. Informal but common in news."
+  },
+  {
+    "id": "buoy",
+    "term": "buoy",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to support or lift something, such as prices or confidence, keeping it higher than otherwise",
+    "zh": "提振；支撑；使保持高位",
+    "examples": [
+      "Miners were buoyed by rising iron ore prices, lifting the ASX 200 to a record close.",
+      "Buoyed by her exam results, she applied for the most competitive internship in Melbourne."
+    ],
+    "cloze": {
+      "text": "Strong holiday sales helped ___ retail stocks, even as the broader market fell.",
+      "answer": "buoy"
+    },
+    "syn": ["lift", "boost", "prop up", "support"],
+    "ant": ["weigh on", "depress", "drag down"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Often passive: 'buoyed by strong earnings'. Adjective 'buoyant' means lively and rising, e.g. 'buoyant demand'."
+  },
+  {
+    "id": "pare",
+    "term": "pare",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to reduce or trim something; in market news, to shrink an earlier gain or loss",
+    "zh": "收窄（涨幅或跌幅）；削减；缩减",
+    "examples": [
+      "The index rose 1.2% in early trade but pared its gains after US futures turned negative.",
+      "To stay within budget, we pared the guest list down to thirty people."
+    ],
+    "cloze": {
+      "text": "Stocks fell sharply at the open but ___ their losses by the close as bargain hunters stepped in.",
+      "answer": "pared"
+    },
+    "syn": ["trim", "cut back", "reduce", "narrow"],
+    "ant": ["extend", "widen"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 3,
+    "note": "Market reports love 'pared gains' and 'pared losses'. Also 'pare back' or 'pare down' costs. Sounds like 'pair'."
+  },
+  {
+    "id": "claw-back",
+    "term": "claw back",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to gradually recover something lost, such as money, ground or market share, often with effort",
+    "zh": "收复；挽回；追回",
+    "examples": [
+      "The ASX clawed back most of Monday's losses as bank shares recovered in afternoon trade.",
+      "After a terrible first semester, she worked hard to claw back her grade average."
+    ],
+    "cloze": {
+      "text": "After losing customers to cheaper rivals, the airline cut fares to ___ market share.",
+      "answer": "claw back"
+    },
+    "syn": ["recoup", "recover", "regain", "win back"],
+    "ant": ["give up", "lose"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Suggests effort, like clawing your way up. Noun 'clawback' means reclaiming money already paid, such as bonuses."
+  },
+  {
+    "id": "whipsaw",
+    "term": "whipsaw",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to swing violently in opposite directions, or to hurt people with such sudden reversals",
+    "zh": "剧烈来回震荡；使两头受损",
+    "examples": [
+      "Oil prices whipsawed all week as traders reacted to conflicting reports about supply cuts.",
+      "Day traders were whipsawed when the stock spiked on the rumour and then collapsed on the denial."
+    ],
+    "cloze": {
+      "text": "Mixed signals from the central bank ___ the currency, which jumped 1% and then fell 1.5% within an hour.",
+      "answer": "whipsawed"
+    },
+    "syn": ["swing", "seesaw", "yo-yo", "lurch"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 3,
+    "note": "From a saw pulled back and forth by two people. Often passive: 'investors were whipsawed by'."
+  },
+  {
+    "id": "anaemic",
+    "term": "anaemic",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "unusually weak and lacking energy, especially of economic growth, demand or sales",
+    "zh": "疲软的；乏力的；贫血的",
+    "examples": [
+      "Anaemic wage growth has left many households feeling poorer despite low unemployment.",
+      "The sequel had an anaemic box-office opening, earning less than half of what the studio expected."
+    ],
+    "cloze": {
+      "text": "The economy grew just 0.1% last quarter, another ___ result that adds pressure on the central bank to cut rates.",
+      "answer": "anaemic"
+    },
+    "syn": ["sluggish", "feeble", "tepid", "lacklustre"],
+    "ant": ["robust", "buoyant", "vigorous"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Literally 'short of red blood cells'. American spelling: 'anemic'. Collocations: 'anaemic growth', 'anaemic demand', 'anaemic recovery'."
+  },
+  {
+    "id": "bottom-out",
+    "term": "bottom out",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to reach the lowest point and stop falling, before starting to stabilise or recover",
+    "zh": "触底；见底",
+    "examples": [
+      "Economists believe house prices have bottomed out and will start rising again next year.",
+      "Her mood bottomed out in the third week after the move, but she slowly started to feel at home."
+    ],
+    "cloze": {
+      "text": "Analysts think the slump in car sales will ___ by spring before a slow recovery begins.",
+      "answer": "bottom out"
+    },
+    "syn": ["hit bottom", "level off", "stabilise"],
+    "ant": ["top out", "peak"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "Opposite: 'top out'. Related noun: 'trough' (rhymes with 'off'), the lowest point of a cycle."
+  },
+  {
+    "id": "tick-up",
+    "term": "tick up",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to rise slightly, usually said of a number, rate or price",
+    "zh": "小幅上升；微升",
+    "examples": [
+      "The unemployment rate ticked up to 4.3% last month, though employers still added jobs.",
+      "Café prices have ticked up again; my flat white now costs six dollars."
+    ],
+    "cloze": {
+      "text": "Inflation ___ slightly in the latest quarter, from 2.8% to 2.9%, but stayed within the target band.",
+      "answer": "ticked up"
+    },
+    "syn": ["edge up", "inch up", "creep up"],
+    "ant": ["tick down", "edge down"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "Implies a small move; for bigger moves use 'jump' or 'surge'. Opposite: 'tick down'."
+  },
+  {
+    "id": "risk-appetite",
+    "term": "risk appetite",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "how willing investors or firms are to accept possible losses in exchange for higher returns",
+    "zh": "风险偏好；风险承受意愿",
+    "examples": [
+      "Risk appetite returned after the strong jobs data, with tech stocks and bitcoin both rallying.",
+      "At twenty, my risk appetite was huge; now that I have a mortgage, I prefer index funds."
+    ],
+    "cloze": {
+      "text": "When the banking crisis hit, investors' ___ vanished and money rushed into gold and government bonds.",
+      "answer": "risk appetite"
+    },
+    "syn": ["risk tolerance", "appetite for risk"],
+    "ant": ["risk aversion"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "High appetite is called 'risk-on'; low is 'risk-off', often sparking a 'flight to safety'."
+  },
+  {
+    "id": "dry-powder",
+    "term": "dry powder",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "cash or easily available funds that investors keep in reserve, ready to use when opportunities appear",
+    "zh": "备用资金；可随时动用的现金储备",
+    "examples": [
+      "Private equity firms are sitting on record amounts of dry powder, waiting for valuations to fall.",
+      "I'm keeping 20% of my portfolio in cash as dry powder in case the market drops."
+    ],
+    "cloze": {
+      "text": "She sold some winners to build up ___, so she could buy quickly if a market crash came.",
+      "answer": "dry powder"
+    },
+    "syn": ["cash reserves", "war chest", "cash pile"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["finance", "speaking"],
+    "level": 3,
+    "note": "From keeping gunpowder dry so it's ready to fire. 'Keep your powder dry' means wait but stay prepared."
+  },
+  {
+    "id": "hawkish",
+    "term": "hawkish",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "favouring higher interest rates or tighter policy to control inflation, especially said of central bankers",
+    "zh": "鹰派的；主张收紧货币政策的",
+    "examples": [
+      "Shares slid after the Reserve Bank governor struck a surprisingly hawkish tone at the press conference.",
+      "Bond traders read the minutes as hawkish and started betting on another rate rise."
+    ],
+    "cloze": {
+      "text": "Markets had hoped for rate cuts, so the central bank's ___ comments about stubborn inflation came as a shock.",
+      "answer": "hawkish"
+    },
+    "syn": ["restrictive", "hardline"],
+    "ant": ["dovish"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Opposite: 'dovish' (favouring rate cuts). Collocations: 'a hawkish tone', 'a hawkish surprise', 'hawkish pause'."
+  },
+  {
+    "id": "behind-the-curve",
+    "term": "behind the curve",
+    "kind": "idiom",
+    "pos": "adjective phrase",
+    "def": "too slow to react to changing conditions, so having to catch up later, often painfully",
+    "zh": "反应滞后；落后于形势",
+    "examples": [
+      "Critics say the central bank fell behind the curve, raising rates only after inflation had already surged.",
+      "Our school was behind the curve on AI, still banning it while students used it every day."
+    ],
+    "cloze": {
+      "text": "By the time the retailer launched its online store, it was hopelessly ___ and rivals had taken most customers.",
+      "answer": "behind the curve"
+    },
+    "syn": ["lagging", "slow off the mark", "out of touch"],
+    "ant": ["ahead of the curve"],
+    "formality": "neutral",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "Often said of central banks reacting too late to inflation. Opposite: 'ahead of the curve' (acting early)."
+  },
+  {
+    "id": "disinflation",
+    "term": "disinflation",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a slowdown in the rate of inflation, where prices still rise but more slowly than before",
+    "zh": "通胀放缓；反通胀",
+    "examples": [
+      "Inflation fell from 6% to 3.5% over the year, a period of disinflation that encouraged talk of rate cuts.",
+      "For decades, cheap imported goods were a steady source of disinflation in rich countries."
+    ],
+    "cloze": {
+      "text": "Prices are still rising, just more slowly, so economists call this ___ rather than deflation.",
+      "answer": "disinflation"
+    },
+    "syn": ["easing inflation", "slowing inflation"],
+    "ant": ["accelerating inflation"],
+    "formality": "formal",
+    "tags": ["finance", "academic"],
+    "level": 3,
+    "note": "Not 'deflation', which means prices actually fall. Disinflation means inflation is easing but still positive."
+  },
+  {
+    "id": "transitory",
+    "term": "transitory",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "lasting only a short time; temporary rather than permanent",
+    "zh": "暂时的；短暂的",
+    "examples": [
+      "Policymakers initially argued that the price spike was transitory, but inflation stayed high for two years.",
+      "For most travellers, jet lag is a transitory problem that disappears within a few days."
+    ],
+    "cloze": {
+      "text": "The CFO stressed that the jump in shipping costs was ___ and would fade once port delays cleared.",
+      "answer": "transitory"
+    },
+    "syn": ["temporary", "short-lived", "fleeting", "passing"],
+    "ant": ["persistent", "permanent", "lasting"],
+    "formality": "formal",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Famous from debates about whether inflation is 'transitory' or 'persistent'. More formal than 'temporary'."
+  },
+  {
+    "id": "sticky",
+    "term": "sticky",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "slow to fall or change, as with inflation or wages; or, of products, hard for customers to leave",
+    "zh": "顽固难降的；黏性高的",
+    "examples": [
+      "Services inflation has proved sticky, so the Reserve Bank is in no hurry to cut rates.",
+      "The best subscription apps are sticky; once users build a daily streak, they rarely cancel."
+    ],
+    "cloze": {
+      "text": "Fuel prices have dropped, but rents and insurance remain ___, keeping overall inflation above target.",
+      "answer": "sticky"
+    },
+    "syn": ["persistent", "stubborn", "entrenched"],
+    "ant": ["transitory", "flexible"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "'Sticky inflation' is stubborn; a 'sticky product' keeps users. 'A sticky situation' means an awkward one."
+  },
+  {
+    "id": "soft-landing",
+    "term": "soft landing",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a gradual slowdown of an economy or market that avoids a recession or crash, especially after rate rises",
+    "zh": "软着陆",
+    "examples": [
+      "The Reserve Bank is attempting a soft landing, raising rates just enough to tame inflation without big job losses.",
+      "Developers are hoping for a soft landing in the housing market rather than a sudden price crash."
+    ],
+    "cloze": {
+      "text": "If unemployment stays low while inflation falls back to target, economists will call it a rare ___.",
+      "answer": "soft landing"
+    },
+    "syn": ["gentle slowdown"],
+    "ant": ["hard landing", "crash landing"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "Opposite: 'hard landing', a sharp slowdown or recession. 'No landing' means the economy doesn't slow at all."
+  },
+  {
+    "id": "green-shoots",
+    "term": "green shoots",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "early signs that an economy, market or business is starting to recover after a difficult period",
+    "zh": "复苏迹象；回暖苗头",
+    "examples": [
+      "A rise in home loan approvals offered the first green shoots of recovery in the housing market.",
+      "After months of rejections, she's finally seeing some green shoots in her job search."
+    ],
+    "cloze": {
+      "text": "Economists are cautiously optimistic, pointing to ___ such as rising factory orders and falling unemployment claims.",
+      "answer": "green shoots"
+    },
+    "syn": ["signs of recovery", "glimmers of hope"],
+    "ant": ["warning signs", "red flags"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Always plural. Often hedged, e.g. 'tentative green shoots', and often followed by 'of recovery'."
+  },
+  {
+    "id": "pent-up-demand",
+    "term": "pent-up demand",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "buying desire that has built up because people were unable or unwilling to spend earlier",
+    "zh": "被压抑的需求；积压需求",
+    "examples": [
+      "Once lockdowns ended, pent-up demand for travel sent airfares soaring.",
+      "Builders expect pent-up demand to drive a surge in home sales once interest rates fall."
+    ],
+    "cloze": {
+      "text": "After two years of high rates, there is huge ___ from buyers waiting for cheaper mortgages.",
+      "answer": "pent-up demand"
+    },
+    "syn": ["backlog of demand", "built-up demand"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "'Pent-up' alone means held in or repressed, as in 'pent-up anger' or 'pent-up energy'."
+  },
+  {
+    "id": "in-real-terms",
+    "term": "in real terms",
+    "kind": "phrase",
+    "pos": "adverbial phrase",
+    "def": "after adjusting for inflation, showing true value or buying power rather than the raw number",
+    "zh": "按实际价值计算；扣除通胀后",
+    "examples": [
+      "Wages rose 3% last year, but with inflation at 4%, workers were worse off in real terms.",
+      "My grandparents' house cost far less in real terms than an equivalent home today."
+    ],
+    "cloze": {
+      "text": "The pension has gone up by $10 a week, but with prices rising faster, it's actually a cut ___.",
+      "answer": "in real terms"
+    },
+    "syn": ["inflation-adjusted", "after inflation"],
+    "ant": ["in nominal terms", "in dollar terms"],
+    "formality": "neutral",
+    "tags": ["finance", "academic"],
+    "level": 2,
+    "note": "Opposite: 'in nominal terms', the unadjusted figure. 'Real wages' and 'real GDP' use the same idea."
+  },
+  {
+    "id": "contagion",
+    "term": "contagion",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the spread of financial trouble from one company, market or country to others",
+    "zh": "（金融）传染；危机蔓延",
+    "examples": [
+      "Regulators moved quickly to guarantee deposits, hoping to stop contagion spreading to other regional banks.",
+      "A currency crisis in one emerging market can cause contagion across the whole region."
+    ],
+    "cloze": {
+      "text": "Investors feared that one developer's default would trigger ___ across the entire property sector.",
+      "answer": "contagion"
+    },
+    "syn": ["spillover", "knock-on effect", "domino effect"],
+    "ant": ["containment"],
+    "formality": "formal",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Borrowed from medicine, where it means the spread of disease. Common: 'fears of contagion', 'contagion risk'."
+  },
+  {
+    "id": "moral-hazard",
+    "term": "moral hazard",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "the risk that people act more recklessly because they know someone else will cover their losses",
+    "zh": "道德风险",
+    "examples": [
+      "Critics argued that bailing out the banks created moral hazard, encouraging them to take even bigger risks.",
+      "Paying off your brother's gambling debts again creates a moral hazard: why would he ever stop?"
+    ],
+    "cloze": {
+      "text": "If the government always rescues failing airlines, it creates ___, because managers stop worrying about losses.",
+      "answer": "moral hazard"
+    },
+    "syn": ["perverse incentive"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["finance", "academic"],
+    "level": 3,
+    "note": "Not really about morals; it's about incentives. Common in debates on bailouts, insurance and deposit guarantees."
+  },
+  {
+    "id": "moat",
+    "term": "moat",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a lasting competitive advantage that protects a company's profits from rivals",
+    "zh": "护城河；竞争壁垒",
+    "examples": [
+      "Its brand and network of loyal users give the company a wide moat that competitors struggle to cross.",
+      "Her rare mix of coding and design skills gives her a moat in the job market."
+    ],
+    "cloze": {
+      "text": "Some analysts worry that free AI tutors could shrink the language app's ___, making it easier for rivals to steal users.",
+      "answer": "moat"
+    },
+    "syn": ["competitive advantage", "edge", "barrier to entry"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "Image: the water-filled ditch protecting a castle. Collocations: 'a wide moat', 'economic moat', 'erode the moat'."
+  },
+  {
+    "id": "pricing-power",
+    "term": "pricing power",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a company's ability to raise what it charges without losing many customers to rivals",
+    "zh": "定价权；提价能力",
+    "examples": [
+      "Subscribers stayed even after a 20% price rise, which shows the app has real pricing power.",
+      "During inflation, investors favour companies with pricing power, like luxury brands and toll roads."
+    ],
+    "cloze": {
+      "text": "Small cafés have little ___, because customers will simply walk next door if coffee gets too expensive.",
+      "answer": "pricing power"
+    },
+    "syn": ["market power"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Closely tied to a 'moat'. Price-takers, such as farmers selling wheat, have almost no pricing power."
+  },
+  {
+    "id": "secular",
+    "term": "secular",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "long-term and structural, lasting many years, rather than tied to the ups and downs of the business cycle",
+    "zh": "长期性的；结构性的",
+    "examples": [
+      "The shift to online learning is a secular trend, not a pandemic blip, according to the fund manager.",
+      "Newspapers have been in secular decline for decades as advertising moved online."
+    ],
+    "cloze": {
+      "text": "Coal miners face ___ decline as the world gradually moves towards renewable energy, regardless of short-term booms.",
+      "answer": "secular"
+    },
+    "syn": ["structural", "long-term", "enduring"],
+    "ant": ["cyclical", "temporary"],
+    "formality": "formal",
+    "tags": ["finance", "reading"],
+    "level": 3,
+    "note": "Here it has nothing to do with religion. Common: 'secular growth', 'secular decline', 'secular trend'."
+  },
+  {
+    "id": "contrarian",
+    "term": "contrarian",
+    "kind": "word",
+    "pos": "noun",
+    "def": "someone, often an investor, who deliberately takes the opposite view to the majority",
+    "zh": "逆向投资者；唱反调的人",
+    "examples": [
+      "As a contrarian, she bought airline shares when everyone else was convinced travel would never recover.",
+      "In tutorials he loves playing the contrarian, challenging whatever the rest of the class agrees on."
+    ],
+    "cloze": {
+      "text": "When every headline screams 'sell', a true ___ starts looking for bargains.",
+      "answer": "contrarian"
+    },
+    "syn": ["maverick", "nonconformist", "dissenter"],
+    "ant": ["conformist", "follower"],
+    "formality": "neutral",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "Also an adjective: 'a contrarian bet', 'a contrarian view'. Being contrarian only pays if you are eventually right."
+  },
+  {
+    "id": "laggard",
+    "term": "laggard",
+    "kind": "word",
+    "pos": "noun",
+    "def": "someone or something, such as a stock or sector, that performs worse or moves more slowly than others",
+    "zh": "落后者；滞涨股",
+    "examples": [
+      "Energy was the laggard of the year, falling 8% while the broader index gained 15%.",
+      "When it comes to technology, my dad is a laggard who still prints his boarding passes."
+    ],
+    "cloze": {
+      "text": "Fund managers often sell their winners too early and hold on to ___ for too long, hoping they will recover.",
+      "answer": "laggards"
+    },
+    "syn": ["underperformer", "straggler", "slowcoach"],
+    "ant": ["leader", "outperformer", "frontrunner"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Investors sometimes 'rotate into laggards', betting that cheap underperformers will catch up with the leaders."
+  },
+  {
+    "id": "skin-in-the-game",
+    "term": "skin in the game",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a personal stake, usually your own money, in something, so you share its risks and rewards",
+    "zh": "利益攸关；切身利益；自掏腰包共担风险",
+    "examples": [
+      "I like that the founders own 30% of the company; they clearly have skin in the game.",
+      "Asking flatmates to pay a bond gives them skin in the game, so they look after the place."
+    ],
+    "cloze": {
+      "text": "Fund managers who invest their own savings alongside clients have real ___, which tends to make them more careful.",
+      "answer": "skin in the game"
+    },
+    "syn": ["a stake", "a vested interest"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "Usually 'have' or 'put' skin in the game. 'Vested interest' is similar but often suggests bias."
+  },
+  {
+    "id": "churn",
+    "term": "churn",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the rate at which customers or subscribers cancel, or staff leave, over a period",
+    "zh": "用户流失（率）；客户流失；人员流动",
+    "examples": [
+      "The streaming service raised prices without any rise in churn, a sign that customers value it highly.",
+      "High staff churn at the café meant there was a new barista almost every week."
+    ],
+    "cloze": {
+      "text": "Analysts will watch subscriber ___ closely, because replacing paying users who cancel is expensive.",
+      "answer": "churn"
+    },
+    "syn": ["attrition", "turnover"],
+    "ant": ["retention"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "A key metric for subscription businesses; lower is better. Also a verb: customers 'churn' when they cancel."
+  },
+  {
+    "id": "cannibalise",
+    "term": "cannibalise",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to reduce sales of a company's existing product by launching a similar new one",
+    "zh": "蚕食（自家产品）销量；自相残杀",
+    "examples": [
+      "Analysts worry the cheaper subscription tier will cannibalise sales of the premium plan.",
+      "The new smartphone was so good that it cannibalised the company's own tablet business."
+    ],
+    "cloze": {
+      "text": "Opening a second café on the same street might simply ___ the first one rather than attract new customers.",
+      "answer": "cannibalise"
+    },
+    "syn": ["eat into", "undercut", "steal sales from"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 3,
+    "note": "American spelling: 'cannibalize'. Noun: 'cannibalisation', e.g. 'the risk of cannibalisation'."
+  },
+  {
+    "id": "cash-in-on",
+    "term": "cash in on",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to take advantage of a situation or trend in order to make money or gain benefit",
+    "zh": "趁机赚钱；从中获利；借势牟利",
+    "examples": [
+      "Dozens of startups are rushing to cash in on the AI boom, often with little more than a chatbot.",
+      "Hotels near the stadium cashed in on the grand final by tripling their room rates."
+    ],
+    "cloze": {
+      "text": "Gold miners are ___ record prices by speeding up production at their best mines.",
+      "answer": "cashing in on"
+    },
+    "syn": ["capitalise on", "profit from", "exploit", "make the most of"],
+    "ant": ["miss out on"],
+    "formality": "neutral",
+    "tags": ["finance", "speaking"],
+    "level": 1,
+    "note": "Can sound opportunistic or slightly critical. Without 'on', 'cash in' means convert investments or chips into money."
+  },
+  {
+    "id": "pass-on",
+    "term": "pass on",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to make customers pay for higher costs by raising prices; also to transfer savings to them",
+    "zh": "转嫁（成本）；传导（降息等）给客户",
+    "examples": [
+      "Supermarkets passed on higher freight costs to shoppers, lifting grocery prices by 6%.",
+      "Borrowers are waiting to see whether the banks will pass on the full rate cut."
+    ],
+    "cloze": {
+      "text": "Companies with strong brands can ___ rising costs to customers without losing many sales.",
+      "answer": "pass on"
+    },
+    "syn": ["hand on", "transfer", "push through"],
+    "ant": ["absorb", "swallow"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 1,
+    "note": "Opposite: 'absorb' costs, when the company pays them. Don't confuse with 'pass on' meaning 'decline' or 'die'."
+  },
+  {
+    "id": "eat-into",
+    "term": "eat into",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to gradually use up or reduce something valuable, such as savings, profits or time",
+    "zh": "侵蚀；蚕食；消耗",
+    "examples": [
+      "Rising wages and energy bills are eating into the restaurant chain's profit margins.",
+      "Inflation is eating into my savings faster than the bank interest can replace them."
+    ],
+    "cloze": {
+      "text": "Hidden fees can quietly ___ your investment returns over several decades.",
+      "answer": "eat into"
+    },
+    "syn": ["erode", "cut into", "chip away at", "deplete"],
+    "ant": ["boost", "add to"],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "Common objects: 'margins', 'profits', 'savings', 'market share'. Suggests slow, steady loss rather than a sudden hit."
+  },
+  {
+    "id": "rein-in",
+    "term": "rein in",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to control or limit something that is growing too fast, such as spending, costs or inflation",
+    "zh": "控制；约束；遏制",
+    "examples": [
+      "The new CEO promised to rein in costs after the company's overheads ballooned during the boom.",
+      "I need to rein in my spending on takeaway food before rent is due."
+    ],
+    "cloze": {
+      "text": "Central banks raise interest rates to ___ inflation by making borrowing more expensive.",
+      "answer": "rein in"
+    },
+    "syn": ["curb", "restrain", "control", "keep a lid on"],
+    "ant": ["loosen", "unleash"],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "Spelt 'rein' (the straps used to steer a horse), not 'reign'. Image: pulling the reins to slow down."
+  },
+  {
+    "id": "shore-up",
+    "term": "shore up",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to strengthen or support something weak or at risk, such as finances, confidence or a currency",
+    "zh": "支撑；巩固；加固",
+    "examples": [
+      "The bank sold new shares to shore up its balance sheet after two years of heavy losses.",
+      "Workers piled sandbags along the river to shore up the banks before the flood."
+    ],
+    "cloze": {
+      "text": "Policymakers announced new support measures to ___ confidence in the struggling property sector.",
+      "answer": "shore up"
+    },
+    "syn": ["prop up", "bolster", "reinforce", "buttress"],
+    "ant": ["undermine", "weaken"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Similar to 'prop up', but 'prop up' often suggests artificially keeping something failing alive."
+  },
+  {
+    "id": "overheads",
+    "term": "overheads",
+    "kind": "word",
+    "pos": "noun",
+    "def": "ongoing business costs, like rent, insurance and admin, that are not directly linked to making products",
+    "zh": "日常运营开支；间接费用",
+    "examples": [
+      "By moving to a smaller office, the startup cut its overheads by almost a third.",
+      "Online-only banks have much lower overheads because they don't pay for branches."
+    ],
+    "cloze": {
+      "text": "Rising rent and electricity bills have pushed up ___ for small restaurants across Melbourne.",
+      "answer": "overheads"
+    },
+    "syn": ["running costs", "fixed costs", "operating expenses"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "British and Australian English say 'overheads' (plural); American English usually says 'overhead'."
+  },
+  {
+    "id": "divest",
+    "term": "divest",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to sell off a business, asset or investment, often to focus on core operations or for ethical reasons",
+    "zh": "剥离（资产）；出售（业务）；撤资",
+    "examples": [
+      "The conglomerate plans to divest its struggling insurance arm and focus on healthcare.",
+      "Student groups have urged the university to divest from fossil fuel companies."
+    ],
+    "cloze": {
+      "text": "Under pressure from shareholders, the bank agreed to ___ its overseas branches and concentrate on its home market.",
+      "answer": "divest"
+    },
+    "syn": ["sell off", "offload", "dispose of", "spin off"],
+    "ant": ["acquire", "invest in"],
+    "formality": "formal",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "Two patterns: 'divest a unit' or 'divest from something'. Noun: 'divestment', common in climate campaigns."
+  },
+  {
+    "id": "float",
+    "term": "float",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to list a company on a stock exchange by selling shares to the public for the first time",
+    "zh": "（公司）上市；挂牌上市",
+    "examples": [
+      "The family-owned winery plans to float on the ASX next year to fund its expansion into Asia.",
+      "When the company floated in 2015, its shares doubled on the first day of trading."
+    ],
+    "cloze": {
+      "text": "Rather than sell to a private equity firm, the owners decided to ___ the company and let ordinary investors buy in.",
+      "answer": "float"
+    },
+    "syn": ["list", "go public"],
+    "ant": ["delist", "take private"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "British and Australian usage; Americans say 'go public' or 'IPO'. Noun: 'a float'. 'Float an idea' means suggest it."
+  },
+  {
+    "id": "runway",
+    "term": "runway",
+    "kind": "word",
+    "pos": "noun",
+    "def": "how long a company or person can keep going before their money runs out",
+    "zh": "资金跑道；现金可支撑时长",
+    "examples": [
+      "After the latest capital raising, the biotech says it has enough runway to last until 2029.",
+      "With six months of savings, I have some runway to find a job I actually like."
+    ],
+    "cloze": {
+      "text": "The startup burns $2 million a month and has $12 million in the bank, giving it roughly six months of ___.",
+      "answer": "runway"
+    },
+    "syn": ["cash buffer", "breathing room"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "Image: a plane needs enough runway to take off. Usually measured in months, e.g. 'eighteen months of runway'."
+  },
+  {
+    "id": "blowout",
+    "term": "blowout",
+    "kind": "word",
+    "pos": "noun",
+    "def": "in Australian usage, a large, unexpected rise in costs or spending beyond what was planned",
+    "zh": "（成本或预算）严重超支；预算失控",
+    "examples": [
+      "The rail project's budget blowout has raised questions about how infrastructure costs are estimated.",
+      "Our renovation suffered a blowout when the builders found rotten floorboards under the kitchen."
+    ],
+    "cloze": {
+      "text": "The builder collapsed after a series of cost ___ on fixed-price contracts wiped out its profits.",
+      "answer": "blowouts"
+    },
+    "syn": ["cost overrun", "overspend"],
+    "ant": ["underspend", "saving"],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 2,
+    "note": "Watch the context: a 'blowout quarter' or 'blowout win' means an extremely strong result."
+  },
+  {
+    "id": "insolvent",
+    "term": "insolvent",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "unable to pay debts when they fall due, often leading to administration or bankruptcy",
+    "zh": "无力偿债的；资不抵债的",
+    "examples": [
+      "The airline was technically insolvent for months before its lenders finally pulled the plug.",
+      "Directors can be held personally liable if they let a company keep trading while insolvent."
+    ],
+    "cloze": {
+      "text": "With debts of $40 million and only $5 million in assets, the retailer was clearly ___ and called in administrators.",
+      "answer": "insolvent"
+    },
+    "syn": ["bankrupt", "broke"],
+    "ant": ["solvent"],
+    "formality": "formal",
+    "tags": ["finance", "reading"],
+    "level": 2,
+    "note": "In Australia, people go 'bankrupt'; companies become 'insolvent' and may enter administration. Noun: 'insolvency'."
+  },
+  {
+    "id": "haircut",
+    "term": "haircut",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a reduction in the value of a debt or asset, so lenders or investors accept getting back less",
+    "zh": "折价；债务减记；估值打折",
+    "examples": [
+      "Bondholders were forced to take a 40% haircut as part of the company's rescue deal.",
+      "When the startup sold for less than it had raised, early investors took a painful haircut."
+    ],
+    "cloze": {
+      "text": "If the property is sold in a hurry, the bank expects a ___ of about 20% on its value.",
+      "answer": "haircut"
+    },
+    "syn": ["write-down", "markdown", "discount"],
+    "ant": ["premium"],
+    "formality": "neutral",
+    "tags": ["finance", "reading"],
+    "level": 3,
+    "note": "Typical pattern: 'take a haircut'. Also used when lenders value collateral below its market price."
+  },
+  {
+    "id": "throw-good-money-after-bad",
+    "term": "throw good money after bad",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to keep spending money on something already failing, hoping to recover earlier losses",
+    "zh": "赔了还继续投钱；越亏越投",
+    "examples": [
+      "Buying more shares of a collapsing company just to lower your average price can be throwing good money after bad.",
+      "Spending another $2,000 fixing that old car would be throwing good money after bad."
+    ],
+    "cloze": {
+      "text": "The board finally scrapped the failing project, deciding not to ___ by funding it for another year.",
+      "answer": "throw good money after bad"
+    },
+    "syn": ["chase losses", "double down"],
+    "ant": ["cut your losses"],
+    "formality": "neutral",
+    "tags": ["finance", "speaking"],
+    "level": 2,
+    "note": "Linked to the 'sunk cost fallacy'. The opposite advice is to 'cut your losses' and walk away."
+  },
+  {
+    "id": "windfall",
+    "term": "windfall",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a large sum of money received unexpectedly, such as an inheritance or a sudden profit",
+    "zh": "意外之财；横财",
+    "examples": [
+      "Energy companies enjoyed a windfall when gas prices tripled, prompting calls for a special tax.",
+      "She used her surprise work bonus, a welcome windfall, to pay off her credit card."
+    ],
+    "cloze": {
+      "text": "When his grandmother left him $50,000, he wisely invested the ___ instead of spending it.",
+      "answer": "windfall"
+    },
+    "syn": ["bonanza", "jackpot", "godsend"],
+    "ant": ["loss", "setback"],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "Literally fruit blown down by the wind. Collocations: 'windfall profits', 'windfall gains', 'windfall tax'."
+  },
+  {
+    "id": "nest-egg",
+    "term": "nest egg",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "money saved over time for the future, especially for retirement or a big goal",
+    "zh": "积蓄；储备金；养老钱",
+    "examples": [
+      "A sharp market fall just before retirement can do serious damage to a worker's nest egg.",
+      "My grandparents built a modest nest egg by saving a little from every pay packet."
+    ],
+    "cloze": {
+      "text": "She opened a separate account so her ___ wouldn't get mixed up with her everyday spending money.",
+      "answer": "nest egg"
+    },
+    "syn": ["savings", "reserve", "retirement fund"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "Collocations: 'build a nest egg', 'grow your nest egg', 'retirement nest egg'. Sounds warmer than 'savings'."
+  },
+  {
+    "id": "splash-out",
+    "term": "splash out",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to spend a lot of money on something enjoyable, often as a treat",
+    "zh": "大手笔花钱；豪掷",
+    "examples": [
+      "Retailers hope cashed-up shoppers will splash out during the Boxing Day sales.",
+      "We splashed out on a fancy dinner to celebrate finishing our exams."
+    ],
+    "cloze": {
+      "text": "After getting her first full-time pay, she decided to ___ on a top-of-the-range laptop instead of a cheap one.",
+      "answer": "splash out"
+    },
+    "syn": ["splurge", "treat yourself", "push the boat out"],
+    "ant": ["scrimp", "save", "penny-pinch"],
+    "formality": "casual",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "British and Australian; usually 'splash out on something'. Positive tone, unlike 'squander' or 'waste'."
+  },
+  {
+    "id": "cash-strapped",
+    "term": "cash-strapped",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "having too little money available, so unable to spend or pay as needed",
+    "zh": "资金紧张的；手头拮据的；缺钱的",
+    "examples": [
+      "Cash-strapped households are cutting back on dining out, hurting restaurant chains' sales.",
+      "As a cash-strapped student, I lived on instant noodles for most of my first semester."
+    ],
+    "cloze": {
+      "text": "The ___ council had to delay repairs to the local pool until next year's budget.",
+      "answer": "cash-strapped"
+    },
+    "syn": ["hard up", "strapped for cash", "short of money", "broke"],
+    "ant": ["cashed-up", "flush"],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "Also 'strapped for cash'. Australians say 'cashed-up' for the opposite: having plenty of money to spend."
+  },
+  {
+    "id": "arrears",
+    "term": "arrears",
+    "kind": "word",
+    "pos": "noun",
+    "def": "money that is owed and should already have been paid, such as overdue rent or loan repayments",
+    "zh": "拖欠款；欠款；逾期未付款",
+    "examples": [
+      "Mortgage arrears have edged higher as households struggle with larger monthly repayments.",
+      "After losing his job, he was three months in arrears with his rent."
+    ],
+    "cloze": {
+      "text": "The tenant had fallen into ___, so the landlord issued a formal notice demanding the overdue rent.",
+      "answer": "arrears"
+    },
+    "syn": ["overdue payments", "debts", "backlog"],
+    "ant": ["in credit"],
+    "formality": "formal",
+    "tags": ["finance", "daily"],
+    "level": 2,
+    "note": "Always plural: 'in arrears', 'fall into arrears'. 'Paid in arrears' can also mean paid after the period ends."
+  },
+  {
+    "id": "underwater",
+    "term": "underwater",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "worth less than what is owed on it or what was paid for it",
+    "zh": "资不抵债的；浮亏的；被套牢的",
+    "examples": [
+      "After house prices fell 15%, many recent buyers found their mortgages underwater.",
+      "Most of my tech shares are still underwater, so I'm not selling until they recover."
+    ],
+    "cloze": {
+      "text": "I bought the stock at $40 and it's now $25, so my position is badly ___.",
+      "answer": "underwater"
+    },
+    "syn": ["in negative equity", "in the red", "losing money"],
+    "ant": ["in profit"],
+    "formality": "casual",
+    "tags": ["finance", "daily"],
+    "level": 1,
+    "note": "For property, British and Australian news often say 'negative equity' instead of an 'underwater mortgage'."
+  },
+  {
+    "id": "shrinkflation",
+    "term": "shrinkflation",
+    "kind": "word",
+    "pos": "noun",
+    "def": "when products get smaller or contain less while their price stays the same or rises",
+    "zh": "缩水式通胀；减量不减价",
+    "examples": [
+      "Consumer groups accused supermarkets of shrinkflation after chocolate bars lost 10% of their weight at the same price.",
+      "My favourite chips are a victim of shrinkflation: the bag looks full, but it's half air."
+    ],
+    "cloze": {
+      "text": "The cereal box is the same height, but it now holds 450 grams instead of 500, a classic case of ___.",
+      "answer": "shrinkflation"
+    },
+    "syn": ["downsizing", "hidden price rise"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["finance", "daily"],
+    "level": 2,
+    "note": "A blend of 'shrink' and 'inflation'. Related: 'skimpflation', when quality or service quietly gets worse."
+  }
+]

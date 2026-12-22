@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "exacerbate",
+    "term": "exacerbate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to make a problem, situation or condition worse",
+    "zh": "加剧；使恶化",
+    "examples": [
+      "Rising sea temperatures are likely to exacerbate coral bleaching along the Great Barrier Reef.",
+      "Poorly designed interventions may inadvertently exacerbate the very inequalities they were intended to reduce."
+    ],
+    "cloze": {
+      "text": "Skipping meals during the exam period only ___ fatigue, making it even harder for students to concentrate.",
+      "answer": "exacerbates"
+    },
+    "syn": ["aggravate", "worsen", "compound", "intensify"],
+    "ant": ["alleviate", "mitigate", "ease"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Used with problems, not people: exacerbate tensions, symptoms or inequality. Noun: exacerbation."
+  },
+  {
+    "id": "underpin",
+    "term": "underpin",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to form the basic support or foundation for an idea, argument or system",
+    "zh": "支撑；构成……的基础；为……提供依据",
+    "examples": [
+      "Several untested assumptions underpin the model, which limits how far its predictions can be trusted.",
+      "This essay examines the theoretical principles that underpin current approaches to language teaching."
+    ],
+    "cloze": {
+      "text": "Without the survey evidence that ___ its central claim, the whole argument would quickly collapse.",
+      "answer": "underpins"
+    },
+    "syn": ["support", "underlie", "buttress", "form the basis of"],
+    "ant": ["undermine", "weaken"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Often passive: 'is underpinned by'. The noun 'underpinnings' means the foundations of an idea or theory."
+  },
+  {
+    "id": "corroborate",
+    "term": "corroborate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to confirm or support a claim or finding with additional evidence",
+    "zh": "证实；佐证",
+    "examples": [
+      "Interview data corroborate the survey findings, suggesting the pattern is not merely a statistical artefact.",
+      "No independent source has yet corroborated the author's account of how the archive was destroyed."
+    ],
+    "cloze": {
+      "text": "The witness's testimony was later ___ by security footage showing exactly the same sequence of events.",
+      "answer": "corroborated"
+    },
+    "syn": ["confirm", "verify", "substantiate", "back up"],
+    "ant": ["contradict", "refute", "disprove"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Typical subjects: evidence, data, findings. 'Corroborating evidence' is a common collocation."
+  },
+  {
+    "id": "conflate",
+    "term": "conflate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to wrongly treat two different ideas or things as if they were the same",
+    "zh": "混为一谈；混淆",
+    "examples": [
+      "Many popular accounts conflate correlation with causation, overstating what the evidence can actually show.",
+      "It is important not to conflate cultural identity with nationality, as the two often diverge."
+    ],
+    "cloze": {
+      "text": "The article ___ weather and climate, treating one unusually cold week as proof that the planet is not warming.",
+      "answer": "conflates"
+    },
+    "syn": ["confuse", "lump together", "equate", "merge"],
+    "ant": ["distinguish", "differentiate", "separate"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 3,
+    "note": "Pattern: conflate A with B, or conflate A and B. Usually signals a flaw in someone's reasoning."
+  },
+  {
+    "id": "elucidate",
+    "term": "elucidate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to explain something complex clearly so that it becomes easier to understand",
+    "zh": "阐明；阐释",
+    "examples": [
+      "Further experiments are needed to elucidate the mechanism by which the drug reduces inflammation.",
+      "The second chapter elucidates key terms before applying them to three historical case studies."
+    ],
+    "cloze": {
+      "text": "The lecturer drew a simple diagram to ___ the theory that the textbook had made so confusing.",
+      "answer": "elucidate"
+    },
+    "syn": ["clarify", "explain", "illuminate", "shed light on"],
+    "ant": ["obscure", "obfuscate", "confuse"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 3,
+    "note": "Far more formal than 'explain', so it suits written work. Noun: elucidation."
+  },
+  {
+    "id": "substantiate",
+    "term": "substantiate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to provide evidence showing that a claim or statement is true",
+    "zh": "证实；为……提供证据",
+    "examples": [
+      "The author makes bold claims about student motivation but fails to substantiate them with empirical data.",
+      "Allegations of research misconduct must be substantiated before any formal action is taken."
+    ],
+    "cloze": {
+      "text": "Your argument sounds convincing, but you need to ___ it with credible sources before submitting the essay.",
+      "answer": "substantiate"
+    },
+    "syn": ["support", "corroborate", "verify", "back up"],
+    "ant": ["refute", "disprove", "undermine"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Markers often write 'unsubstantiated claim', meaning a statement made without supporting evidence."
+  },
+  {
+    "id": "preclude",
+    "term": "preclude",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to prevent something from happening or make it impossible",
+    "zh": "排除；阻止；使不可能",
+    "examples": [
+      "The small sample size precludes any firm conclusions about the wider population.",
+      "Ethical constraints preclude researchers from exposing children to potentially harmful conditions."
+    ],
+    "cloze": {
+      "text": "Having a part-time job does not ___ success at university, provided students manage their time carefully.",
+      "answer": "preclude"
+    },
+    "syn": ["rule out", "prevent", "prohibit", "exclude"],
+    "ant": ["enable", "permit", "allow"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 3,
+    "note": "Patterns: preclude something, or preclude someone from doing something."
+  },
+  {
+    "id": "posit",
+    "term": "posit",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to propose an idea as true or as the starting point for a theory or argument",
+    "zh": "假定；提出（观点）",
+    "examples": [
+      "The theory posits that language shapes, rather than merely reflects, the way speakers perceive time.",
+      "Early researchers posited a direct link between screen time and attention problems, though later studies disagreed."
+    ],
+    "cloze": {
+      "text": "Several historians ___ that the settlement was abandoned because of drought, although this remains only a hypothesis.",
+      "answer": "posit"
+    },
+    "syn": ["propose", "postulate", "hypothesise", "suggest"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Common in theory-heavy readings: 'The model posits that…'. Pronounced POZ-it."
+  },
+  {
+    "id": "extrapolate",
+    "term": "extrapolate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to estimate or conclude something unknown by extending known facts or trends",
+    "zh": "推断；外推；推及",
+    "examples": [
+      "It would be unwise to extrapolate from a single Melbourne school to the entire national education system.",
+      "Researchers extrapolated current warming trends to estimate sea levels at the end of the century."
+    ],
+    "cloze": {
+      "text": "Because the trial only included young adults, we cannot safely ___ the results to elderly patients.",
+      "answer": "extrapolate"
+    },
+    "syn": ["infer", "project", "generalise", "extend"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Pattern: extrapolate from A to B. Often used to warn against overgeneralising from limited data."
+  },
+  {
+    "id": "mitigate",
+    "term": "mitigate",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to make something harmful or unpleasant less severe or serious",
+    "zh": "减轻；缓解",
+    "examples": [
+      "Planting street trees can help mitigate the urban heat island effect during Melbourne's summers.",
+      "The authors acknowledge this bias and take several steps to mitigate its influence on the results."
+    ],
+    "cloze": {
+      "text": "Seawalls may ___ the impact of storm surges, but they cannot stop coastal erosion entirely.",
+      "answer": "mitigate"
+    },
+    "syn": ["alleviate", "lessen", "reduce", "ease"],
+    "ant": ["exacerbate", "aggravate", "intensify"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 1,
+    "note": "Don't confuse with 'militate against', which means to make something less likely."
+  },
+  {
+    "id": "bolster",
+    "term": "bolster",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to strengthen or give extra support to an argument, claim or position",
+    "zh": "加强；支持；巩固",
+    "examples": [
+      "Recent fieldwork bolsters the claim that the species is more widespread than previously thought.",
+      "To bolster this argument, the author draws on census records spanning three decades."
+    ],
+    "cloze": {
+      "text": "Adding a few well-chosen case studies would ___ your essay's central argument considerably.",
+      "answer": "bolster"
+    },
+    "syn": ["strengthen", "reinforce", "support", "buttress"],
+    "ant": ["undermine", "weaken"],
+    "formality": "neutral",
+    "tags": ["academic"],
+    "level": 1,
+    "note": "Collocates with claim, argument, case or confidence. Literally, a bolster is a long, firm pillow."
+  },
+  {
+    "id": "underscore",
+    "term": "underscore",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to emphasise something or draw particular attention to it",
+    "zh": "强调；突出；凸显",
+    "examples": [
+      "These findings underscore the need for longer-term studies of online learning.",
+      "The recent bushfire season underscored how vulnerable many regional communities are to extreme heat."
+    ],
+    "cloze": {
+      "text": "The laboratory accident ___ the importance of clear safety procedures for every new student.",
+      "answer": "underscored"
+    },
+    "syn": ["emphasise", "highlight", "stress", "underline"],
+    "ant": ["downplay", "understate"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 1,
+    "note": "Typical pattern: 'These results underscore the need for…'. 'Underline' is a close British equivalent."
+  },
+  {
+    "id": "warrant",
+    "term": "warrant",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to make an action or response necessary, justified or appropriate",
+    "zh": "使……有必要；证明……正当；值得",
+    "examples": [
+      "The unexpected results warrant further investigation with a larger and more diverse sample.",
+      "A single anecdote hardly warrants such a sweeping conclusion about online communities."
+    ],
+    "cloze": {
+      "text": "The error is minor and does not ___ a complete redesign of the experiment.",
+      "answer": "warrant"
+    },
+    "syn": ["justify", "merit", "call for", "deserve"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "'Unwarranted' means unjustified: an unwarranted assumption. As a noun, a warrant is a legal document."
+  },
+  {
+    "id": "foreground",
+    "term": "foreground",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to make an issue or idea the main focus so it receives the most attention",
+    "zh": "突出；强调；使……成为焦点",
+    "examples": [
+      "The novel foregrounds the experiences of migrant women, whose voices earlier fiction largely ignored.",
+      "This study foregrounds students' own perspectives rather than relying solely on teachers' reports."
+    ],
+    "cloze": {
+      "text": "Rather than treating the landscape as mere background, the film deliberately ___ it in every major scene.",
+      "answer": "foregrounds"
+    },
+    "syn": ["highlight", "emphasise", "spotlight", "prioritise"],
+    "ant": ["downplay", "marginalise", "sideline"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Common in humanities and social science essays. Stress the first syllable: FORE-ground."
+  },
+  {
+    "id": "tenuous",
+    "term": "tenuous",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "very weak or slight, especially describing a link, argument or connection",
+    "zh": "薄弱的；站不住脚的；牵强的",
+    "examples": [
+      "The connection the author draws between diet and academic performance is tenuous at best.",
+      "With only two ambiguous sources, the case for this interpretation remains tenuous."
+    ],
+    "cloze": {
+      "text": "The link between the two events is ___, resting on a single letter whose date is uncertain.",
+      "answer": "tenuous"
+    },
+    "syn": ["weak", "flimsy", "shaky", "slight"],
+    "ant": ["strong", "solid", "robust"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Collocations: a tenuous link, connection or grasp. 'Tenuous at best' is a common critical phrase."
+  },
+  {
+    "id": "contested",
+    "term": "contested",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "argued about and disputed, with no general agreement on its meaning or truth",
+    "zh": "有争议的；受到质疑的",
+    "examples": [
+      "Identity is a contested concept, defined differently across psychology, sociology and anthropology.",
+      "The origins of the ritual remain highly contested among archaeologists."
+    ],
+    "cloze": {
+      "text": "Because experts still disagree about what 'intelligence' means, treat it as a ___ term in your essay.",
+      "answer": "contested"
+    },
+    "syn": ["disputed", "contentious", "debated", "controversial"],
+    "ant": ["accepted", "undisputed", "uncontroversial"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 1,
+    "note": "Useful for signalling debate: 'a contested concept'. 'Hotly contested' means strongly argued over."
+  },
+  {
+    "id": "salient",
+    "term": "salient",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "most noticeable, relevant or important among several things",
+    "zh": "显著的；最重要的；突出的",
+    "examples": [
+      "The most salient finding is that peer support mattered more than tutorial attendance.",
+      "This section outlines the salient features of each framework before comparing them directly."
+    ],
+    "cloze": {
+      "text": "An abstract is short, so include only the most ___ points and leave the details for the body.",
+      "answer": "salient"
+    },
+    "syn": ["prominent", "key", "notable", "striking"],
+    "ant": ["minor", "trivial", "peripheral"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Common collocations: salient feature, point, issue or finding. Noun: salience."
+  },
+  {
+    "id": "cogent",
+    "term": "cogent",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "clear, logical and convincing, especially describing an argument or explanation",
+    "zh": "有说服力的；令人信服的",
+    "examples": [
+      "The author offers a cogent critique of standardised testing, supported by data from three countries.",
+      "A cogent argument anticipates likely objections and addresses them directly."
+    ],
+    "cloze": {
+      "text": "The marker praised the essay's ___ reasoning, noting that each paragraph built logically on the last.",
+      "answer": "cogent"
+    },
+    "syn": ["convincing", "compelling", "persuasive", "well-reasoned"],
+    "ant": ["unconvincing", "weak", "incoherent"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 3,
+    "note": "Describes arguments, cases and explanations rather than people. Pronounced KOH-jent."
+  },
+  {
+    "id": "spurious",
+    "term": "spurious",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "false or not genuine, though it may appear real or valid at first",
+    "zh": "虚假的；似是而非的；谬误的",
+    "examples": [
+      "Without controlling for age, the analysis may reveal a spurious correlation between coffee consumption and heart disease.",
+      "The website's spurious claims about miracle supplements spread quickly despite lacking any scientific basis."
+    ],
+    "cloze": {
+      "text": "Ice cream sales and shark attacks both rise in summer, but the link between them is ___, since hot weather drives both.",
+      "answer": "spurious"
+    },
+    "syn": ["false", "bogus", "specious", "fallacious"],
+    "ant": ["genuine", "valid", "authentic"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 3,
+    "note": "'Spurious correlation' is a key research-methods term: two variables linked by coincidence or a hidden factor."
+  },
+  {
+    "id": "reductive",
+    "term": "reductive",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "presenting something complex in an oversimplified way that leaves out important aspects",
+    "zh": "过于简单化的；片面简化的",
+    "examples": [
+      "Explaining addiction purely as a lack of willpower is reductive and ignores biological and social factors.",
+      "Critics found the documentary's portrayal of rural life reductive, flattening diverse communities into simple stereotypes."
+    ],
+    "cloze": {
+      "text": "Labelling an entire generation as lazy is a ___ view that overlooks the varied pressures young people face.",
+      "answer": "reductive"
+    },
+    "syn": ["simplistic", "oversimplified", "one-dimensional"],
+    "ant": ["nuanced", "complex", "sophisticated"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "A frequent criticism in humanities essays. Unlike neutral 'simple', it always implies a weakness."
+  },
+  {
+    "id": "nuanced",
+    "term": "nuanced",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "showing awareness of subtle differences and complexities rather than seeing things in simple terms",
+    "zh": "细致入微的；有细微差别的",
+    "examples": [
+      "A more nuanced analysis would distinguish between voluntary and forced remote work.",
+      "The interviews reveal a nuanced picture in which students both value and resent group assignments."
+    ],
+    "cloze": {
+      "text": "Instead of labelling social media as simply good or bad, the author offers a more ___ account of its effects.",
+      "answer": "nuanced"
+    },
+    "syn": ["subtle", "sophisticated", "finely balanced"],
+    "ant": ["simplistic", "reductive", "black-and-white"],
+    "formality": "neutral",
+    "tags": ["academic"],
+    "level": 1,
+    "note": "Collocations: a nuanced view, understanding, argument or account. Noun: nuance."
+  },
+  {
+    "id": "untenable",
+    "term": "untenable",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "impossible to defend or maintain, especially against criticism or new evidence",
+    "zh": "站不住脚的；无法成立的；难以维持的",
+    "examples": [
+      "In light of the new fossil evidence, the earlier timeline has become untenable.",
+      "The assumption that all participants interpreted the questions in the same way is untenable."
+    ],
+    "cloze": {
+      "text": "Once the key experiment failed to replicate, the original theory became ___ and was quietly abandoned.",
+      "answer": "untenable"
+    },
+    "syn": ["indefensible", "unsustainable", "unjustifiable", "groundless"],
+    "ant": ["tenable", "defensible", "sound"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Often: an untenable position, claim or assumption. The positive form 'tenable' is also common."
+  },
+  {
+    "id": "anecdotal",
+    "term": "anecdotal",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "based on personal stories or casual observation rather than systematic research",
+    "zh": "传闻的；基于个人经历的；未经科学验证的",
+    "examples": [
+      "Although anecdotal reports suggest the app improves sleep, no controlled trials have tested this claim.",
+      "The study moves beyond anecdotal accounts by tracking two hundred students over a full semester."
+    ],
+    "cloze": {
+      "text": "My cousin's experience is only ___ evidence, so it cannot prove that the treatment works for everyone.",
+      "answer": "anecdotal"
+    },
+    "syn": ["informal", "unscientific", "unverified"],
+    "ant": ["empirical", "systematic", "evidence-based"],
+    "formality": "neutral",
+    "tags": ["academic"],
+    "level": 1,
+    "note": "Almost always in 'anecdotal evidence', which markers treat as weaker than systematic data."
+  },
+  {
+    "id": "ostensibly",
+    "term": "ostensibly",
+    "kind": "word",
+    "pos": "adverb",
+    "def": "apparently, or according to what is claimed, although the truth may be different",
+    "zh": "表面上；据称；看似",
+    "examples": [
+      "The rule was ostensibly introduced to protect students, yet it mainly reduced the university's administrative workload.",
+      "The study, ostensibly independent, was in fact funded by the company whose product it evaluated."
+    ],
+    "cloze": {
+      "text": "The app is ___ designed to help users focus, yet its constant notifications do exactly the opposite.",
+      "answer": "ostensibly"
+    },
+    "syn": ["apparently", "seemingly", "supposedly", "purportedly"],
+    "ant": ["genuinely", "actually", "truly"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 3,
+    "note": "Signals scepticism: the stated purpose may hide a different real one. Adjective: ostensible."
+  },
+  {
+    "id": "arguably",
+    "term": "arguably",
+    "kind": "word",
+    "pos": "adverb",
+    "def": "used to say something can reasonably be claimed, even if not everyone agrees",
+    "zh": "可以说；有理由认为",
+    "examples": [
+      "The printing press was arguably the most significant technology of the early modern period.",
+      "Adapting to climate change is arguably as urgent as preventing it, yet it attracts far less research attention."
+    ],
+    "cloze": {
+      "text": "Although some critics disagree, this is ___ the most influential Australian novel of the last century.",
+      "answer": "arguably"
+    },
+    "syn": ["possibly", "conceivably", "plausibly"],
+    "ant": ["indisputably", "unquestionably", "undeniably"],
+    "formality": "neutral",
+    "tags": ["academic"],
+    "level": 1,
+    "note": "A useful hedge for bold claims; place it right before the claim: 'arguably the most important…'."
+  },
+  {
+    "id": "inextricably",
+    "term": "inextricably",
+    "kind": "word",
+    "pos": "adverb",
+    "def": "in a way that makes two things impossible to separate or untangle",
+    "zh": "密不可分地；无法分开地",
+    "examples": [
+      "For many communities, language is inextricably linked to cultural identity and a sense of belonging.",
+      "Public health and housing quality are inextricably connected, as this case study demonstrates."
+    ],
+    "cloze": {
+      "text": "The two crises are ___ intertwined, so solving one without addressing the other is unrealistic.",
+      "answer": "inextricably"
+    },
+    "syn": ["inseparably", "intimately", "indissolubly"],
+    "ant": ["separately", "independently"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Almost always before linked, bound, tied, connected or intertwined."
+  },
+  {
+    "id": "notwithstanding",
+    "term": "notwithstanding",
+    "kind": "word",
+    "pos": "preposition",
+    "def": "in spite of; used to acknowledge a problem while still holding your main point",
+    "zh": "尽管；虽然",
+    "examples": [
+      "Notwithstanding these limitations, the study offers valuable insight into how first-year students adjust to university.",
+      "The theory remains influential, its well-documented flaws notwithstanding."
+    ],
+    "cloze": {
+      "text": "The results, ___ the small sample size, provide a useful starting point for future research.",
+      "answer": "notwithstanding"
+    },
+    "syn": ["despite", "in spite of", "regardless of"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 3,
+    "note": "Can come before or after its noun: 'notwithstanding these issues' or 'these issues notwithstanding'."
+  },
+  {
+    "id": "albeit",
+    "term": "albeit",
+    "kind": "word",
+    "pos": "conjunction",
+    "def": "although; used to add a fact that limits or qualifies what was just stated",
+    "zh": "尽管；虽然",
+    "examples": [
+      "The intervention produced a measurable, albeit modest, improvement in reading scores.",
+      "Attitudes towards remote work have shifted, albeit more slowly among older employees."
+    ],
+    "cloze": {
+      "text": "The new model is more accurate, ___ at the cost of much longer processing times.",
+      "answer": "albeit"
+    },
+    "syn": ["although", "though", "even if"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Usually followed by an adjective, adverb or phrase, not a full clause: 'albeit slowly'. Pronounced awl-BEE-it."
+  },
+  {
+    "id": "whereby",
+    "term": "whereby",
+    "kind": "word",
+    "pos": "adverb",
+    "def": "by which; introduces the method or arrangement through which something happens",
+    "zh": "借此；凭借；通过（该方式）",
+    "examples": [
+      "The university introduced a system whereby students can request extensions online.",
+      "Photosynthesis is the process whereby plants convert light energy into chemical energy."
+    ],
+    "cloze": {
+      "text": "The study describes a mentoring scheme ___ senior students guide first-years through their first semester.",
+      "answer": "whereby"
+    },
+    "syn": ["by which", "through which", "in which"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Typically follows nouns like system, process, arrangement or mechanism."
+  },
+  {
+    "id": "conversely",
+    "term": "conversely",
+    "kind": "word",
+    "pos": "adverb",
+    "def": "in an opposite or reversed way; used to introduce a contrasting statement",
+    "zh": "相反地；反过来说",
+    "examples": [
+      "Higher temperatures accelerate the reaction; conversely, cooling the solution slows it significantly.",
+      "Regular exercise tends to improve sleep quality; conversely, poor sleep often reduces the motivation to exercise."
+    ],
+    "cloze": {
+      "text": "Light-coloured roofs reflect heat and keep buildings cool; ___, dark roofs absorb heat and raise indoor temperatures.",
+      "answer": "conversely"
+    },
+    "syn": ["by contrast", "in contrast", "on the other hand"],
+    "ant": ["similarly", "likewise"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 1,
+    "note": "Shows a reversed relationship. Don't confuse with 'on the contrary', which rejects a previous statement."
+  },
+  {
+    "id": "caveat",
+    "term": "caveat",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a warning or condition that limits how something should be understood or applied",
+    "zh": "注意事项；附加说明；限制条件",
+    "examples": [
+      "One important caveat is that the survey relied entirely on self-reported data.",
+      "These results are promising, with the caveat that the trial lasted only six weeks."
+    ],
+    "cloze": {
+      "text": "The authors endorse the method, with one ___: it only works reliably with very large datasets.",
+      "answer": "caveat"
+    },
+    "syn": ["qualification", "proviso", "warning", "condition"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Common patterns: 'with the caveat that…' and 'one caveat is…'. Pronounced KAV-ee-at."
+  },
+  {
+    "id": "dichotomy",
+    "term": "dichotomy",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a sharp division or contrast between two things presented as completely opposite",
+    "zh": "二分法；二元对立；截然对立",
+    "examples": [
+      "The essay challenges the familiar dichotomy between nature and nurture.",
+      "Framing the issue as a choice between development and conservation creates a false dichotomy."
+    ],
+    "cloze": {
+      "text": "Presenting technology as either entirely good or entirely evil sets up a false ___ that ignores the middle ground.",
+      "answer": "dichotomy"
+    },
+    "syn": ["division", "split", "binary", "opposition"],
+    "ant": ["continuum", "spectrum"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "'False dichotomy' names the error of offering only two options when more exist. Pronounced dy-KOT-uh-mee."
+  },
+  {
+    "id": "paucity",
+    "term": "paucity",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a serious lack of something, or the presence of it only in very small amounts",
+    "zh": "缺乏；不足；匮乏",
+    "examples": [
+      "Given the paucity of research on older international students, this study fills an important gap.",
+      "The paucity of written records makes it difficult to reconstruct daily life in the settlement."
+    ],
+    "cloze": {
+      "text": "There is a ___ of long-term data on the effects of vaping, so any conclusions must remain tentative.",
+      "answer": "paucity"
+    },
+    "syn": ["scarcity", "dearth", "shortage", "lack"],
+    "ant": ["abundance", "wealth", "plethora"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 3,
+    "note": "Almost always 'a paucity of + noun'. Handy in literature reviews for identifying a research gap."
+  },
+  {
+    "id": "tenet",
+    "term": "tenet",
+    "kind": "word",
+    "pos": "noun",
+    "def": "one of the core principles or beliefs on which a theory or system is based",
+    "zh": "原则；信条；宗旨",
+    "examples": [
+      "A central tenet of constructivism is that learners actively build their own understanding.",
+      "The study challenges a basic tenet of classical ecology: that ecosystems tend towards stable equilibrium."
+    ],
+    "cloze": {
+      "text": "Respect for patient autonomy is a fundamental ___ of modern medical ethics.",
+      "answer": "tenet"
+    },
+    "syn": ["principle", "doctrine", "precept", "belief"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 2,
+    "note": "Collocations: a central, core, key or basic tenet of something. Don't confuse with 'tenant'."
+  },
+  {
+    "id": "impetus",
+    "term": "impetus",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a force or reason that encourages something to happen or develop more quickly",
+    "zh": "推动力；动力；促进因素",
+    "examples": [
+      "A series of severe floods provided the impetus for new research into urban drainage.",
+      "The initial impetus for this project came from conversations with local teachers."
+    ],
+    "cloze": {
+      "text": "The discovery of a cheaper material gave fresh ___ to research on flexible solar panels.",
+      "answer": "impetus"
+    },
+    "syn": ["momentum", "stimulus", "driving force", "motivation"],
+    "ant": ["obstacle", "impediment", "hindrance"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Patterns: give or provide (an) impetus to or for something; the impetus behind something."
+  },
+  {
+    "id": "lend-credence-to",
+    "term": "lend credence to",
+    "kind": "collocation",
+    "pos": "verb phrase",
+    "def": "to make an idea, claim or theory seem more believable or likely to be true",
+    "zh": "使……更可信；为……提供佐证",
+    "examples": [
+      "The discovery of similar tools at a second site lends credence to the migration hypothesis.",
+      "Recent brain-imaging studies lend further credence to the idea that sleep consolidates memory."
+    ],
+    "cloze": {
+      "text": "Independent testing by three other laboratories has ___ the original team's surprising results.",
+      "answer": "lent credence to"
+    },
+    "syn": ["support", "corroborate", "strengthen", "bolster"],
+    "ant": ["undermine", "discredit", "call into question"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Pattern: something lends credence TO something. Compare 'give credence to', meaning to believe or accept."
+  },
+  {
+    "id": "call-into-question",
+    "term": "call into question",
+    "kind": "phrase",
+    "pos": "verb phrase",
+    "def": "to raise doubts about whether something is true, valid or reliable",
+    "zh": "对……提出质疑；使……受到怀疑",
+    "examples": [
+      "These inconsistencies call into question the reliability of the original survey.",
+      "New archaeological evidence has called into question long-held assumptions about early farming."
+    ],
+    "cloze": {
+      "text": "The researchers' failure to disclose their funding sources ___ the independence of the entire study.",
+      "answer": "calls into question"
+    },
+    "syn": ["cast doubt on", "challenge", "dispute", "undermine"],
+    "ant": ["confirm", "affirm", "validate"],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 1,
+    "note": "The object can split it or follow it: 'call this claim into question' or 'call into question this claim'."
+  },
+  {
+    "id": "insofar-as",
+    "term": "insofar as",
+    "kind": "phrase",
+    "pos": "conjunction",
+    "def": "to the extent that; only in the way or to the degree that",
+    "zh": "在……范围内；就……而言",
+    "examples": [
+      "The model is useful insofar as it predicts short-term trends, but it fails over longer periods.",
+      "Insofar as the data allow, this chapter compares rural and urban responses to the drought."
+    ],
+    "cloze": {
+      "text": "The theory is helpful only ___ it explains behaviour in laboratory settings; real classrooms are far messier.",
+      "answer": "insofar as"
+    },
+    "syn": ["to the extent that", "inasmuch as", "as far as"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["academic", "reading"],
+    "level": 3,
+    "note": "British writing also spells it 'in so far as'. Always followed by a clause, not a noun."
+  },
+  {
+    "id": "at-odds-with",
+    "term": "at odds with",
+    "kind": "phrase",
+    "pos": "adjective phrase",
+    "def": "in disagreement or conflict with something; not consistent with it",
+    "zh": "与……不一致；与……相矛盾",
+    "examples": [
+      "These findings are at odds with earlier research, which reported no effect of class size.",
+      "The company's public commitment to sustainability seems at odds with its growing use of plastic packaging."
+    ],
+    "cloze": {
+      "text": "The second witness statement was completely ___ the first, leaving investigators unsure which version to believe.",
+      "answer": "at odds with"
+    },
+    "syn": ["inconsistent with", "in conflict with", "contrary to", "at variance with"],
+    "ant": ["consistent with", "in line with", "in keeping with"],
+    "formality": "neutral",
+    "tags": ["academic"],
+    "level": 2,
+    "note": "Used with findings, views or claims. 'At odds with someone' means disagreeing with a person."
+  },
+  {
+    "id": "give-rise-to",
+    "term": "give rise to",
+    "kind": "phrase",
+    "pos": "verb phrase",
+    "def": "to cause something to happen or exist, often as an indirect result",
+    "zh": "引起；导致；产生",
+    "examples": [
+      "Rapid urbanisation has given rise to new forms of community organisation.",
+      "Ambiguous survey questions can give rise to inconsistent interpretations among participants."
+    ],
+    "cloze": {
+      "text": "The arrival of smartphones ___ entirely new industries, from ride-sharing to mobile gaming.",
+      "answer": "gave rise to"
+    },
+    "syn": ["cause", "lead to", "generate", "bring about"],
+    "ant": ["prevent", "preclude"],
+    "formality": "formal",
+    "tags": ["academic"],
+    "level": 1,
+    "note": "A more formal alternative to 'cause' or 'lead to'. Forms: gives, gave, given rise to."
+  },
+  {
+    "id": "boil-down-to",
+    "term": "boil down to",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to have something as its most basic or important point or cause",
+    "zh": "归结为；归根结底是",
+    "examples": [
+      "I think the whole debate really boils down to one question: who gets to decide?",
+      "So basically, our findings boil down to this: students learn more when they teach each other."
+    ],
+    "cloze": {
+      "text": "There's a lot of detail in the reading, but it all ___ trust between doctors and patients.",
+      "answer": "boils down to"
+    },
+    "syn": ["come down to", "amount to", "reduce to"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Common frames: 'It all boils down to…' and 'What it boils down to is…'."
+  },
+  {
+    "id": "the-crux-of-the-matter",
+    "term": "the crux of the matter",
+    "kind": "phrase",
+    "pos": "noun phrase",
+    "def": "the most important or central point of an issue, which everything else depends on",
+    "zh": "问题的关键；症结所在",
+    "examples": [
+      "The crux of the matter is whether the benefits outweigh the privacy risks.",
+      "We keep talking about funding, but I think the crux of the matter is staff training."
+    ],
+    "cloze": {
+      "text": "Let's not get lost in the details; ___ is that nobody actually tested the software before launch.",
+      "answer": "the crux of the matter"
+    },
+    "syn": ["the heart of the matter", "the key issue", "the core issue", "the nub"],
+    "ant": ["a side issue", "a minor detail"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Also 'the crux of the problem' or 'the crux of the argument'. Usually followed by 'is that…' or 'is whether…'."
+  },
+  {
+    "id": "in-broad-strokes",
+    "term": "in broad strokes",
+    "kind": "idiom",
+    "pos": "adverbial phrase",
+    "def": "in a general way, describing only the main features and leaving out the details",
+    "zh": "粗略地；大致地；概括地说",
+    "examples": [
+      "In broad strokes, our proposal has three parts, and I'll go through each one in turn.",
+      "Could you explain the theory in broad strokes before we get into the technical side?"
+    ],
+    "cloze": {
+      "text": "We don't have time for every detail, so I'll describe the method ___ and you can read the rest in our report.",
+      "answer": "in broad strokes"
+    },
+    "syn": ["broadly speaking", "in outline", "in general terms", "roughly"],
+    "ant": ["in detail", "in depth"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "From painting. 'Paint something with a broad brush' is similar but suggests careless oversimplifying."
+  },
+  {
+    "id": "to-put-it-another-way",
+    "term": "to put it another way",
+    "kind": "phrase",
+    "pos": "adverbial phrase",
+    "def": "used before explaining the same idea again in different, usually clearer, words",
+    "zh": "换句话说；换个说法",
+    "examples": [
+      "The sample wasn't representative; to put it another way, we only surveyed people who already agreed with us.",
+      "To put it another way, if nobody reads the instructions, the design has failed."
+    ],
+    "cloze": {
+      "text": "I can see some confused faces, so let me try again: ___, the medicine only works if you take it every day.",
+      "answer": "to put it another way"
+    },
+    "syn": ["in other words", "put differently", "that is to say", "to rephrase that"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Related: 'to put it simply' and 'to put it bluntly'. Great when listeners look confused."
+  },
+  {
+    "id": "get-at",
+    "term": "get at",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to suggest or mean something, often indirectly or without saying it clearly",
+    "zh": "意指；暗示；想表达",
+    "examples": [
+      "Sorry, I'm not quite sure what you're getting at, so could you give us an example?",
+      "What I'm getting at is that the survey only captured one side of the story."
+    ],
+    "cloze": {
+      "text": "I think I see what the author is ___ here: the city itself is the real main character.",
+      "answer": "getting at"
+    },
+    "syn": ["imply", "suggest", "mean", "drive at"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "In this sense it's usually continuous: 'What are you getting at?' or 'What I'm getting at is…'."
+  },
+  {
+    "id": "to-all-intents-and-purposes",
+    "term": "to all intents and purposes",
+    "kind": "idiom",
+    "pos": "adverbial phrase",
+    "def": "in almost every important way; virtually, even if not officially or exactly",
+    "zh": "实际上；几乎在各方面；事实上",
+    "examples": [
+      "To all intents and purposes, the two versions of the survey are identical; only the question order changed.",
+      "Once the last researcher left, the project was, to all intents and purposes, finished."
+    ],
+    "cloze": {
+      "text": "The old campus bookshop is technically still open, but with no staff and empty shelves, it's ___ closed.",
+      "answer": "to all intents and purposes"
+    },
+    "syn": ["effectively", "virtually", "in effect", "practically"],
+    "ant": ["technically", "nominally"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 3,
+    "note": "Not 'for all intensive purposes'. American English often uses 'for all intents and purposes'."
+  },
+  {
+    "id": "flesh-out",
+    "term": "flesh out",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to add more detail or substance to an idea, plan or argument",
+    "zh": "充实；补充细节；使……具体化",
+    "examples": [
+      "That's a promising idea, so could you flesh it out a bit with an example?",
+      "Before Friday, we need to flesh out the methods section so our tutor can give feedback."
+    ],
+    "cloze": {
+      "text": "Your introduction is a good skeleton, but you'll need to ___ each point with evidence and examples.",
+      "answer": "flesh out"
+    },
+    "syn": ["expand on", "elaborate on", "develop", "fill out"],
+    "ant": ["condense", "summarise", "trim"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Separable: 'flesh out the idea' or 'flesh it out'. Pronoun objects must go in the middle."
+  },
+  {
+    "id": "walk-someone-through",
+    "term": "walk someone through",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to explain a process to a person slowly, one step at a time",
+    "zh": "一步步讲解；带……逐步了解",
+    "examples": [
+      "I'll walk you through our data collection process before we look at the results.",
+      "Could you walk us through how you got from the raw data to that conclusion?"
+    ],
+    "cloze": {
+      "text": "If the formula looks intimidating, don't worry; I'll ___ it line by line.",
+      "answer": "walk you through"
+    },
+    "syn": ["take someone through", "talk someone through", "guide someone through"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Pattern: walk someone through something. A classic presentation opener: 'Let me walk you through…'."
+  },
+  {
+    "id": "tease-out",
+    "term": "tease out",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to carefully separate and identify information or meaning that is hidden or mixed with other things",
+    "zh": "梳理出；理清；挖掘出",
+    "examples": [
+      "We tried to tease out which factors actually affected attendance and which were just coincidence.",
+      "Could we tease out the difference between those two terms, since they seem to overlap a lot?"
+    ],
+    "cloze": {
+      "text": "The interviews were messy, so it took weeks to ___ the main themes from hours of conversation.",
+      "answer": "tease out"
+    },
+    "syn": ["unpick", "untangle", "draw out", "extract"],
+    "ant": ["obscure", "conflate"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Common objects: differences, implications, meanings, themes. Suggests patient, careful analysis."
+  },
+  {
+    "id": "zoom-out",
+    "term": "zoom out",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to stop focusing on details and consider the wider situation or context",
+    "zh": "从宏观角度看；放眼全局；拉远视角",
+    "examples": [
+      "If we zoom out for a second, this is really part of a much bigger global trend.",
+      "We've spent ages on one case study, so let's zoom out and ask what it tells us more generally."
+    ],
+    "cloze": {
+      "text": "We've been stuck on minor details for twenty minutes, so let's ___ and look at the overall argument.",
+      "answer": "zoom out"
+    },
+    "syn": ["step back", "take a broader view", "look at the bigger picture"],
+    "ant": ["zoom in", "drill down"],
+    "formality": "casual",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "The opposite, 'zoom in on', focuses on a detail. Both help you signal a shift in discussion."
+  },
+  {
+    "id": "by-the-same-token",
+    "term": "by the same token",
+    "kind": "idiom",
+    "pos": "adverbial phrase",
+    "def": "for a similar reason; used to show that the logic of one point applies equally to another",
+    "zh": "同理；同样地",
+    "examples": [
+      "If social media can spread rumours that quickly, then by the same token it can spread corrections just as fast.",
+      "If we criticise their sample size, then by the same token we have to admit ours is small too."
+    ],
+    "cloze": {
+      "text": "Students can't expect tutors to reply instantly, and ___, tutors shouldn't expect students to check emails at midnight.",
+      "answer": "by the same token"
+    },
+    "syn": ["similarly", "likewise", "equally", "in the same way"],
+    "ant": ["conversely", "on the other hand"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Links two parallel points; the second follows the same logic as the first."
+  },
+  {
+    "id": "tie-in-with",
+    "term": "tie in with",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to be closely connected with or consistent with another idea or fact",
+    "zh": "与……相关联；与……相吻合",
+    "examples": [
+      "This actually ties in with what we discussed last week about online identity.",
+      "How does your case study tie in with the main argument of the reading?"
+    ],
+    "cloze": {
+      "text": "That example ___ the theory nicely, because it shows exactly the pattern the author predicted.",
+      "answer": "ties in with"
+    },
+    "syn": ["link to", "relate to", "connect with", "fit with"],
+    "ant": ["contradict"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Handy for linking contributions: 'This ties in with what you said earlier about…'."
+  },
+  {
+    "id": "draw-a-distinction",
+    "term": "draw a distinction",
+    "kind": "collocation",
+    "pos": "verb phrase",
+    "def": "to point out clearly how two similar things are different from each other",
+    "zh": "区分；加以区别；划清界限",
+    "examples": [
+      "I'd like to draw a distinction between privacy and secrecy, because people often treat them as the same thing.",
+      "So the author draws a really clear distinction between learning a language and acquiring one."
+    ],
+    "cloze": {
+      "text": "It's important to ___ between weather, which changes daily, and climate, which describes long-term patterns.",
+      "answer": "draw a distinction"
+    },
+    "syn": ["distinguish", "differentiate", "make a distinction"],
+    "ant": ["conflate", "equate", "lump together"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Pattern: draw a distinction BETWEEN A AND B. Add adjectives: a clear, sharp or useful distinction."
+  },
+  {
+    "id": "the-flip-side",
+    "term": "the flip side",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "the opposite, often less positive, aspect or consequence of a situation",
+    "zh": "另一面；反面；不利的一面",
+    "examples": [
+      "Studying online is flexible, but the flip side is that it can feel quite isolating.",
+      "On the flip side, a smaller sample let us interview every participant in depth."
+    ],
+    "cloze": {
+      "text": "Automation saves time; ___ is that staff need regular retraining to keep up with new systems.",
+      "answer": "the flip side"
+    },
+    "syn": ["the downside", "the other side of the coin", "the drawback"],
+    "ant": ["the upside"],
+    "formality": "casual",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Common frames: 'On the flip side,…' and 'The flip side is that…'."
+  },
+  {
+    "id": "cut-both-ways",
+    "term": "cut both ways",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to have good and bad effects at once, or to support opposing sides of an argument equally",
+    "zh": "有利有弊；对双方都适用",
+    "examples": [
+      "That argument cuts both ways: if their data are unreliable, then so are ours.",
+      "Honestly, anonymity cuts both ways, because it protects whistle-blowers but also shields trolls."
+    ],
+    "cloze": {
+      "text": "Presenting first ___: we set the standard, but we also get no chance to learn from other groups.",
+      "answer": "cuts both ways"
+    },
+    "syn": ["work both ways", "be a double-edged sword"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 3,
+    "note": "Use it when an argument can be turned against its maker, or when effects are mixed."
+  },
+  {
+    "id": "that-said",
+    "term": "that said",
+    "kind": "phrase",
+    "pos": "adverbial phrase",
+    "def": "used to introduce a point that contrasts with or qualifies the previous statement",
+    "zh": "话虽如此；不过",
+    "examples": [
+      "The reading is quite dense; that said, the case studies at the end are really useful.",
+      "Overall I agree with you; that said, I'm not convinced by your second example."
+    ],
+    "cloze": {
+      "text": "The app has some obvious design flaws; ___, it's still the most accessible option for vision-impaired students.",
+      "answer": "that said"
+    },
+    "syn": ["having said that", "even so", "nevertheless", "all the same"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Softer and more conversational than 'however'. 'Having said that' is a longer equivalent."
+  },
+  {
+    "id": "on-the-face-of-it",
+    "term": "on the face of it",
+    "kind": "idiom",
+    "pos": "adverbial phrase",
+    "def": "judging by how something first appears, before examining it more carefully",
+    "zh": "表面上看；乍一看",
+    "examples": [
+      "On the face of it, the results look impressive, but the sample was tiny.",
+      "On the face of it, the two theories contradict each other, yet I think they can be reconciled."
+    ],
+    "cloze": {
+      "text": "The proposal sounds perfectly reasonable ___, but I worry about how it would work in practice.",
+      "answer": "on the face of it"
+    },
+    "syn": ["at first glance", "apparently", "seemingly", "ostensibly"],
+    "ant": ["on closer inspection", "in reality"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Hints that a closer look may reveal something different, so it's often followed by 'but…'."
+  },
+  {
+    "id": "the-jury-is-still-out",
+    "term": "the jury is still out",
+    "kind": "idiom",
+    "pos": "idiom",
+    "def": "people have not yet reached a decision or agreement about something",
+    "zh": "尚无定论；还没有结论",
+    "examples": [
+      "Some studies say multitasking harms learning, but honestly, the jury is still out.",
+      "The jury is still out on whether these apps actually improve students' focus."
+    ],
+    "cloze": {
+      "text": "Researchers disagree about the long-term effects of intermittent fasting, so ___ for now.",
+      "answer": "the jury is still out"
+    },
+    "syn": ["it's an open question", "it remains to be seen", "it's undecided"],
+    "ant": ["it's settled", "it's clear-cut"],
+    "formality": "casual",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Pattern: the jury is still out ON something. A relaxed way to say the evidence is inconclusive."
+  },
+  {
+    "id": "grey-area",
+    "term": "grey area",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a situation or topic where the rules are unclear, so it is hard to judge what is right",
+    "zh": "灰色地带；模糊地带",
+    "examples": [
+      "Using AI to edit your essay is a bit of a grey area under the current guidelines.",
+      "Copyright for remixed music is a real grey area, so I'd be careful with that example."
+    ],
+    "cloze": {
+      "text": "Reusing parts of your own old assignment is a bit of a ___, so check with your tutor before you do it.",
+      "answer": "grey area"
+    },
+    "syn": ["ambiguous area", "borderline case", "murky territory"],
+    "ant": ["clear-cut case"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Usually 'a grey area'. Australian and British spelling is 'grey'; American is 'gray'."
+  },
+  {
+    "id": "hinge-on",
+    "term": "hinge on",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to depend completely on one particular fact, condition or event",
+    "zh": "取决于；以……为转移",
+    "examples": [
+      "The whole argument hinges on the assumption that people always act rationally.",
+      "Whether our project works really hinges on getting ethics approval in time."
+    ],
+    "cloze": {
+      "text": "The success of the experiment ___ keeping the temperature perfectly stable for six hours.",
+      "answer": "hinges on"
+    },
+    "syn": ["depend on", "rest on", "turn on", "be contingent on"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "'Hinge upon' is more formal. Great for exposing weak points: 'Everything hinges on…'."
+  },
+  {
+    "id": "build-on",
+    "term": "build on",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to develop an idea further, using something already said or done as a starting point",
+    "zh": "以……为基础；在……的基础上发展",
+    "examples": [
+      "Just to build on what you said, I think the same problem shows up in rural schools.",
+      "Our project builds on last semester's findings by adding interviews with parents."
+    ],
+    "cloze": {
+      "text": "I'd like to ___ your earlier point about access, because I think it also applies to public transport.",
+      "answer": "build on"
+    },
+    "syn": ["expand on", "develop", "extend", "add to"],
+    "ant": ["contradict", "undermine"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "A polite way to join in: 'Building on what you said…' credits others before adding your view."
+  },
+  {
+    "id": "chime-in",
+    "term": "chime in",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to join a conversation by adding your own comment or opinion",
+    "zh": "插话；加入讨论；发表意见",
+    "examples": [
+      "Just to chime in here, I think we're forgetting about international students.",
+      "Feel free to chime in if you've had a different experience with group work."
+    ],
+    "cloze": {
+      "text": "Everyone else had shared an opinion, so the quiet student at the back finally decided to ___.",
+      "answer": "chime in"
+    },
+    "syn": ["jump in", "weigh in", "contribute", "interject"],
+    "ant": ["hold back", "stay quiet"],
+    "formality": "casual",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Pattern: chime in WITH a comment. 'Weigh in' is similar but suggests more authority."
+  },
+  {
+    "id": "push-back",
+    "term": "push back",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to politely resist, challenge or disagree with an idea, claim or request",
+    "zh": "提出异议；反驳；抵制",
+    "examples": [
+      "I'd like to push back on that a little, because the study only looked at one university.",
+      "If the feedback seems unfair, it's completely fine to push back with evidence."
+    ],
+    "cloze": {
+      "text": "I agree with most of your talk, but I want to ___ on the idea that video games are always a waste of time.",
+      "answer": "push back"
+    },
+    "syn": ["challenge", "object to", "question", "resist"],
+    "ant": ["go along with", "accept"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Pattern: push back ON or AGAINST something. Firmer than 'I'm not sure', but still polite."
+  },
+  {
+    "id": "play-devils-advocate",
+    "term": "play devil's advocate",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to argue against an idea you may actually agree with, to test it or provoke debate",
+    "zh": "故意唱反调；扮演反方角色",
+    "examples": [
+      "Let me play devil's advocate for a moment: what if the new timetable actually helps more students than it hurts?",
+      "I actually agree, but just to play devil's advocate, couldn't the data be explained another way?"
+    ],
+    "cloze": {
+      "text": "I don't personally believe this, but I'll ___ to see whether our argument survives tough criticism.",
+      "answer": "play devil's advocate"
+    },
+    "syn": ["argue the other side", "take the opposing view"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 1,
+    "note": "Announcing it signals your objection is for argument's sake, which keeps the discussion friendly."
+  },
+  {
+    "id": "for-the-sake-of-argument",
+    "term": "for the sake of argument",
+    "kind": "phrase",
+    "pos": "adverbial phrase",
+    "def": "used when assuming something is true temporarily, in order to explore its consequences",
+    "zh": "为了便于讨论；姑且假设",
+    "examples": [
+      "Let's assume, for the sake of argument, that the survey results are completely accurate.",
+      "For the sake of argument, imagine the university cancelled all exams; what would replace them?"
+    ],
+    "cloze": {
+      "text": "I doubt it's true, but let's say ___ that every student owns a laptop; would online exams then be fair?",
+      "answer": "for the sake of argument"
+    },
+    "syn": ["hypothetically", "let's suppose", "as a hypothesis"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Often after 'Let's say' or 'Let's assume'. It lets you test an idea without endorsing it."
+  },
+  {
+    "id": "hold-water",
+    "term": "hold water",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "of an argument or theory: to be logical and convincing when examined carefully",
+    "zh": "站得住脚；说得通；经得起推敲",
+    "examples": [
+      "I'm not sure that explanation holds water once you look at the actual numbers.",
+      "Their theory sounds clever, but does it really hold water outside the lab?"
+    ],
+    "cloze": {
+      "text": "Once we checked the dates, the author's timeline simply didn't ___ anymore.",
+      "answer": "hold water"
+    },
+    "syn": ["stand up", "stack up", "make sense", "be valid"],
+    "ant": ["fall apart", "collapse"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Mostly used in questions and negatives: 'That argument doesn't hold water.'"
+  },
+  {
+    "id": "straw-man",
+    "term": "straw man",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a distorted, weaker version of an opponent's argument, created so it is easy to attack",
+    "zh": "稻草人论证；稻草人谬误",
+    "examples": [
+      "With respect, that's a bit of a straw man, because nobody here is saying exams should be scrapped entirely.",
+      "I feel like the article attacks a straw man rather than what the theory's supporters actually claim."
+    ],
+    "cloze": {
+      "text": "They never said all tourism is harmful, so you're attacking a ___ instead of their real position.",
+      "answer": "straw man"
+    },
+    "syn": ["caricature", "misrepresentation", "distortion"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 3,
+    "note": "Also written 'strawman'; 'a straw-man argument' is common. Naming it politely is a strong tutorial move."
+  },
+  {
+    "id": "muddy-the-waters",
+    "term": "muddy the waters",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to make a situation or issue more confusing, often by adding irrelevant or conflicting information",
+    "zh": "把水搅浑；使问题复杂化；混淆视听",
+    "examples": [
+      "I don't want to muddy the waters, but there's a second study with the opposite result.",
+      "Bringing in too many definitions will just muddy the waters, so let's stick with one."
+    ],
+    "cloze": {
+      "text": "Adding three extra variables only ___, making it even harder to see what caused the change.",
+      "answer": "muddied the waters"
+    },
+    "syn": ["confuse the issue", "cloud the issue", "complicate matters"],
+    "ant": ["clarify", "simplify", "clear things up"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 3,
+    "note": "Can be deliberate or accidental. Useful when admitting your own point complicates things."
+  },
+  {
+    "id": "go-off-on-a-tangent",
+    "term": "go off on a tangent",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to suddenly start talking about something only loosely related to the main topic",
+    "zh": "离题；跑题",
+    "examples": [
+      "Sorry, I'm going off on a tangent; let me get back to the main question.",
+      "We tend to go off on tangents in tutorials, so let's set a clear agenda this time."
+    ],
+    "cloze": {
+      "text": "Our discussion kept ___ about weekend plans, so we never actually answered the tutorial question.",
+      "answer": "going off on a tangent"
+    },
+    "syn": ["digress", "get sidetracked", "stray from the point", "wander off topic"],
+    "ant": ["stay on topic", "stick to the point"],
+    "formality": "casual",
+    "tags": ["speaking"],
+    "level": 2,
+    "note": "Also 'go off on tangents'. The adjective 'tangential' means only slightly relevant."
+  },
+  {
+    "id": "labour-the-point",
+    "term": "labour the point",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to keep explaining or repeating something that people have already understood",
+    "zh": "反复强调；赘述",
+    "examples": [
+      "I don't want to labour the point, but the sample size really is a serious problem.",
+      "We've covered the definition already, so I won't labour the point; let's move on to the examples."
+    ],
+    "cloze": {
+      "text": "Everyone already understood the limitation, so there was no need to ___ for another ten minutes.",
+      "answer": "labour the point"
+    },
+    "syn": ["belabour the point", "harp on", "dwell on", "overstate"],
+    "ant": ["gloss over", "skim over"],
+    "formality": "neutral",
+    "tags": ["speaking"],
+    "level": 3,
+    "note": "Usually negative: 'I won't labour the point'. American spelling is 'labor'."
+  }
+]

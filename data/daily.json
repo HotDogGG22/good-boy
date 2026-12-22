@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "aloof",
+    "term": "aloof",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "cool and distant towards others; not friendly or keen to get involved",
+    "zh": "冷淡的；疏远的；高冷的",
+    "examples": [
+      "He seemed aloof at first, but he's actually just shy around new people.",
+      "Our new manager stays a bit aloof, eating lunch alone at her desk every day."
+    ],
+    "cloze": {
+      "text": "At parties he stands in the corner looking ___, so people assume he thinks he's too good for them.",
+      "answer": "aloof"
+    },
+    "syn": ["distant", "standoffish", "reserved", "detached"],
+    "ant": ["warm", "approachable", "gregarious"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Suggests coolness or superiority, while 'shy' suggests nerves. 'Standoffish' is a more casual equivalent."
+  },
+  {
+    "id": "self-deprecating",
+    "term": "self-deprecating",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "making fun of yourself or playing down your own abilities, usually in a modest, humorous way",
+    "zh": "自嘲的；自我贬低的",
+    "examples": [
+      "Her self-deprecating jokes about failing stats made the whole tutorial group relax.",
+      "Aussies love self-deprecating humour, so don't take it literally when someone calls themselves hopeless."
+    ],
+    "cloze": {
+      "text": "He's a brilliant cook, but he's always ___, insisting his dishes are 'just something I threw together'.",
+      "answer": "self-deprecating"
+    },
+    "syn": ["self-effacing", "modest", "humble"],
+    "ant": ["boastful", "arrogant"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Usually about humour. 'Self-effacing' means modestly avoiding attention, without the joking."
+  },
+  {
+    "id": "condescending",
+    "term": "condescending",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "treating people as if they are less intelligent or important than you",
+    "zh": "居高临下的；高人一等的；带优越感的",
+    "examples": [
+      "The tutor's condescending tone made me feel stupid for asking a simple question.",
+      "Please stop explaining the tram system to me like I'm five — it's really condescending."
+    ],
+    "cloze": {
+      "text": "She explained how to use the microwave in a slow, ___ voice, as if her flatmate were a small child.",
+      "answer": "condescending"
+    },
+    "syn": ["patronising", "superior", "snooty"],
+    "ant": ["respectful", "humble"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 1,
+    "note": "Almost identical to 'patronising'. 'Arrogant' is broader; condescending specifically means talking down to people."
+  },
+  {
+    "id": "gloat",
+    "term": "gloat",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to show smug, unpleasant delight about your own success or someone else's failure",
+    "zh": "幸灾乐祸；得意洋洋；沾沾自喜",
+    "examples": [
+      "He's been gloating about his HD all week, even to people who failed.",
+      "Try not to gloat when your team wins — your housemate supports the other side."
+    ],
+    "cloze": {
+      "text": "When my rival missed out on the internship, I tried hard not to ___ in front of everyone.",
+      "answer": "gloat"
+    },
+    "syn": ["crow", "brag", "rub it in"],
+    "ant": ["commiserate", "sympathise"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Usually 'gloat about' or 'gloat over'. Nastier than 'brag': you enjoy other people's disappointment."
+  },
+  {
+    "id": "unassuming",
+    "term": "unassuming",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "modest and quiet; not trying to impress or draw attention to yourself",
+    "zh": "谦逊的；低调的；不张扬的",
+    "examples": [
+      "For such a successful founder, she's remarkably unassuming — she still catches the tram to work.",
+      "The best dumplings in town come from an unassuming little shop next to a laundromat."
+    ],
+    "cloze": {
+      "text": "From the street it's a plain, ___ brick building, but inside there's an amazing rooftop bar.",
+      "answer": "unassuming"
+    },
+    "syn": ["modest", "low-key", "humble", "understated"],
+    "ant": ["pretentious", "showy", "flashy"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Works for people and places. Always positive, unlike 'plain', which can sound like criticism."
+  },
+  {
+    "id": "flaky",
+    "term": "flaky",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "unreliable, especially about making plans and then cancelling them at the last minute",
+    "zh": "不靠谱的；爱放鸽子的",
+    "examples": [
+      "Jess is lovely but so flaky — she's cancelled our coffee catch-up three times.",
+      "I don't want to seem flaky, but can we move dinner to Friday?"
+    ],
+    "cloze": {
+      "text": "Don't count on Tom to bring the speakers; he's way too ___ and will probably cancel last minute.",
+      "answer": "flaky"
+    },
+    "syn": ["unreliable", "inconsistent"],
+    "ant": ["reliable", "dependable"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Casual. You can also call the person 'a flake' or say they 'flaked on' you."
+  },
+  {
+    "id": "cagey",
+    "term": "cagey",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "unwilling to give information or answer questions directly, as if hiding something",
+    "zh": "遮遮掩掩的；守口如瓶的；含糊其辞的",
+    "examples": [
+      "She gets cagey whenever we ask where she went on the weekend.",
+      "The real estate agent was cagey about why the last tenants left so suddenly."
+    ],
+    "cloze": {
+      "text": "He was oddly ___ about his new job, changing the subject every time we asked about it.",
+      "answer": "cagey"
+    },
+    "syn": ["evasive", "secretive", "guarded", "tight-lipped"],
+    "ant": ["forthcoming", "open", "candid"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Cagey is about dodging specific questions; 'secretive' describes a general habit of hiding things."
+  },
+  {
+    "id": "smug",
+    "term": "smug",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "annoyingly pleased with yourself, as if you are cleverer or luckier than others",
+    "zh": "自鸣得意的；沾沾自喜的",
+    "examples": [
+      "He gave me a smug grin when his prediction about the match turned out right.",
+      "She's been unbearably smug since finishing her assignment a week early."
+    ],
+    "cloze": {
+      "text": "After correcting the lecturer's maths, he sat back with a ___ little smile, clearly very pleased with himself.",
+      "answer": "smug"
+    },
+    "syn": ["self-satisfied", "complacent", "pleased with yourself"],
+    "ant": ["humble", "modest"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Always negative. 'Proud' can be positive, but smug implies others find your satisfaction irritating."
+  },
+  {
+    "id": "pedantic",
+    "term": "pedantic",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "too concerned with small details or rules, especially when correcting other people's minor mistakes",
+    "zh": "吹毛求疵的；过分拘泥细节的；爱较真的",
+    "examples": [
+      "Sorry to be pedantic, but the brief says 1,500 words, not 'around' 1,500.",
+      "My pedantic flatmate labels every shelf in the fridge and checks use-by dates daily."
+    ],
+    "cloze": {
+      "text": "I know I'm being ___, but it's 'fewer people', not 'less people'.",
+      "answer": "pedantic"
+    },
+    "syn": ["nitpicky", "fussy", "finicky"],
+    "ant": ["easy-going", "relaxed"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Often used about yourself to soften a correction: 'Sorry to be pedantic, but...'. 'Nitpicky' is more casual."
+  },
+  {
+    "id": "gregarious",
+    "term": "gregarious",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "very sociable; loving other people's company and happiest in a group",
+    "zh": "爱交际的；合群的；喜欢热闹的",
+    "examples": [
+      "My gregarious cousin knows half the people at every party within an hour.",
+      "She's gregarious at work but needs a quiet weekend alone to recharge."
+    ],
+    "cloze": {
+      "text": "Being naturally ___, Liam happily volunteered to host the welcome barbecue for all the new international students.",
+      "answer": "gregarious"
+    },
+    "syn": ["sociable", "outgoing", "extroverted", "convivial"],
+    "ant": ["introverted", "reserved", "aloof"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Stronger than 'outgoing': suggests genuinely loving company and crowds, not just being confident."
+  },
+  {
+    "id": "sheepish",
+    "term": "sheepish",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "embarrassed and slightly guilty because you have done something silly or wrong",
+    "zh": "不好意思的；难为情的；（自知理亏而）尴尬的",
+    "examples": [
+      "He gave me a sheepish smile when I caught him eating my leftovers.",
+      "She arrived forty minutes late, looking sheepish and holding two coffees as a peace offering."
+    ],
+    "cloze": {
+      "text": "After forgetting his best mate's birthday, Raj sent a ___ text that just said, 'Sorry, I'm hopeless.'",
+      "answer": "sheepish"
+    },
+    "syn": ["embarrassed", "shamefaced", "abashed"],
+    "ant": ["unashamed", "brazen"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Mild, guilty embarrassment about your own small mistake. 'Embarrassed' is general; 'mortified' is extreme."
+  },
+  {
+    "id": "exasperated",
+    "term": "exasperated",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "extremely annoyed and frustrated because something keeps happening and you have run out of patience",
+    "zh": "恼火的；极度不耐烦的；忍无可忍的",
+    "examples": [
+      "After the Wi-Fi dropped out for the third time, our exasperated lecturer cancelled the online class.",
+      "'For the last time, please rinse your dishes,' she said, clearly exasperated."
+    ],
+    "cloze": {
+      "text": "When the train was cancelled for the second time that week, the waiting commuters were thoroughly ___.",
+      "answer": "exasperated"
+    },
+    "syn": ["fed up", "frustrated", "irritated"],
+    "ant": ["patient", "calm"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Stronger than 'annoyed'. Exasperated stresses lost patience; 'frustrated' stresses being blocked from progress."
+  },
+  {
+    "id": "wistful",
+    "term": "wistful",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "quietly sad and longing for something from the past or something you cannot have",
+    "zh": "惆怅的；怅然若失的；（带着伤感地）怀念的",
+    "examples": [
+      "Looking at old photos from Shanghai, she felt wistful about the friends she'd left behind.",
+      "He gave a wistful smile when the café played the song from his first date."
+    ],
+    "cloze": {
+      "text": "Watching the graduates celebrate, the retired professor looked ___, remembering her own student days.",
+      "answer": "wistful"
+    },
+    "syn": ["nostalgic", "longing", "melancholy"],
+    "ant": ["content", "cheerful"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Gentler than 'sad'. 'Nostalgic' is fond memory; wistful adds a sense of loss or unfulfilled longing."
+  },
+  {
+    "id": "ambivalent",
+    "term": "ambivalent",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "having mixed or opposing feelings about something, so you cannot decide how you feel",
+    "zh": "（情感）矛盾的；心情复杂的；喜忧参半的",
+    "examples": [
+      "I'm ambivalent about moving out — I want independence, but I'd miss Mum's cooking.",
+      "She's ambivalent about her new job: she loves the team but hates the two-hour commute."
+    ],
+    "cloze": {
+      "text": "Part of me loves Melbourne and part of me misses home, so I'm pretty ___ about staying after graduation.",
+      "answer": "ambivalent"
+    },
+    "syn": ["torn", "conflicted", "in two minds"],
+    "ant": ["certain", "decided", "wholehearted"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Not the same as 'indifferent': ambivalent means you care, but your feelings pull in opposite directions."
+  },
+  {
+    "id": "mortified",
+    "term": "mortified",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "extremely embarrassed or ashamed, so much that you want to disappear",
+    "zh": "羞愧难当的；无地自容的；尴尬至极的",
+    "examples": [
+      "I was mortified when my phone rang loudly in the middle of the exam.",
+      "She was mortified to realise she'd been calling her boss by the wrong name for weeks."
+    ],
+    "cloze": {
+      "text": "When I tripped on stage at graduation in front of two thousand people, I was absolutely ___.",
+      "answer": "mortified"
+    },
+    "syn": ["humiliated", "ashamed", "deeply embarrassed"],
+    "ant": ["unfazed", "unembarrassed"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Top of the embarrassment scale: sheepish, then embarrassed, then mortified. Often used for comic exaggeration."
+  },
+  {
+    "id": "flustered",
+    "term": "flustered",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "nervous, confused and slightly panicked, especially when rushed or put under pressure",
+    "zh": "慌乱的；慌张的；手忙脚乱的",
+    "examples": [
+      "I got flustered when the interviewer asked a question I hadn't prepared for.",
+      "The new barista looked flustered as the morning queue stretched out the door."
+    ],
+    "cloze": {
+      "text": "She lost her train of thought and went bright red, completely ___ by the panel's unexpected question.",
+      "answer": "flustered"
+    },
+    "syn": ["rattled", "agitated", "frazzled", "thrown"],
+    "ant": ["composed", "calm", "unflappable"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Flustered is short-term panic in the moment; 'frazzled' means worn out from prolonged stress."
+  },
+  {
+    "id": "gutted",
+    "term": "gutted",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "extremely disappointed or upset about something that has happened",
+    "zh": "极度失望的；非常难过的",
+    "examples": [
+      "I was gutted when the concert was cancelled after I'd waited in the online queue for hours.",
+      "He's gutted about missing out on the scholarship, so maybe don't bring it up."
+    ],
+    "cloze": {
+      "text": "We'd trained hard all season, so losing the grand final by one point left the whole team absolutely ___.",
+      "answer": "gutted"
+    },
+    "syn": ["devastated", "crushed", "heartbroken"],
+    "ant": ["thrilled", "chuffed", "stoked"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Australian and British slang. Stronger than 'disappointed' but less dramatic than 'devastated'."
+  },
+  {
+    "id": "chuffed",
+    "term": "chuffed",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "very pleased and quietly proud about something, often something small",
+    "zh": "很高兴的；美滋滋的；颇为得意的",
+    "examples": [
+      "I was chuffed to get a distinction on my first essay at uni.",
+      "Mum was chuffed when I finally called her just for a chat."
+    ],
+    "cloze": {
+      "text": "He's really ___ with his new bike — he's shown it to everyone in the building.",
+      "answer": "chuffed"
+    },
+    "syn": ["delighted", "thrilled", "stoked"],
+    "ant": ["gutted", "disappointed"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "British and Australian slang. 'Stoked' is the more Aussie, more excited version."
+  },
+  {
+    "id": "underwhelmed",
+    "term": "underwhelmed",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "disappointed because something was much less impressive or exciting than you expected",
+    "zh": "（期待落空而）失望的；觉得不过如此的",
+    "examples": [
+      "After all the hype online, I was pretty underwhelmed by that famous croissant place.",
+      "Fans were underwhelmed by the sequel, calling it safe and forgettable."
+    ],
+    "cloze": {
+      "text": "Everyone raved about the light show, but honestly I was a bit ___ — it was just some coloured lamps.",
+      "answer": "underwhelmed"
+    },
+    "syn": ["unimpressed", "let down", "disappointed"],
+    "ant": ["impressed", "blown away"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "A playful twist on 'overwhelmed'. It's about expectations: you're not sad, just unimpressed."
+  },
+  {
+    "id": "jaded",
+    "term": "jaded",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "tired, bored or cynical about something because you have experienced too much of it",
+    "zh": "厌倦的；麻木的；（因见得太多而）失去热情的",
+    "examples": [
+      "After three years of dating apps, she's become pretty jaded about romance.",
+      "Even jaded Melburnians get excited when the first warm day of spring arrives."
+    ],
+    "cloze": {
+      "text": "He used to love hospitality, but ten years of rude customers has left him ___ and counting down the days.",
+      "answer": "jaded"
+    },
+    "syn": ["cynical", "disillusioned", "world-weary"],
+    "ant": ["enthusiastic", "eager", "starry-eyed"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Implies over-exposure, not just tiredness. 'Disillusioned' means you lost a belief; jaded means lost enthusiasm."
+  },
+  {
+    "id": "smitten",
+    "term": "smitten",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "suddenly and strongly attracted to someone, or completely delighted by something",
+    "zh": "倾心的；迷恋的；被迷住的",
+    "examples": [
+      "He's completely smitten with the girl from his Thursday tutorial.",
+      "We visited the animal shelter 'just to look', but we were smitten with a three-legged cat."
+    ],
+    "cloze": {
+      "text": "Ever since their first date, Mei has been totally ___ — she can't stop smiling at her phone.",
+      "answer": "smitten"
+    },
+    "syn": ["infatuated", "besotted", "head over heels", "taken with"],
+    "ant": ["indifferent", "unmoved"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Usually 'smitten with' or 'smitten by'. Lighter and more playful than 'in love'; suggests a new crush."
+  },
+  {
+    "id": "bemused",
+    "term": "bemused",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "puzzled or confused by something strange, sometimes with a hint of amusement",
+    "zh": "困惑的；迷惑不解的；茫然的",
+    "examples": [
+      "Tourists looked bemused as a man in a full possum costume calmly boarded the tram.",
+      "My grandma watched us film a dance for social media with a bemused expression."
+    ],
+    "cloze": {
+      "text": "The waiter seemed ___ when I asked for chopsticks with my fish and chips, but he found some anyway.",
+      "answer": "bemused"
+    },
+    "syn": ["puzzled", "bewildered", "perplexed", "baffled"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Not the same as 'amused'! Traditionally it means puzzled, though many people now mix the two."
+  },
+  {
+    "id": "crestfallen",
+    "term": "crestfallen",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "visibly sad and disappointed, especially when your hopes have suddenly been crushed",
+    "zh": "垂头丧气的；灰心丧气的；沮丧的",
+    "examples": [
+      "He looked crestfallen when she said she'd already made plans for Valentine's Day.",
+      "The crestfallen kids watched the rain wash out their long-awaited beach trip."
+    ],
+    "cloze": {
+      "text": "When the results went up and her name wasn't on the list, her face fell and she looked utterly ___.",
+      "answer": "crestfallen"
+    },
+    "syn": ["dejected", "downcast", "disheartened", "gutted"],
+    "ant": ["elated", "jubilant", "chuffed"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Describes how someone looks: the disappointment shows on their face. More literary than 'gutted'."
+  },
+  {
+    "id": "moreish",
+    "term": "moreish",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "so tasty that you keep wanting to eat more of it",
+    "zh": "让人欲罢不能的；越吃越想吃的",
+    "examples": [
+      "These salt-and-vinegar chips are dangerously moreish — I've finished the whole bag.",
+      "Her homemade dumplings are so moreish that we always beg her to make a double batch."
+    ],
+    "cloze": {
+      "text": "Careful with that caramel popcorn; it's incredibly ___ and you'll finish the lot before the film starts.",
+      "answer": "moreish"
+    },
+    "syn": ["addictive", "irresistible", "delicious"],
+    "ant": ["unappetising", "bland"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Australian and British, mostly for snacks and drinks. Americans would usually say 'addictive'."
+  },
+  {
+    "id": "hearty",
+    "term": "hearty",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "of meals: large, warm and filling; of laughs or welcomes: loud, warm and sincere",
+    "zh": "丰盛管饱的；热情真诚的；（笑声）爽朗的",
+    "examples": [
+      "On a freezing Melbourne night, nothing beats a hearty bowl of beef noodle soup.",
+      "He let out a hearty laugh that made the whole café turn around."
+    ],
+    "cloze": {
+      "text": "After hiking all morning in the Dandenongs, we stopped at a country pub for a ___ lunch of pie and mash.",
+      "answer": "hearty"
+    },
+    "syn": ["filling", "substantial", "wholesome", "warm"],
+    "ant": ["light", "meagre", "half-hearted"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 1,
+    "note": "Common pairs: hearty meal, hearty breakfast, hearty laugh, hearty welcome. 'Filling' only describes food."
+  },
+  {
+    "id": "dingy",
+    "term": "dingy",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "dark, dull and dirty-looking, often because a place is old and poorly looked after",
+    "zh": "昏暗肮脏的；阴暗破旧的",
+    "examples": [
+      "Our first share house had a dingy kitchen with one flickering light and mouldy tiles.",
+      "The bar looked dingy from the street, but the live music inside was brilliant."
+    ],
+    "cloze": {
+      "text": "The room had no windows, peeling paint and a stained grey carpet — a truly ___ little hostel.",
+      "answer": "dingy"
+    },
+    "syn": ["gloomy", "drab", "grimy", "shabby"],
+    "ant": ["bright", "airy", "spotless"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Pronounced DIN-jee. Combines darkness and dirt; 'shabby' focuses on worn-out furniture or clothes."
+  },
+  {
+    "id": "quaint",
+    "term": "quaint",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "attractively old-fashioned, charming and slightly unusual, like something from the past",
+    "zh": "古色古香的；古朴别致的；老派可爱的",
+    "examples": [
+      "We spent Sunday wandering around a quaint country town full of bookshops and bakeries.",
+      "The old cottages in Williamstown are so quaint they look like postcards."
+    ],
+    "cloze": {
+      "text": "The village had cobblestone lanes, a tiny post office and a tearoom with lace curtains — almost impossibly ___.",
+      "answer": "quaint"
+    },
+    "syn": ["charming", "picturesque", "old-world", "twee"],
+    "ant": ["modern", "sterile"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Positive for places, but about ideas or habits it can mean old-fashioned and slightly silly."
+  },
+  {
+    "id": "muggy",
+    "term": "muggy",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "unpleasantly warm, damp and sticky, with heavy air that makes you sweat",
+    "zh": "闷热潮湿的；湿热的",
+    "examples": [
+      "It's so muggy today that my shirt was stuck to my back before I even reached the station.",
+      "Brisbane summers are muggy, while Melbourne's heat tends to be drier."
+    ],
+    "cloze": {
+      "text": "There was no breeze and the air felt thick and sticky — a typical ___ evening before a thunderstorm.",
+      "answer": "muggy"
+    },
+    "syn": ["humid", "sticky", "close", "steamy"],
+    "ant": ["dry", "crisp", "fresh"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "More conversational than 'humid', and always unpleasant. 'Close' is a British alternative for airless weather."
+  },
+  {
+    "id": "balmy",
+    "term": "balmy",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "pleasantly warm and mild, often with a gentle breeze",
+    "zh": "温暖宜人的；和煦的",
+    "examples": [
+      "We ate dinner outside on a balmy autumn evening in Carlton.",
+      "After weeks of grey skies, a balmy 24 degrees felt like a gift."
+    ],
+    "cloze": {
+      "text": "The air was warm but not hot, with a soft breeze — a perfectly ___ night for a rooftop drink.",
+      "answer": "balmy"
+    },
+    "syn": ["mild", "pleasant", "warm", "temperate"],
+    "ant": ["chilly", "freezing", "bitter"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Always pleasant, unlike 'muggy'. Often paired with 'evening', 'night' or 'weather'."
+  },
+  {
+    "id": "scorcher",
+    "term": "scorcher",
+    "kind": "word",
+    "pos": "noun",
+    "def": "an extremely hot day, especially in summer",
+    "zh": "大热天；酷热的一天",
+    "examples": [
+      "Tomorrow's going to be a scorcher, so let's hit the beach before lunch.",
+      "On a 42-degree scorcher, the tram's air-conditioning broke down and everyone melted."
+    ],
+    "cloze": {
+      "text": "The forecast says 41 degrees, so it's going to be a real ___ — stay inside if you can.",
+      "answer": "scorcher"
+    },
+    "syn": ["stinker", "sizzler"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Very common in Australian weather talk. Adjective: scorching, as in 'a scorching afternoon'."
+  },
+  {
+    "id": "gruelling",
+    "term": "gruelling",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "extremely tiring and demanding, testing your physical or mental strength over a long time",
+    "zh": "累垮人的；艰苦的；令人筋疲力尽的",
+    "examples": [
+      "After a gruelling week of three exams, I slept for eleven hours straight.",
+      "The twelve-hour warehouse shifts were gruelling, but at least they paid well."
+    ],
+    "cloze": {
+      "text": "The hike took nine hours in blazing sun with no shade — the most ___ thing I've ever done.",
+      "answer": "gruelling"
+    },
+    "syn": ["exhausting", "punishing", "arduous", "draining"],
+    "ant": ["easy", "effortless", "relaxing"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Spelt 'grueling' in American English. Stronger than 'tiring'; suggests a long ordeal you had to endure."
+  },
+  {
+    "id": "anticlimactic",
+    "term": "anticlimactic",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "disappointing because something ends in a dull way after a lot of excitement or build-up",
+    "zh": "虎头蛇尾的；令人扫兴的；高开低走的",
+    "examples": [
+      "After months of planning, the surprise party felt anticlimactic because she'd already guessed.",
+      "Graduation was a bit anticlimactic — a two-second walk across the stage, then sandwiches."
+    ],
+    "cloze": {
+      "text": "The show built up the mystery for six seasons, then explained everything in one rushed scene — so ___.",
+      "answer": "anticlimactic"
+    },
+    "syn": ["disappointing", "underwhelming", "flat", "a let-down"],
+    "ant": ["thrilling", "dramatic", "climactic"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Specifically about a weak ending after big expectations. The noun is 'an anticlimax'."
+  },
+  {
+    "id": "cathartic",
+    "term": "cathartic",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "helping you release strong emotions so that you feel calmer or relieved afterwards",
+    "zh": "宣泄情绪的；释放压力的；令人释怀的",
+    "examples": [
+      "Screaming along to my favourite songs in the car is weirdly cathartic after a bad day.",
+      "Writing a long journal entry about the break-up was more cathartic than I expected."
+    ],
+    "cloze": {
+      "text": "We cried through the whole film, but it was ___ — we walked out feeling lighter than we had in weeks.",
+      "answer": "cathartic"
+    },
+    "syn": ["therapeutic", "liberating", "freeing"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "'Therapeutic' means healing in general; cathartic specifically means emotional release, often through crying, shouting or creating."
+  },
+  {
+    "id": "wry",
+    "term": "wry",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "showing dry, slightly mocking humour, often about something disappointing or awkward",
+    "zh": "揶揄的；（带无奈的）苦笑的；冷幽默的",
+    "examples": [
+      "When the tram broke down again, she gave me a wry smile and said, 'Classic Melbourne.'",
+      "His wry comments during the endless meeting kept the whole team going."
+    ],
+    "cloze": {
+      "text": "When I said the rain would clear by lunch, my Melbourne-born friend just gave me a ___ smile.",
+      "answer": "wry"
+    },
+    "syn": ["dry", "ironic", "sardonic", "tongue-in-cheek"],
+    "ant": ["earnest", "sincere"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Mostly in 'a wry smile' or 'wry humour'. Gentler than 'sarcastic'; suggests amused acceptance, not nastiness."
+  },
+  {
+    "id": "cloying",
+    "term": "cloying",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "so sweet or sentimental that it becomes unpleasant or sickening",
+    "zh": "甜得发腻的；甜腻的；（情感）过分煽情的",
+    "examples": [
+      "The caramel slice was so cloying that I couldn't finish even half of it.",
+      "The film's ending was cloying, with slow-motion hugs and swelling violins."
+    ],
+    "cloze": {
+      "text": "Three spoons of sugar plus whipped cream made the drink so ___ that I needed a glass of water afterwards.",
+      "answer": "cloying"
+    },
+    "syn": ["sickly sweet", "syrupy", "saccharine", "mawkish"],
+    "ant": ["subtle", "refreshing", "understated"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Stronger than 'too sweet': the sweetness becomes sickening. Also used for over-sentimental films, songs or behaviour."
+  },
+  {
+    "id": "poignant",
+    "term": "poignant",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "causing a sharp feeling of sadness or emotion, often in a touching, beautiful way",
+    "zh": "令人感伤的；酸楚动人的；令人动容的",
+    "examples": [
+      "Her speech about her late grandmother was short but incredibly poignant.",
+      "There's something poignant about seeing your childhood bedroom packed into boxes."
+    ],
+    "cloze": {
+      "text": "The most ___ moment of the reunion was watching the two elderly sisters hug after forty years apart.",
+      "answer": "poignant"
+    },
+    "syn": ["moving", "touching", "bittersweet", "heart-rending"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Pronounced POY-nyant (silent g). Mixes sadness with tenderness; 'sad' alone misses the touching quality."
+  },
+  {
+    "id": "ramshackle",
+    "term": "ramshackle",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "badly built or in poor condition, looking as if it could fall apart",
+    "zh": "摇摇欲坠的；破破烂烂的；年久失修的",
+    "examples": [
+      "They live in a ramshackle weatherboard house with a sagging veranda and a lemon tree.",
+      "A ramshackle food truck by the beach turned out to serve the best tacos I've ever had."
+    ],
+    "cloze": {
+      "text": "The old beach shack was completely ___: the roof leaked, the walls leaned and the door hung off one hinge.",
+      "answer": "ramshackle"
+    },
+    "syn": ["rickety", "dilapidated", "run-down", "tumbledown"],
+    "ant": ["sturdy", "solid", "well-kept"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Can sound affectionate, suggesting rough charm. 'Dilapidated' is more formal and purely about decay."
+  },
+  {
+    "id": "banter",
+    "term": "banter",
+    "kind": "word",
+    "pos": "noun",
+    "def": "friendly, playful teasing and jokes exchanged between people who are comfortable with each other",
+    "zh": "打趣；互损；调侃",
+    "examples": [
+      "The banter in our group chat is relentless, but nobody takes it personally.",
+      "I love the easy banter between the baristas at my local café."
+    ],
+    "cloze": {
+      "text": "Don't worry, they're not actually fighting — it's just friendly ___ between old mates.",
+      "answer": "banter"
+    },
+    "syn": ["teasing", "joking", "ribbing", "repartee"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Big in Australian and British culture. Friendly teasing; if it genuinely hurts, it isn't banter anymore."
+  },
+  {
+    "id": "rapport",
+    "term": "rapport",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a friendly, understanding connection that lets people communicate easily with each other",
+    "zh": "融洽关系；默契；亲近感",
+    "examples": [
+      "Good tutors build rapport with students quickly by remembering their names.",
+      "We had instant rapport — it felt like we'd known each other for years."
+    ],
+    "cloze": {
+      "text": "Before the interview gets serious, she chats about the weather to build ___ and put candidates at ease.",
+      "answer": "rapport"
+    },
+    "syn": ["connection", "chemistry", "understanding", "affinity"],
+    "ant": ["friction", "hostility", "tension"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "The final t is silent (ra-POR). Common verbs: build, establish or develop rapport with someone."
+  },
+  {
+    "id": "come-across-as",
+    "term": "come across as",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to give a particular impression to other people, often one you did not intend",
+    "zh": "给人……的印象；显得",
+    "examples": [
+      "I didn't mean to come across as rude; I was just exhausted after my shift.",
+      "He comes across as arrogant, but he's actually really insecure."
+    ],
+    "cloze": {
+      "text": "In emails, very short replies can ___ cold, so I always add a friendly line at the end.",
+      "answer": "come across as"
+    },
+    "syn": ["seem", "appear", "give the impression of"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Focuses on how others see you, often wrongly: 'I came across as rude' suggests you weren't."
+  },
+  {
+    "id": "grow-on",
+    "term": "grow on",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to become gradually more liked by someone, even if they disliked it at first",
+    "zh": "越来越讨人喜欢；让人逐渐喜欢上",
+    "examples": [
+      "I hated Vegemite at first, but it's slowly growing on me.",
+      "The album didn't impress me on first listen, but it really grew on me."
+    ],
+    "cloze": {
+      "text": "I thought my flatmate was a bit odd when I moved in, but he's really ___ me since then.",
+      "answer": "grown on"
+    },
+    "syn": ["win over"],
+    "ant": ["grate on", "wear thin"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "The thing you start liking is the subject: 'The city grew on me', not 'I grew on it'."
+  },
+  {
+    "id": "drift-apart",
+    "term": "drift apart",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to slowly become less close to someone, without any argument, until the friendship fades",
+    "zh": "逐渐疏远；渐行渐远",
+    "examples": [
+      "We were inseparable in high school, but we drifted apart after I moved to Melbourne.",
+      "It's normal for friends to drift apart when their lives head in different directions."
+    ],
+    "cloze": {
+      "text": "There was no big fight; we just ___ after she started working nights and I went back to uni.",
+      "answer": "drifted apart"
+    },
+    "syn": ["grow apart", "lose touch"],
+    "ant": ["grow closer", "reconnect"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Gradual and nobody's fault, unlike 'fall out', where an argument ends the friendship."
+  },
+  {
+    "id": "tag-along",
+    "term": "tag along",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to go somewhere with a person or group, often without being specifically invited",
+    "zh": "跟着去；跟随同行",
+    "examples": [
+      "Mind if I tag along to the night market? I've got nothing on tonight.",
+      "My little brother always tagged along when I went out with my friends."
+    ],
+    "cloze": {
+      "text": "We're heading to the footy on Saturday — you're welcome to ___ if you like.",
+      "answer": "tag along"
+    },
+    "syn": ["come along", "join in", "go along"],
+    "ant": ["stay behind"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Sounds modest and casual. 'Mind if I tag along?' is a polite way to invite yourself."
+  },
+  {
+    "id": "on-the-fence",
+    "term": "on the fence",
+    "kind": "idiom",
+    "pos": "adjective phrase",
+    "def": "undecided; unable or unwilling to choose between two options or sides",
+    "zh": "犹豫不决；拿不定主意；骑墙观望",
+    "examples": [
+      "I'm still on the fence about going on exchange next semester.",
+      "Most of my friends have picked a side, but I'm staying on the fence for now."
+    ],
+    "cloze": {
+      "text": "She can't decide between the two apartments, so she's been sitting ___ for a whole week.",
+      "answer": "on the fence"
+    },
+    "syn": ["undecided", "in two minds", "torn", "ambivalent"],
+    "ant": ["decided", "certain", "committed"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "'Sit on the fence' can be critical, implying someone avoids choosing a side to stay safe."
+  },
+  {
+    "id": "read-the-room",
+    "term": "read the room",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to sense the mood of a group and adjust what you say or do",
+    "zh": "察言观色；看气氛行事",
+    "examples": [
+      "He cracked a joke at the funeral — he really needs to learn to read the room.",
+      "Before asking for a pay rise, read the room; the boss has just had a terrible meeting."
+    ],
+    "cloze": {
+      "text": "Everyone was stressed about the deadline, so she ___ and saved her holiday photos for another day.",
+      "answer": "read the room"
+    },
+    "syn": ["gauge the mood", "pick up on the vibe"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Often a criticism: 'Read the room!' means your comment or joke doesn't suit the mood."
+  },
+  {
+    "id": "cut-someone-some-slack",
+    "term": "cut someone some slack",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to be less critical or strict with a person because they are in a difficult situation",
+    "zh": "对某人宽容些；体谅某人；别太苛求",
+    "examples": [
+      "Cut him some slack — it's his first week and he's still learning the coffee machine.",
+      "My manager cut me some slack when I got sick during exams."
+    ],
+    "cloze": {
+      "text": "She's dealing with a family emergency, so let's ___ if her part of the project is late.",
+      "answer": "cut her some slack"
+    },
+    "syn": ["go easy on", "make allowances for", "give someone a break"],
+    "ant": ["come down hard on"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Swap 'someone' for a pronoun: cut me, him, her or them some slack."
+  },
+  {
+    "id": "pet-peeve",
+    "term": "pet peeve",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a small, specific thing that annoys you personally far more than it annoys most people",
+    "zh": "（个人）最讨厌的小事；雷点",
+    "examples": [
+      "My biggest pet peeve is people who stand still on the right side of the escalator.",
+      "Loud chewing is a real pet peeve of mine, so I avoid the staff room at lunchtime."
+    ],
+    "cloze": {
+      "text": "Slow walkers who stop suddenly at the top of the station stairs are my number one ___.",
+      "answer": "pet peeve"
+    },
+    "syn": ["pet hate", "bugbear"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Australians and Brits also say 'pet hate'. Often phrased as 'a pet peeve of mine'."
+  },
+  {
+    "id": "brutally-honest",
+    "term": "brutally honest",
+    "kind": "collocation",
+    "pos": "adjective phrase",
+    "def": "telling the complete truth directly, even when it hurts or embarrasses someone",
+    "zh": "直言不讳的；说话毫不留情的",
+    "examples": [
+      "Can I be brutally honest? Your essay doesn't actually answer the question.",
+      "My grandma is brutally honest — she told me my new haircut made me look tired."
+    ],
+    "cloze": {
+      "text": "I asked my sister for her ___ opinion of my outfit, and she said it looked like pyjamas.",
+      "answer": "brutally honest"
+    },
+    "syn": ["blunt", "frank", "candid", "straight-talking"],
+    "ant": ["tactful", "diplomatic", "sugar-coated"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "'Blunt' describes a style of speaking; brutally honest stresses that the truth hurts to hear."
+  },
+  {
+    "id": "hit-the-spot",
+    "term": "hit the spot",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "of food or drink: to be exactly what you needed and leave you satisfied",
+    "zh": "正合心意；恰到好处；（吃喝）正好解馋",
+    "examples": [
+      "That ice-cold lemonade really hit the spot after mowing the lawn.",
+      "A big bowl of pho always hits the spot when I'm feeling run-down."
+    ],
+    "cloze": {
+      "text": "After a twelve-hour shift, that greasy cheeseburger absolutely ___ — I feel human again.",
+      "answer": "hit the spot"
+    },
+    "syn": ["satisfy", "be just the thing", "be just what the doctor ordered"],
+    "ant": [],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 1,
+    "note": "Used when food, drink or rest was exactly what you craved. Usually past tense: 'That hit the spot!'"
+  },
+  {
+    "id": "play-it-by-ear",
+    "term": "play it by ear",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to decide what to do as things happen, instead of planning everything in advance",
+    "zh": "见机行事；随机应变；到时候再说",
+    "examples": [
+      "Let's play it by ear tonight — if it's raining, we'll just stay in and watch a movie.",
+      "We haven't booked anything for Tasmania; we're going to play it by ear."
+    ],
+    "cloze": {
+      "text": "I'm not sure when my shift finishes, so can we ___ and text each other later?",
+      "answer": "play it by ear"
+    },
+    "syn": ["wing it", "improvise", "go with the flow", "see how it goes"],
+    "ant": ["plan ahead"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Implies sensible flexibility. 'Wing it' is similar but suggests you are unprepared."
+  },
+  {
+    "id": "a-far-cry-from",
+    "term": "a far cry from",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "very different from something, usually much better or much worse",
+    "zh": "与……相去甚远；和……大不相同",
+    "examples": [
+      "My tiny studio in the CBD is a far cry from my parents' spacious house in Chengdu.",
+      "Today's sunshine is a far cry from the storms we had last week."
+    ],
+    "cloze": {
+      "text": "The instant noodles I live on now are ___ my mum's home cooking.",
+      "answer": "a far cry from"
+    },
+    "syn": ["very different from", "nothing like", "worlds apart from"],
+    "ant": ["similar to", "much like"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Usually after 'be'. Often contrasts past and present, or expectation and reality."
+  },
+  {
+    "id": "rub-someone-up-the-wrong-way",
+    "term": "rub someone up the wrong way",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to annoy or irritate a person, often without meaning to, through your manner or behaviour",
+    "zh": "惹恼某人；让人反感；招人烦",
+    "examples": [
+      "Something about his fake laugh just rubs me up the wrong way.",
+      "She's brilliant, but her bossy emails rub a lot of people up the wrong way."
+    ],
+    "cloze": {
+      "text": "The new housemate kept rearranging our kitchen without asking, which ___ from day one.",
+      "answer": "rubbed everyone up the wrong way"
+    },
+    "syn": ["irritate", "annoy", "get on someone's nerves"],
+    "ant": ["charm", "win over"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Americans say 'rub someone the wrong way'. Often about personality clashes rather than one specific action."
+  },
+  {
+    "id": "walk-on-eggshells",
+    "term": "walk on eggshells",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to be extremely careful about what you say or do so you don't upset someone",
+    "zh": "如履薄冰；小心翼翼",
+    "examples": [
+      "Since the argument, we've all been walking on eggshells around our landlord.",
+      "I'm tired of walking on eggshells every time I disagree with my partner."
+    ],
+    "cloze": {
+      "text": "Dad has been so moody since losing his job that the whole family is ___ around him.",
+      "answer": "walking on eggshells"
+    },
+    "syn": ["tread carefully", "tiptoe around"],
+    "ant": ["speak freely"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Suggests tension and fear of someone's temper or sensitivity. Often followed by 'around someone'."
+  },
+  {
+    "id": "get-the-wrong-end-of-the-stick",
+    "term": "get the wrong end of the stick",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to misunderstand a situation or what someone has said, often completely",
+    "zh": "完全误会；理解错了；会错意",
+    "examples": [
+      "I think you've got the wrong end of the stick — I wasn't criticising your work.",
+      "Mum got the wrong end of the stick and thought I was dropping out of uni."
+    ],
+    "cloze": {
+      "text": "He saw me hugging Sam and ___, assuming we were dating, but we're actually cousins.",
+      "answer": "got the wrong end of the stick"
+    },
+    "syn": ["misunderstand", "get the wrong idea", "misread"],
+    "ant": ["get the picture"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "British and Australian. Softer than saying 'you misunderstood', so it helps avoid sounding accusing."
+  },
+  {
+    "id": "get-on-like-a-house-on-fire",
+    "term": "get on like a house on fire",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to like each other a lot and become friends very quickly",
+    "zh": "一见如故；一拍即合；相处得非常融洽",
+    "examples": [
+      "I was nervous about meeting her parents, but we got on like a house on fire.",
+      "Our two dogs get on like a house on fire — they even nap in the same bed."
+    ],
+    "cloze": {
+      "text": "The two new interns discovered they both love hiking and instantly ___.",
+      "answer": "got on like a house on fire"
+    },
+    "syn": ["hit it off", "click", "bond"],
+    "ant": ["clash", "not see eye to eye"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Means a fast, enthusiastic friendship, not danger! Americans say 'get along'; 'hit it off' is similar."
+  },
+  {
+    "id": "a-mixed-bag",
+    "term": "a mixed bag",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a collection or experience containing both good and bad parts, or very different kinds of things",
+    "zh": "好坏参半；良莠不齐；鱼龙混杂",
+    "examples": [
+      "My first semester was a mixed bag — great friends, but a terrible timetable.",
+      "Reviews for the new Thai place are a bit of a mixed bag."
+    ],
+    "cloze": {
+      "text": "Melbourne weather this week has been ___: sunshine on Monday, hail on Tuesday and gale-force winds all weekend.",
+      "answer": "a mixed bag"
+    },
+    "syn": ["hit-and-miss", "patchy", "uneven"],
+    "ant": ["consistent"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Often 'a bit of a mixed bag'. Softer and more balanced than simply saying something was bad."
+  },
+  {
+    "id": "snowed-under",
+    "term": "snowed under",
+    "kind": "idiom",
+    "pos": "adjective phrase",
+    "def": "having so much work or so many tasks that you can barely cope",
+    "zh": "忙得不可开交；工作堆积如山",
+    "examples": [
+      "I'm completely snowed under with assignments until the end of semester.",
+      "Sorry I haven't replied — work has had me snowed under all week."
+    ],
+    "cloze": {
+      "text": "With three essays due and extra shifts at the café, I'm totally ___ this week.",
+      "answer": "snowed under"
+    },
+    "syn": ["swamped", "flat out", "overloaded"],
+    "ant": ["at a loose end", "free"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Usually 'snowed under with' something. Australians also say they're 'flat out'."
+  },
+  {
+    "id": "not-all-its-cracked-up-to-be",
+    "term": "not all it's cracked up to be",
+    "kind": "idiom",
+    "pos": "idiom",
+    "def": "not as good as people claim or as you had been led to expect",
+    "zh": "名不副实；没有传说中那么好；言过其实",
+    "examples": [
+      "Honestly, that famous rooftop bar is not all it's cracked up to be.",
+      "Working from home isn't all it's cracked up to be — I miss chatting with colleagues."
+    ],
+    "cloze": {
+      "text": "Everyone said the new burger place was amazing, but it's ___ — soggy buns and tiny patties.",
+      "answer": "not all it's cracked up to be"
+    },
+    "syn": ["overrated", "overhyped", "disappointing"],
+    "ant": ["live up to the hype"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Always negative. Adjust the pronouns: 'They're not all they're cracked up to be.'"
+  },
+  {
+    "id": "bottle-up",
+    "term": "bottle up",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to hide your feelings instead of expressing them, especially anger, sadness or stress",
+    "zh": "压抑（情感）；憋在心里",
+    "examples": [
+      "He tends to bottle up his stress until he suddenly snaps over something tiny.",
+      "Don't bottle it up — talking to a counsellor really helped me last year."
+    ],
+    "cloze": {
+      "text": "If you keep your feelings ___ for too long, they usually come out at the worst possible moment.",
+      "answer": "bottled up"
+    },
+    "syn": ["suppress", "hold in", "repress", "keep in"],
+    "ant": ["open up", "let out", "vent"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Usually with feelings, anger or emotions. The object often goes in the middle: 'bottle it up'."
+  },
+  {
+    "id": "mull-over",
+    "term": "mull over",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to think carefully about something for a while before making a decision",
+    "zh": "反复思考；仔细考虑；琢磨",
+    "examples": [
+      "Thanks for the offer — can I mull it over this weekend and get back to you?",
+      "I've been mulling over whether to switch my major to psychology."
+    ],
+    "cloze": {
+      "text": "Don't decide on the spot; take a few days to ___ the pros and cons first.",
+      "answer": "mull over"
+    },
+    "syn": ["ponder", "consider", "think over", "chew over"],
+    "ant": ["rush into"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Suggests slow, relaxed thinking over days. 'Sleep on it' means waiting just one night."
+  },
+  {
+    "id": "pan-out",
+    "term": "pan out",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to develop or turn out in a particular way, especially successfully",
+    "zh": "（事情）发展；结果是；（计划）成功",
+    "examples": [
+      "Let's see how the first month pans out before we sign a longer lease.",
+      "My plan to study every morning didn't quite pan out."
+    ],
+    "cloze": {
+      "text": "The food truck idea sounded great, but it never really ___, so he went back to full-time work.",
+      "answer": "panned out"
+    },
+    "syn": ["turn out", "work out", "unfold"],
+    "ant": ["fall through", "fall flat"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Often negative or uncertain: 'didn't pan out', 'see how it pans out'. 'Work out' is more general."
+  },
+  {
+    "id": "clam-up",
+    "term": "clam up",
+    "kind": "phrasal verb",
+    "pos": "verb phrase",
+    "def": "to suddenly become silent and refuse to talk, often from nerves or awkwardness",
+    "zh": "闭口不言；一声不吭；缄口不语",
+    "examples": [
+      "I always clam up when the tutor asks me to speak in front of the class.",
+      "Whenever we mention his ex, he clams up and changes the subject."
+    ],
+    "cloze": {
+      "text": "She was chatty all evening, but the moment I asked about her family she ___ completely.",
+      "answer": "clammed up"
+    },
+    "syn": ["go quiet", "shut down", "button your lip"],
+    "ant": ["open up", "speak up"],
+    "formality": "casual",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "A sudden switch from talking to silence. 'Cagey' means answering evasively; clamming up means stopping completely."
+  },
+  {
+    "id": "an-acquired-taste",
+    "term": "an acquired taste",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "something people often dislike at first but learn to enjoy after trying it several times",
+    "zh": "需要慢慢适应才会喜欢的东西；后天养成的口味",
+    "examples": [
+      "Durian is definitely an acquired taste — my housemates fled the kitchen when I opened one.",
+      "Black coffee was an acquired taste for me, but now I can't drink it any other way."
+    ],
+    "cloze": {
+      "text": "Our lecturer's dry, sarcastic humour is ___; most first-years think he's rude until about week five.",
+      "answer": "an acquired taste"
+    },
+    "syn": ["not for everyone"],
+    "ant": ["a crowd-pleaser"],
+    "formality": "neutral",
+    "tags": ["daily", "speaking"],
+    "level": 2,
+    "note": "Works for food, music, humour or people. A politer way of saying you don't like something."
+  },
+  {
+    "id": "blissfully-unaware",
+    "term": "blissfully unaware",
+    "kind": "collocation",
+    "pos": "adjective phrase",
+    "def": "happily not knowing about a problem or danger that other people can see",
+    "zh": "浑然不觉；全然不知",
+    "examples": [
+      "He walked into the meeting blissfully unaware that his shirt was on inside out.",
+      "The kids played on the sand, blissfully unaware of the storm rolling in."
+    ],
+    "cloze": {
+      "text": "Our neighbour is ___ that his dog howls for hours every time he leaves for work.",
+      "answer": "blissfully unaware"
+    },
+    "syn": ["oblivious", "clueless", "in the dark"],
+    "ant": ["painfully aware", "acutely aware"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 2,
+    "note": "Slightly humorous; ignorance feels pleasant for now. Its uncomfortable opposite is 'painfully aware'."
+  },
+  {
+    "id": "tucked-away",
+    "term": "tucked away",
+    "kind": "phrase",
+    "pos": "adjective phrase",
+    "def": "hidden in a quiet, out-of-the-way place that is hard to find or notice",
+    "zh": "藏在僻静处的；位置隐蔽的",
+    "examples": [
+      "There's a tiny ramen bar tucked away down a laneway off Flinders Lane.",
+      "The cottage is tucked away behind a row of gum trees, so you can't see it from the road."
+    ],
+    "cloze": {
+      "text": "You'd never find the bookshop on your own; it's ___ at the back of an old arcade.",
+      "answer": "tucked away"
+    },
+    "syn": ["hidden away", "secluded", "off the beaten track"],
+    "ant": ["prominent", "conspicuous"],
+    "formality": "neutral",
+    "tags": ["daily"],
+    "level": 2,
+    "note": "Cosy and positive in tone; perfect for hidden cafés, bars and Melbourne laneways."
+  },
+  {
+    "id": "a-storm-in-a-teacup",
+    "term": "a storm in a teacup",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a lot of anger or worry about something that is actually very unimportant",
+    "zh": "小题大做；杯水风波；大惊小怪",
+    "examples": [
+      "The fight over the group chat name was just a storm in a teacup.",
+      "Everyone was furious about the new parking rules, but it turned out to be a storm in a teacup."
+    ],
+    "cloze": {
+      "text": "Don't stress about the club president's angry email; it'll be forgotten by Monday — it's just ___.",
+      "answer": "a storm in a teacup"
+    },
+    "syn": ["much ado about nothing", "a fuss over nothing", "an overreaction"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "British and Australian; Americans say 'a tempest in a teapot'. Describes the fuss, not the person."
+  },
+  {
+    "id": "on-tenterhooks",
+    "term": "on tenterhooks",
+    "kind": "idiom",
+    "pos": "adjective phrase",
+    "def": "anxious and tense while waiting to find out what will happen",
+    "zh": "提心吊胆；焦急等待；坐立不安",
+    "examples": [
+      "I've been on tenterhooks all week waiting for my visa decision.",
+      "The penalty shoot-out kept the whole pub on tenterhooks."
+    ],
+    "cloze": {
+      "text": "We were ___ for hours in the hospital waiting room until the doctor finally came out smiling.",
+      "answer": "on tenterhooks"
+    },
+    "syn": ["on edge", "in suspense", "anxious"],
+    "ant": ["relaxed", "at ease"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Specifically about anxious waiting for news or results; 'on edge' can mean generally nervous."
+  },
+  {
+    "id": "damn-with-faint-praise",
+    "term": "damn with faint praise",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to criticise something indirectly by praising it so weakly that your lack of enthusiasm is obvious",
+    "zh": "明褒实贬；用敷衍的夸奖暗示不满",
+    "examples": [
+      "Calling my cooking 'perfectly edible' is really damning it with faint praise.",
+      "The review damned the café with faint praise: 'The chairs were comfortable.'"
+    ],
+    "cloze": {
+      "text": "When my tutor said my essay was 'very neatly formatted', I realised she was ___.",
+      "answer": "damning it with faint praise"
+    },
+    "syn": ["praise half-heartedly"],
+    "ant": ["rave about", "sing the praises of"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Like a backhanded compliment, but the weapon is weak praise rather than a hidden insult."
+  },
+  {
+    "id": "give-someone-a-wide-berth",
+    "term": "give someone a wide berth",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to deliberately avoid a person, place or thing by keeping well away from it",
+    "zh": "对……敬而远之；避开；远离",
+    "examples": [
+      "I'd give that kebab shop a wide berth — two friends got food poisoning there.",
+      "Most students give the grumpy librarian a wide berth during exam season."
+    ],
+    "cloze": {
+      "text": "There's a magpie nest in the park, so every spring I ___ and walk the long way to class.",
+      "answer": "give it a wide berth"
+    },
+    "syn": ["steer clear of", "keep away from", "avoid"],
+    "ant": ["seek out", "approach"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "From sailing: keeping space between boats. More deliberate and stronger than simply 'avoid'."
+  },
+  {
+    "id": "hold-court",
+    "term": "hold court",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to be the centre of attention in a group, talking confidently while others listen",
+    "zh": "高谈阔论；成为众人焦点；侃侃而谈",
+    "examples": [
+      "At every family dinner, my uncle holds court with stories about his fishing trips.",
+      "She was holding court in the kitchen, surrounded by people laughing at her stories."
+    ],
+    "cloze": {
+      "text": "By midnight, Dan was ___ at the end of the bar, telling the same travel story to a crowd of strangers.",
+      "answer": "holding court"
+    },
+    "syn": ["take centre stage", "command the room", "be the life of the party"],
+    "ant": ["keep a low profile", "fade into the background"],
+    "formality": "neutral",
+    "tags": ["daily", "reading"],
+    "level": 3,
+    "note": "Can be admiring or slightly mocking, suggesting someone enjoys an audience a bit too much."
+  }
+]
