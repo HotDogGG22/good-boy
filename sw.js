@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION on every release so phones pick up new code.
-const VERSION = 'gb-1.1.0';
+const VERSION = 'gb-1.1.1';
 const SHELL = [
   './',
   './index.html',

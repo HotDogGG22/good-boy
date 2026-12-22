@@ -3,7 +3,7 @@ import { MODES, MODE_LABELS, Session, chooseMode, checkAnswer, distractors, pick
 import { emptyLog, streak, accuracy, activity, forecast, counts, weakest, adaptNewPerDay } from './stats.js';
 import { load, save, hydrate, reset as resetStore } from './store.js';
 
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.1.1';
 const DECKS = { daily: 'Daily life', academic: 'Academic', speaking: 'Speaking', finance: 'Finance', politics: 'Politics', scythe: 'Scythe' };
 const PRAISE = ['Good boy! 🐶', 'Pawsome!', 'Nailed it!', 'Woof, correct!', 'Smart pup!', 'Yes! 🎉'];
 const OOPS = ['Ruff… not quite', 'Not this time', 'Oops!'];
