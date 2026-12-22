@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Good Boy</title>
+<meta name="description" content="A personal English vocabulary trainer">
+<meta name="theme-color" content="#FFF7F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161011" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Good Boy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/favicon-96.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F26A3C"/><stop offset="1" stop-color="#E83E7E"/>
+    </linearGradient>
+  </defs>
+</svg>
+<main class="app" id="view"></main>
+<nav class="tabbar" aria-label="Main">
+  <div class="inner">
+    <button class="tab" data-tab="today"><span class="ico" aria-hidden="true">🐶</span>Today</button>
+    <button class="tab" data-tab="words"><span class="ico" aria-hidden="true">📚</span>Words</button>
+    <button class="tab" data-tab="stats"><span class="ico" aria-hidden="true">📈</span>Stats</button>
+    <button class="tab" data-tab="settings"><span class="ico" aria-hidden="true">⚙️</span>Settings</button>
+  </div>
+</nav>
+<div id="layer"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "benevolent",
+    "term": "benevolent",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "kind, well-meaning and generous, especially when using power or wealth to help others",
+    "zh": "仁慈的；慈善的；善意的",
+    "examples": [
+      "The old king was remembered as a benevolent ruler who fed the poor in times of famine.",
+      "Our boss likes to look benevolent, handing out free pizza while quietly cutting everyone's overtime."
+    ],
+    "cloze": {
+      "text": "The orphanage survived for decades thanks to a ___ donor who never asked for anything in return.",
+      "answer": "benevolent"
+    },
+    "syn": ["kind", "charitable", "benign", "magnanimous"],
+    "ant": ["malevolent", "cruel", "spiteful"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Common collocations: benevolent dictator, benevolent smile. Opposite: malevolent (wishing harm)."
+  },
+  {
+    "id": "remorse",
+    "term": "remorse",
+    "kind": "word",
+    "pos": "noun",
+    "def": "deep regret and guilt for something wrong you have done",
+    "zh": "懊悔；悔恨；自责",
+    "examples": [
+      "Years later, remorse still woke him in the small hours, whispering the words he could never take back.",
+      "The driver showed no remorse in court, which angered the victim's family."
+    ],
+    "cloze": {
+      "text": "She was filled with ___ after snapping at her little brother on his birthday.",
+      "answer": "remorse"
+    },
+    "syn": ["regret", "contrition", "guilt", "penitence"],
+    "ant": ["indifference", "shamelessness"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Collocations: feel/show/express remorse; 'without remorse'. Stronger and more moral than simple 'regret'."
+  },
+  {
+    "id": "solemn",
+    "term": "solemn",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "serious, formal and dignified, often in a sad or ceremonial way",
+    "zh": "庄严的；肃穆的；严肃的",
+    "examples": [
+      "A solemn silence fell over the hall as the names of the fallen were read aloud.",
+      "He made a solemn promise to call his mum every Sunday, and he actually kept it."
+    ],
+    "cloze": {
+      "text": "The mourners walked in a slow, ___ procession behind the coffin, heads bowed.",
+      "answer": "solemn"
+    },
+    "syn": ["grave", "sombre", "dignified", "sober"],
+    "ant": ["frivolous", "light-hearted", "flippant"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "A solemn promise or oath is serious and binding. Compare 'sombre', which stresses gloom rather than formality."
+  },
+  {
+    "id": "hubris",
+    "term": "hubris",
+    "kind": "word",
+    "pos": "noun",
+    "def": "excessive pride or self-confidence that leads someone to overreach and eventually fall",
+    "zh": "狂妄自大；傲慢",
+    "examples": [
+      "In the old tragedies, it is always hubris that brings the mighty crashing down.",
+      "Launching three start-ups at once was pure hubris, and he lost all his savings."
+    ],
+    "cloze": {
+      "text": "Believing the ship was unsinkable was an act of ___ that the sea quickly punished.",
+      "answer": "hubris"
+    },
+    "syn": ["arrogance", "overconfidence", "conceit", "pride"],
+    "ant": ["humility", "modesty"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "From Greek tragedy; implies pride that defies limits and invites punishment. Adjective: hubristic."
+  },
+  {
+    "id": "complicit",
+    "term": "complicit",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "involved with others in wrongdoing, often by quietly allowing it to happen",
+    "zh": "同谋的；串通的；有牵连的",
+    "examples": [
+      "By staying silent while his friends bullied the new boy, he became complicit in their cruelty.",
+      "Staff who ignored the safety breaches were found to be complicit in the cover-up."
+    ],
+    "cloze": {
+      "text": "Anyone who knew about the fraud and said nothing is, in my view, ___ in it.",
+      "answer": "complicit"
+    },
+    "syn": ["implicated", "involved", "collusive"],
+    "ant": ["innocent", "blameless", "uninvolved"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Usually 'complicit in something'. Noun: complicity. Often stresses guilt through silence or inaction."
+  },
+  {
+    "id": "reprieve",
+    "term": "reprieve",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a cancellation or delay of punishment, or a temporary relief from something unpleasant",
+    "zh": "暂缓执行；暂时解脱；喘息之机",
+    "examples": [
+      "When the storm finally passed, the sunlit morning felt like a reprieve granted to the whole town.",
+      "The local library won a last-minute reprieve when the council found extra funding."
+    ],
+    "cloze": {
+      "text": "A cool change in the evening brought a welcome ___ from the forty-degree heat.",
+      "answer": "reprieve"
+    },
+    "syn": ["respite", "stay", "remission", "pardon"],
+    "ant": ["condemnation", "punishment"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Also a verb: 'be reprieved'. Compare 'respite' (a short rest), which carries no idea of escaping punishment."
+  },
+  {
+    "id": "macabre",
+    "term": "macabre",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "disturbing and horrifying because it involves death, injury or gruesome details",
+    "zh": "恐怖的；令人毛骨悚然的；与死亡有关的",
+    "examples": [
+      "The painting showed skeletons dancing at a wedding feast, a macabre joke about how briefly joy lasts.",
+      "My brother has a macabre sense of humour and loves visiting old cemeteries on holiday."
+    ],
+    "cloze": {
+      "text": "The museum's collection of antique surgical saws and preserved organs was too ___ for some visitors.",
+      "answer": "macabre"
+    },
+    "syn": ["gruesome", "grisly", "ghoulish", "grim"],
+    "ant": ["cheerful", "wholesome"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Pronounced 'muh-KAH-bruh'. Compare 'morbid', which describes an unhealthy interest in death rather than the thing itself."
+  },
+  {
+    "id": "zealot",
+    "term": "zealot",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a person with extreme, uncompromising enthusiasm for a religious, political or other cause",
+    "zh": "狂热分子；狂热信徒",
+    "examples": [
+      "Zealots burned the library, convinced that every book but their own was dangerous.",
+      "My flatmate is a fitness zealot who lectures everyone about protein at breakfast."
+    ],
+    "cloze": {
+      "text": "Only a ___ would refuse to consider any evidence that challenged their beliefs.",
+      "answer": "zealot"
+    },
+    "syn": ["fanatic", "extremist", "radical", "diehard"],
+    "ant": ["moderate", "sceptic"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Pronounced 'ZEL-ut'. Related: zeal (passion), zealous (passionate). 'Zealot' is usually disapproving."
+  },
+  {
+    "id": "stoic",
+    "term": "stoic",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "enduring pain or hardship calmly, without complaining or showing your feelings",
+    "zh": "坚忍的；隐忍克制的；不动声色的",
+    "examples": [
+      "She remained stoic through the funeral, and only in the empty car did she finally weep.",
+      "My dad is pretty stoic about injuries; he once finished a footy match with a broken finger."
+    ],
+    "cloze": {
+      "text": "The refugees endured months of hunger with ___ patience, rarely voicing a single complaint.",
+      "answer": "stoic"
+    },
+    "syn": ["impassive", "uncomplaining", "long-suffering", "unflinching"],
+    "ant": ["emotional", "demonstrative", "hysterical"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Also a noun ('a stoic'). Adverb: stoically. From the ancient Greek Stoics, who prized calm acceptance."
+  },
+  {
+    "id": "relinquish",
+    "term": "relinquish",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to give up power, control, a claim or a possession, often unwillingly",
+    "zh": "放弃；交出；让出",
+    "examples": [
+      "The old queen refused to relinquish the throne, even as her hands grew too weak to hold the sceptre.",
+      "After the merger, the founder had to relinquish control of the company she'd built."
+    ],
+    "cloze": {
+      "text": "He finally ___ his seat on the board after months of pressure from shareholders.",
+      "answer": "relinquished"
+    },
+    "syn": ["surrender", "renounce", "give up", "cede"],
+    "ant": ["retain", "seize", "keep"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Common objects: control, power, a title, a claim. Suggests reluctance, unlike neutral 'hand over'."
+  },
+  {
+    "id": "omniscient",
+    "term": "omniscient",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "knowing everything, or seeming to have complete knowledge of all things",
+    "zh": "无所不知的；全知的",
+    "examples": [
+      "The novel's omniscient narrator reveals what every character secretly fears.",
+      "My mum seems omniscient; she always knows when I've skipped a lecture."
+    ],
+    "cloze": {
+      "text": "No manager is ___, so make sure you tell them when a project is going off the rails.",
+      "answer": "omniscient"
+    },
+    "syn": ["all-knowing", "all-seeing"],
+    "ant": ["ignorant", "unaware"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Pronounced 'om-NISS-ee-ent' or 'om-NISH-ent'. Related: omnipotent (all-powerful), omnipresent (everywhere at once). Noun: omniscience."
+  },
+  {
+    "id": "infallible",
+    "term": "infallible",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "never wrong or never failing; completely reliable",
+    "zh": "绝对正确的；永无过失的；万无一失的",
+    "examples": [
+      "The priests taught that the ancient texts were infallible, and that doubting a single word was a sin.",
+      "No GPS is infallible, so I still check the map before a long drive."
+    ],
+    "cloze": {
+      "text": "Even the most experienced judges aren't ___; they occasionally get a decision badly wrong.",
+      "answer": "infallible"
+    },
+    "syn": ["unerring", "faultless", "foolproof", "flawless"],
+    "ant": ["fallible", "unreliable", "flawed"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Opposite 'fallible' describes ordinary humans. 'Infallible' often appears in claims about authority or memory."
+  },
+  {
+    "id": "paternalistic",
+    "term": "paternalistic",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "controlling people for their own supposed good, limiting their freedom to choose for themselves",
+    "zh": "家长式的；家长作风的",
+    "examples": [
+      "The colonial governors spoke to local elders in a paternalistic tone, as though addressing children.",
+      "Many students find compulsory attendance rules paternalistic; they're adults and can decide for themselves."
+    ],
+    "cloze": {
+      "text": "Banning sugary drinks for adults struck many voters as ___ rather than protective.",
+      "answer": "paternalistic"
+    },
+    "syn": ["patronising", "condescending", "controlling", "overprotective"],
+    "ant": ["permissive", "hands-off", "liberal"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Usually critical. Noun: paternalism. Often used of governments, employers or institutions that 'know best'."
+  },
+  {
+    "id": "dogmatic",
+    "term": "dogmatic",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "insisting your beliefs are certainly true and refusing to consider other opinions or evidence",
+    "zh": "教条的；武断的；固执己见的",
+    "examples": [
+      "The elders grew more dogmatic with age, punishing every question as though it were a betrayal.",
+      "He's so dogmatic about diets that he won't even look at research that contradicts him."
+    ],
+    "cloze": {
+      "text": "Good scientists try not to be ___; they change their minds when new evidence appears.",
+      "answer": "dogmatic"
+    },
+    "syn": ["doctrinaire", "rigid", "opinionated", "inflexible"],
+    "ant": ["open-minded", "flexible", "tolerant"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Noun: dogma (a set of beliefs accepted without question). Usually disapproving."
+  },
+  {
+    "id": "sacrosanct",
+    "term": "sacrosanct",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "regarded as too important or sacred to be changed, criticised or interfered with",
+    "zh": "神圣不可侵犯的；不容更改的",
+    "examples": [
+      "In the monastery, the hour of silence was sacrosanct, and not even the abbot would dare to break it.",
+      "For my dad, Sunday lunch with the family is sacrosanct, so don't plan anything else."
+    ],
+    "cloze": {
+      "text": "Journalists insist that the privacy of their sources is ___ and will go to prison rather than reveal them.",
+      "answer": "sacrosanct"
+    },
+    "syn": ["sacred", "inviolable", "untouchable", "hallowed"],
+    "ant": ["negotiable", "expendable"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Often used half-jokingly of habits or routines. Compare 'sacred', which is more literally religious."
+  },
+  {
+    "id": "callous",
+    "term": "callous",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "showing cruel indifference to other people's suffering or feelings",
+    "zh": "冷酷无情的；麻木不仁的",
+    "examples": [
+      "He stepped over the wounded soldier with a callous glance, as though the man were merely a stone in his path.",
+      "Joking about her ex's funeral was a callous thing to do, even if you didn't like him."
+    ],
+    "cloze": {
+      "text": "The company's ___ decision to sack staff by text message caused public outrage.",
+      "answer": "callous"
+    },
+    "syn": ["heartless", "unfeeling", "cold-hearted", "insensitive"],
+    "ant": ["compassionate", "caring", "sympathetic"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Don't confuse with 'callus' (hard skin). Collocations: callous disregard, callous indifference."
+  },
+  {
+    "id": "clemency",
+    "term": "clemency",
+    "kind": "word",
+    "pos": "noun",
+    "def": "mercy shown by someone in authority, especially by reducing or cancelling a punishment",
+    "zh": "宽大处理；仁慈；赦免",
+    "examples": [
+      "The prisoner knelt before the throne and begged for clemency, though he expected none.",
+      "The judge showed clemency because the teenager had no previous convictions."
+    ],
+    "cloze": {
+      "text": "Human rights groups appealed to the president for ___, hoping he would commute the death sentence.",
+      "answer": "clemency"
+    },
+    "syn": ["mercy", "leniency", "pardon", "forgiveness"],
+    "ant": ["severity", "harshness", "ruthlessness"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Common in legal contexts: grant clemency, appeal for clemency. More formal than 'mercy'."
+  },
+  {
+    "id": "inexorable",
+    "term": "inexorable",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "impossible to stop, prevent or change; continuing steadily no matter what",
+    "zh": "不可阻挡的；无法改变的；无情的",
+    "examples": [
+      "Nothing could slow the inexorable march of time: not prayers, not riches, not love.",
+      "Rents in the city keep rising at an inexorable pace, pushing students further out."
+    ],
+    "cloze": {
+      "text": "The ___ rise of sea levels threatens many low-lying islands in the Pacific.",
+      "answer": "inexorable"
+    },
+    "syn": ["relentless", "unstoppable", "inevitable", "unrelenting"],
+    "ant": ["avoidable", "reversible", "stoppable"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Pronounced 'in-EK-suh-ruh-bl'. Often with rise, decline, march, logic. Adverb: inexorably."
+  },
+  {
+    "id": "atone",
+    "term": "atone",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to make up for a wrong or sin through actions that show you are sorry",
+    "zh": "赎罪；弥补（过错）",
+    "examples": [
+      "He spent the rest of his life trying to atone for a single night of cowardice.",
+      "To atone for forgetting her birthday, I cooked her dinner every night that week."
+    ],
+    "cloze": {
+      "text": "The company paid millions to clean up the river, but nothing could fully ___ for the damage it had caused.",
+      "answer": "atone"
+    },
+    "syn": ["make amends", "make up for", "expiate", "redeem"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Always 'atone for something'. Noun: atonement, which often has religious overtones."
+  },
+  {
+    "id": "absolve",
+    "term": "absolve",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to formally declare someone free from blame, guilt, responsibility or sin",
+    "zh": "免除（责任）；赦免；宣告无罪",
+    "examples": [
+      "No priest could absolve her of what she had done; only the dead could forgive her now.",
+      "The inquiry absolved the pilot of any blame for the crash."
+    ],
+    "cloze": {
+      "text": "Saying you were only following orders does not ___ you of responsibility.",
+      "answer": "absolve"
+    },
+    "syn": ["exonerate", "acquit", "pardon", "clear"],
+    "ant": ["condemn", "blame", "convict"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Pattern: absolve someone of or from something. Compare 'atone', which is done by the guilty person."
+  },
+  {
+    "id": "culpable",
+    "term": "culpable",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "deserving blame for something wrong or harmful",
+    "zh": "应受谴责的；有罪责的；难辞其咎的",
+    "examples": [
+      "Those who supply the weapons are, in a sense, as culpable as those who fire them.",
+      "The court found the hospital culpable for failing to check the surgeon's qualifications."
+    ],
+    "cloze": {
+      "text": "Parents can be held legally ___ if they knowingly leave young children home alone.",
+      "answer": "culpable"
+    },
+    "syn": ["blameworthy", "guilty", "responsible", "at fault"],
+    "ant": ["innocent", "blameless", "faultless"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Used in law, e.g. Victoria's offence of 'culpable driving'. Noun: culpability."
+  },
+  {
+    "id": "qualm",
+    "term": "qualm",
+    "kind": "word",
+    "pos": "noun",
+    "def": "an uneasy feeling of doubt or worry about whether you are doing the right thing",
+    "zh": "（良心上的）不安；疑虑；顾虑",
+    "examples": [
+      "He signed the order without a qualm, and that, more than anything, frightened those who watched him.",
+      "I have no qualms about telling my landlord the heater's broken again."
+    ],
+    "cloze": {
+      "text": "She had serious ___ about accepting an expensive gift from a client, so she politely returned it.",
+      "answer": "qualms"
+    },
+    "syn": ["misgiving", "scruple", "doubt", "reservation"],
+    "ant": ["confidence", "certainty", "assurance"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Mostly plural: 'have no qualms about doing something'. Rhymes with 'calm'."
+  },
+  {
+    "id": "protege",
+    "term": "protégé",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a young or less experienced person who is guided and supported by an older, influential mentor",
+    "zh": "门生；得意弟子；被提携者",
+    "examples": [
+      "The old master watched his protégé step onto the stage, proud and afraid in equal measure.",
+      "She started as the head chef's protégé and now runs her own restaurant in Fitzroy."
+    ],
+    "cloze": {
+      "text": "The veteran senator spent years preparing her young ___ to one day take over her seat.",
+      "answer": "protégé"
+    },
+    "syn": ["mentee", "disciple", "pupil", "apprentice"],
+    "ant": ["mentor", "patron"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "From French; pronounced 'PROT-uh-zhay'. Often spelt without accents: protege. Pair: mentor and protégé."
+  },
+  {
+    "id": "tutelage",
+    "term": "tutelage",
+    "kind": "word",
+    "pos": "noun",
+    "def": "instruction, guidance or protection given by a teacher, mentor or guardian",
+    "zh": "指导；教导；监护",
+    "examples": [
+      "Under the old violinist's patient tutelage, the restless boy slowly learned to listen before he played.",
+      "She improved rapidly under the tutelage of a former Olympic coach."
+    ],
+    "cloze": {
+      "text": "The young architect spent five years under the ___ of a famous designer before opening her own firm.",
+      "answer": "tutelage"
+    },
+    "syn": ["guidance", "instruction", "mentorship", "teaching"],
+    "ant": ["neglect"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Almost always 'under the tutelage of someone'. Pronounced 'TYOO-tuh-lij'."
+  },
+  {
+    "id": "nemesis",
+    "term": "nemesis",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a long-standing enemy or rival who is very hard to defeat; also, a deserved downfall",
+    "zh": "宿敌；克星；报应",
+    "examples": [
+      "The proud general finally met his nemesis on a muddy field, far from the glory he had imagined.",
+      "Calculus was my nemesis in first year; I failed it twice before it finally clicked."
+    ],
+    "cloze": {
+      "text": "The champion lost again to her old ___, the only player who had ever beaten her on clay.",
+      "answer": "nemesis"
+    },
+    "syn": ["arch-enemy", "rival", "adversary", "downfall"],
+    "ant": ["ally", "friend"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Named after the Greek goddess of retribution. Plural: nemeses. Often 'arch-nemesis' for the worst rival."
+  },
+  {
+    "id": "trepidation",
+    "term": "trepidation",
+    "kind": "word",
+    "pos": "noun",
+    "def": "nervous fear or worry about something that is about to happen",
+    "zh": "忐忑；惶恐；不安",
+    "examples": [
+      "With great trepidation, she pushed open the door of the silent house and called her father's name.",
+      "I opened my exam results with some trepidation, but I'd passed everything."
+    ],
+    "cloze": {
+      "text": "Many students approach their first oral presentation with considerable ___, even if they hide it well.",
+      "answer": "trepidation"
+    },
+    "syn": ["apprehension", "dread", "anxiety", "foreboding"],
+    "ant": ["confidence", "calm", "composure"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Usually 'with trepidation' or 'a sense of trepidation'. More formal than 'nerves' or 'worry'."
+  },
+  {
+    "id": "harrowing",
+    "term": "harrowing",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "extremely distressing and painful to experience, watch or hear about",
+    "zh": "令人痛苦的；悲惨的；揪心的",
+    "examples": [
+      "She gave a harrowing account of the flood, describing the night she watched her home disappear beneath the water.",
+      "That documentary about the bushfires was harrowing; I couldn't sleep afterwards."
+    ],
+    "cloze": {
+      "text": "The survivors described their ___ escape from the burning building, crawling through thick smoke.",
+      "answer": "harrowing"
+    },
+    "syn": ["distressing", "traumatic", "agonising", "heart-rending"],
+    "ant": ["comforting", "soothing", "heart-warming"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Collocations: harrowing experience, ordeal, account, story. Stronger than 'upsetting'."
+  },
+  {
+    "id": "impunity",
+    "term": "impunity",
+    "kind": "word",
+    "pos": "noun",
+    "def": "freedom from punishment or harmful consequences for doing something wrong",
+    "zh": "不受惩罚；逍遥法外",
+    "examples": [
+      "For decades the warlord ruled with impunity, and the villagers learned to lower their eyes when he passed.",
+      "Some drivers speed with impunity on that road because there are no cameras."
+    ],
+    "cloze": {
+      "text": "When leaders can break the law with ___, ordinary citizens lose faith in justice.",
+      "answer": "impunity"
+    },
+    "syn": ["exemption", "licence", "free rein"],
+    "ant": ["accountability", "liability", "punishment"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Almost always 'with impunity'. Used for people who escape punishment because of power or weak enforcement."
+  },
+  {
+    "id": "rationalise",
+    "term": "rationalise",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to justify questionable behaviour or feelings with reasons that sound sensible but aren't the real ones",
+    "zh": "（为不当行为）找借口；文过饰非；合理化",
+    "examples": [
+      "Each small cruelty was easier to rationalise than the last, until he no longer noticed what he was doing.",
+      "I rationalised buying the expensive jacket by telling myself I'd wear it every day."
+    ],
+    "cloze": {
+      "text": "People who cheat on tests often ___ it by claiming that everyone else does it too.",
+      "answer": "rationalise"
+    },
+    "syn": ["justify", "explain away", "excuse"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Spelt 'rationalize' in American English. Also means to make a business more efficient by cutting costs."
+  },
+  {
+    "id": "anguish",
+    "term": "anguish",
+    "kind": "word",
+    "pos": "noun",
+    "def": "severe mental or physical suffering, especially intense emotional pain",
+    "zh": "极度痛苦；悲痛；煎熬",
+    "examples": [
+      "A cry of pure anguish rose from the crowd as the bridge gave way.",
+      "Waiting weeks for the biopsy results caused my parents real anguish."
+    ],
+    "cloze": {
+      "text": "She watched in ___ as the ambulance pulled away with her injured son inside.",
+      "answer": "anguish"
+    },
+    "syn": ["agony", "torment", "distress", "heartache"],
+    "ant": ["relief", "joy", "contentment"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Mainly emotional pain. Adjective: anguished (an anguished cry). Compare 'angst', a vaguer, ongoing anxiety."
+  },
+  {
+    "id": "arbitrary",
+    "term": "arbitrary",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "based on chance or personal whim rather than reason, fairness or a consistent system",
+    "zh": "任意的；武断的；专断的",
+    "examples": [
+      "Death in that plague year felt cruelly arbitrary, taking the strong and sparing the frail.",
+      "The rule that we can't submit assignments after 5 p.m. seems completely arbitrary."
+    ],
+    "cloze": {
+      "text": "Workers complained that promotions were ___, handed out to favourites rather than the best performers.",
+      "answer": "arbitrary"
+    },
+    "syn": ["random", "capricious", "whimsical", "unreasoned"],
+    "ant": ["rational", "reasoned", "systematic"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Also describes unchecked power: 'arbitrary arrest', 'arbitrary rule'. Adverb: arbitrarily."
+  },
+  {
+    "id": "morbid",
+    "term": "morbid",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "having or showing an unhealthy interest in death, disease or disturbing things",
+    "zh": "病态的；对死亡等阴暗事物着迷的",
+    "examples": [
+      "A morbid curiosity drew the villagers to the gallows, though none would admit why they had come.",
+      "Sorry if this sounds morbid, but have you ever thought about what song you'd want at your funeral?"
+    ],
+    "cloze": {
+      "text": "Crowds of drivers slowed down to stare at the crash out of ___ curiosity.",
+      "answer": "morbid"
+    },
+    "syn": ["ghoulish", "macabre", "gloomy", "unwholesome"],
+    "ant": ["wholesome", "cheerful", "healthy"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Classic collocation: 'morbid curiosity' or 'morbid fascination'. In medicine it means relating to disease."
+  },
+  {
+    "id": "inflict",
+    "term": "inflict",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to cause something painful or damaging, such as suffering, injury or punishment, to someone",
+    "zh": "施加（痛苦、伤害等）；使遭受",
+    "examples": [
+      "The war inflicted wounds on the nation that would take generations to heal.",
+      "Please don't inflict your terrible karaoke on us again tonight."
+    ],
+    "cloze": {
+      "text": "The hailstorm ___ millions of dollars' worth of damage on homes across the suburbs.",
+      "answer": "inflicted"
+    },
+    "syn": ["impose", "cause", "deal", "wreak"],
+    "ant": ["spare", "relieve", "alleviate"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Pattern: inflict something on someone (damage, pain, defeat). Don't confuse with 'afflict'."
+  },
+  {
+    "id": "ennui",
+    "term": "ennui",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a listless feeling of boredom and dissatisfaction, often from having nothing meaningful to do",
+    "zh": "倦怠；百无聊赖；厌倦",
+    "examples": [
+      "The idle aristocrats drifted from party to party, their ennui deepening with every glass of champagne.",
+      "By the third week of the holidays, a kind of ennui had set in, and I actually missed uni."
+    ],
+    "cloze": {
+      "text": "Endless scrolling on her phone did nothing to cure the ___ of a long, empty Sunday.",
+      "answer": "ennui"
+    },
+    "syn": ["boredom", "listlessness", "weariness", "tedium"],
+    "ant": ["enthusiasm", "excitement", "zest"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "From French; pronounced 'on-WEE'. Deeper and more philosophical than everyday boredom."
+  },
+  {
+    "id": "sanctimonious",
+    "term": "sanctimonious",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "acting morally superior to others in a smug, self-righteous and often hypocritical way",
+    "zh": "道貌岸然的；自以为道德高尚的；伪善的",
+    "examples": [
+      "The preacher delivered a sanctimonious sermon on greed, then drove home in his gleaming new car.",
+      "My cousin gets so sanctimonious about veganism that nobody wants to sit next to him at barbecues."
+    ],
+    "cloze": {
+      "text": "Spare me the ___ lecture about honesty; you lied to me just last week.",
+      "answer": "sanctimonious"
+    },
+    "syn": ["self-righteous", "holier-than-thou", "preachy", "pious"],
+    "ant": ["humble", "modest", "unassuming"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Always disapproving. Implies hypocrisy, unlike 'righteous', which can be sincere."
+  },
+  {
+    "id": "dispatch",
+    "term": "dispatch",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to kill a person or animal quickly and efficiently; a cool, detached way of describing killing",
+    "zh": "（迅速地）杀死；了结；处决",
+    "examples": [
+      "The hunter dispatched the wounded stag with a single shot, sparing it a slow death.",
+      "In the crime novel I'm reading, the villain dispatches his rivals with alarming politeness."
+    ],
+    "cloze": {
+      "text": "The wildlife carer explained that the badly injured kangaroo had to be humanely ___ to end its suffering.",
+      "answer": "dispatched"
+    },
+    "syn": ["kill", "slay", "finish off", "put down"],
+    "ant": ["spare", "revive"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Its everyday meaning is 'to send' (dispatch a parcel). The killing sense sounds chillingly calm."
+  },
+  {
+    "id": "harbinger",
+    "term": "harbinger",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a sign or person that announces or warns that something, often bad, is coming",
+    "zh": "预兆；先兆；前兆",
+    "examples": [
+      "The crows gathering on the church roof seemed a harbinger of death to the frightened villagers.",
+      "Swooping magpies are an annoying harbinger of spring for Melbourne cyclists."
+    ],
+    "cloze": {
+      "text": "Economists warned that the sudden jump in unemployment could be a ___ of recession.",
+      "answer": "harbinger"
+    },
+    "syn": ["omen", "forerunner", "herald", "portent"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Usually 'a harbinger of something' (doom, change, spring). Often but not always negative."
+  },
+  {
+    "id": "play-god",
+    "term": "play God",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to act as if you have unlimited power, especially over who lives, dies or suffers",
+    "zh": "扮演上帝；主宰他人生死",
+    "examples": [
+      "Some fear that scientists who edit human genes are beginning to play God with life itself.",
+      "Choosing which of my housemates gets the bigger room makes me feel like I'm playing God."
+    ],
+    "cloze": {
+      "text": "Doctors deciding who gets the last ventilator are often accused of ___, though they have no real choice.",
+      "answer": "playing God"
+    },
+    "syn": [],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Capital G. Common in debates about medicine, genetics and technology; usually critical."
+  },
+  {
+    "id": "turn-a-blind-eye",
+    "term": "turn a blind eye",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to deliberately ignore something wrong that you know is happening",
+    "zh": "视而不见；睁一只眼闭一只眼",
+    "examples": [
+      "For years the guards turned a blind eye to the smuggling, pocketing a share of every shipment.",
+      "Our tutor turns a blind eye if we eat quietly during class."
+    ],
+    "cloze": {
+      "text": "The council was accused of ___ to dangerous building practices in exchange for donations.",
+      "answer": "turning a blind eye"
+    },
+    "syn": ["overlook", "ignore", "look the other way", "wink at"],
+    "ant": ["crack down on", "confront", "report"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Usually 'turn a blind eye to something'. Suggests quiet complicity, not innocent ignorance."
+  },
+  {
+    "id": "take-someone-under-your-wing",
+    "term": "take someone under your wing",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to protect, guide and help someone younger or less experienced",
+    "zh": "关照；庇护；提携（某人）",
+    "examples": [
+      "The old fisherman took the orphaned boy under his wing and taught him to read the moods of the sea.",
+      "A senior nurse took me under her wing during my first placement, and I'll always be grateful."
+    ],
+    "cloze": {
+      "text": "When I joined the firm, Mrs Chen ___ and taught me everything she knew.",
+      "answer": "took me under her wing"
+    },
+    "syn": ["mentor", "look after", "protect", "nurture"],
+    "ant": ["neglect", "abandon"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "The possessive changes: 'took her under his wing'. Image of a bird sheltering its chicks."
+  },
+  {
+    "id": "grey-area",
+    "term": "grey area",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "a situation where it is unclear what is right or wrong, legal or illegal",
+    "zh": "灰色地带；模糊地带",
+    "examples": [
+      "Between loyalty and betrayal lies a grey area where most real lives are lived.",
+      "Using AI to plan your essay is still a grey area at my uni."
+    ],
+    "cloze": {
+      "text": "Selling homemade food online without a licence falls into a legal ___ in some states.",
+      "answer": "grey area"
+    },
+    "syn": ["ambiguity", "no-man's-land", "twilight zone"],
+    "ant": ["black and white", "clear-cut case"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "American spelling: gray area. Contrast 'black and white' (clearly right or wrong)."
+  },
+  {
+    "id": "weigh-on",
+    "term": "weigh on",
+    "kind": "phrasal verb",
+    "pos": "verb",
+    "def": "to make someone feel worried, troubled or guilty over a long period",
+    "zh": "压在心头；使忧虑；使内疚",
+    "examples": [
+      "The secret weighed on him like a stone, heavier with every year he kept it.",
+      "Missing my grandma's ninetieth birthday is really weighing on me."
+    ],
+    "cloze": {
+      "text": "Guilt about the accident ___ him for years, even though it wasn't his fault.",
+      "answer": "weighed on"
+    },
+    "syn": ["trouble", "burden", "prey on", "oppress"],
+    "ant": ["relieve", "comfort", "ease"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Often 'weigh on someone's mind' or 'weigh heavily on someone'. Similar: prey on someone's mind."
+  },
+  {
+    "id": "the-end-justifies-the-means",
+    "term": "the end justifies the means",
+    "kind": "idiom",
+    "pos": "idiom",
+    "def": "the belief that a good result makes any method used to achieve it acceptable, even an immoral one",
+    "zh": "为达目的不择手段；结果正当则手段无妨",
+    "examples": [
+      "Every tyrant in history has believed, at some dark hour, that the end justifies the means.",
+      "He thinks the end justifies the means, so copying a mate's assignment doesn't bother him at all."
+    ],
+    "cloze": {
+      "text": "Activists who smash shop windows for a good cause often claim that ___.",
+      "answer": "the end justifies the means"
+    },
+    "syn": ["by any means necessary", "anything goes"],
+    "ant": [],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Also common as 'the ends justify the means'. Often a question: does the end justify the means?"
+  },
+  {
+    "id": "have-blood-on-your-hands",
+    "term": "have blood on your hands",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to be responsible for someone's death or for serious harm done to others",
+    "zh": "双手沾满鲜血；对（他人死亡或伤害）负有责任",
+    "examples": [
+      "The general slept soundly, though he had more blood on his hands than any soldier he commanded.",
+      "Companies that ignore safety warnings have blood on their hands when workers get hurt."
+    ],
+    "cloze": {
+      "text": "If the government delays action on the poisoned water supply, officials will ___ when children fall ill.",
+      "answer": "have blood on their hands"
+    },
+    "syn": ["be responsible", "be culpable", "be to blame"],
+    "ant": ["have clean hands", "be blameless"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Possessive changes with the subject: 'blood on their hands'. Can be literal or figurative."
+  },
+  {
+    "id": "on-borrowed-time",
+    "term": "on borrowed time",
+    "kind": "idiom",
+    "pos": "adverbial phrase",
+    "def": "continuing to live or exist after you were expected to die, fail or end",
+    "zh": "苟延残喘；时日无多；（大难不死后）多活的日子",
+    "examples": [
+      "Ever since surviving the crash, she has felt she is living on borrowed time, and treats each morning as a gift.",
+      "With sales falling every month, that little café is clearly running on borrowed time."
+    ],
+    "cloze": {
+      "text": "The doctors gave him six months to live, so every year since has felt like living ___.",
+      "answer": "on borrowed time"
+    },
+    "syn": ["days are numbered", "doomed"],
+    "ant": ["secure", "safe"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Usually with 'living' or 'running': 'living on borrowed time'. Compare 'your days are numbered'."
+  },
+  {
+    "id": "without-batting-an-eyelid",
+    "term": "without batting an eyelid",
+    "kind": "idiom",
+    "pos": "adverbial phrase",
+    "def": "showing no shock, surprise, fear or emotion, even when a strong reaction would be expected",
+    "zh": "眼睛都不眨一下；面不改色；若无其事",
+    "examples": [
+      "He lied to the judge without batting an eyelid, and for a moment even I believed him.",
+      "My nan watched the horror film without batting an eyelid while the rest of us screamed."
+    ],
+    "cloze": {
+      "text": "The surgeon delivered the terrible news ___, as if she were reading out a shopping list.",
+      "answer": "without batting an eyelid"
+    },
+    "syn": ["unflinchingly", "impassively", "calmly", "coolly"],
+    "ant": ["nervously", "squeamishly"],
+    "formality": "casual",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "American English says 'without batting an eye'. Also 'didn't bat an eyelid'."
+  },
+  {
+    "id": "a-baptism-of-fire",
+    "term": "a baptism of fire",
+    "kind": "idiom",
+    "pos": "noun phrase",
+    "def": "a very difficult first experience of a new job, role or activity",
+    "zh": "严峻的初次考验；火的洗礼",
+    "examples": [
+      "The young officer's first battle was a baptism of fire that turned him old in a single afternoon.",
+      "My first shift at the café was a baptism of fire: the coffee machine broke during the morning rush."
+    ],
+    "cloze": {
+      "text": "Her first week as a junior doctor in a busy emergency department was ___.",
+      "answer": "a baptism of fire"
+    },
+    "syn": ["trial by fire", "ordeal", "rude awakening"],
+    "ant": ["easy start", "gentle introduction"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Originally a soldier's first battle. Compare 'thrown in at the deep end', which stresses lack of preparation."
+  },
+  {
+    "id": "at-loggerheads",
+    "term": "at loggerheads",
+    "kind": "idiom",
+    "pos": "adjective phrase",
+    "def": "in strong, often long-running disagreement or conflict with someone",
+    "zh": "争执不下；不和；针锋相对",
+    "examples": [
+      "The two rival houses had been at loggerheads for generations, and no one remembered how the feud began.",
+      "My sisters are at loggerheads over who gets the car this weekend."
+    ],
+    "cloze": {
+      "text": "Unions and management remain ___ over pay, and a strike looks increasingly likely.",
+      "answer": "at loggerheads"
+    },
+    "syn": ["at odds", "in conflict", "feuding", "at daggers drawn"],
+    "ant": ["in agreement", "in harmony", "reconciled"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Usually 'be at loggerheads with someone over something'. More common in British and Australian English."
+  },
+  {
+    "id": "memento-mori",
+    "term": "memento mori",
+    "kind": "phrase",
+    "pos": "noun phrase",
+    "def": "an object or reminder that everyone must die, meant to encourage reflection on life",
+    "zh": "死亡警示；勿忘人终有一死",
+    "examples": [
+      "A small skull sat on the scholar's desk, a memento mori urging him not to waste the hours.",
+      "Visiting my grandfather in hospital was a memento mori that made me call old friends more often."
+    ],
+    "cloze": {
+      "text": "Medieval painters often hid a skull in their portraits as a ___, reminding viewers that life is short.",
+      "answer": "memento mori"
+    },
+    "syn": ["reminder of death", "vanitas"],
+    "ant": [],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "Latin for 'remember that you must die'. Pronounced 'muh-MEN-toh MOR-ee'."
+  },
+  {
+    "id": "cast-a-pall-over",
+    "term": "cast a pall over",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to make an event or situation feel gloomy, sad or troubled",
+    "zh": "给……蒙上阴影；使……笼罩在阴霾中",
+    "examples": [
+      "News of the shipwreck cast a pall over the harvest festival, and the music faded early.",
+      "Their argument at breakfast cast a pall over the whole family holiday."
+    ],
+    "cloze": {
+      "text": "The sudden death of a beloved teacher ___ the school's graduation ceremony.",
+      "answer": "cast a pall over"
+    },
+    "syn": ["overshadow", "darken", "dampen", "cloud"],
+    "ant": ["brighten", "lift", "enliven"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 3,
+    "note": "A pall is the cloth draped over a coffin, hence the gloomy image. Also: 'a pall hung over'."
+  }
+]
