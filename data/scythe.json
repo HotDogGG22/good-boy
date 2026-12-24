@@ -1098,5 +1098,1054 @@
     "tags": ["scythe", "reading"],
     "level": 3,
     "note": "A pall is the cloth draped over a coffin, hence the gloomy image. Also: 'a pall hung over'."
+  },
+  {
+    "id": "mortal",
+    "term": "mortal",
+    "kind": "word",
+    "pos": "adjective / noun",
+    "def": "certain to die one day; (noun) an ordinary human being",
+    "zh": "终有一死的；凡人",
+    "examples": [
+      "We like to forget that we're mortal until something reminds us.",
+      "Only mere mortals like me queue for coffee; the CEO has it delivered."
+    ],
+    "cloze": {
+      "text": "Every living thing is ___; nothing lasts forever.",
+      "answer": "mortal"
+    },
+    "syn": ["human", "perishable"],
+    "ant": ["immortal", "eternal"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "'Mere mortals' is a jokey way to say 'ordinary people'. Opposite: immortal."
+  },
+  {
+    "id": "mortality",
+    "term": "mortality",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the fact that every person will die; also the number of deaths in a group",
+    "zh": "生命的有限性；死亡率",
+    "examples": [
+      "Losing her grandfather made her think about her own mortality for the first time.",
+      "Infant mortality has fallen sharply over the last century."
+    ],
+    "cloze": {
+      "text": "The accident was a sudden reminder of our own ___.",
+      "answer": "mortality"
+    },
+    "syn": ["impermanence"],
+    "ant": ["immortality"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Collocations: face your own mortality, mortality rate (死亡率)."
+  },
+  {
+    "id": "come-to-terms-with",
+    "term": "come to terms with",
+    "kind": "phrase",
+    "pos": "verb phrase",
+    "def": "to slowly accept a sad or difficult situation",
+    "zh": "接受（不幸的现实）；与…和解",
+    "examples": [
+      "It took him years to come to terms with his father's death.",
+      "Some people never fully come to terms with losing a parent."
+    ],
+    "cloze": {
+      "text": "She is still trying to ___ losing her job.",
+      "answer": "come to terms with"
+    },
+    "syn": ["accept", "make peace with"],
+    "ant": ["deny", "resist"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Usually about loss, illness or failure. Not the same as 'come to an agreement'."
+  },
+  {
+    "id": "mourn",
+    "term": "mourn",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to feel or show deep sadness because someone has died or something is lost",
+    "zh": "哀悼；悼念",
+    "examples": [
+      "The whole town mourned the loss of the young firefighter.",
+      "Fans are still mourning the end of the series."
+    ],
+    "cloze": {
+      "text": "The family gathered to ___ their grandmother.",
+      "answer": "mourn"
+    },
+    "syn": ["grieve", "lament"],
+    "ant": ["celebrate", "rejoice"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "mourn someone / mourn the loss of something. In mourning = 服丧中."
+  },
+  {
+    "id": "eulogy",
+    "term": "eulogy",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a speech at a funeral that praises the person who has died",
+    "zh": "悼词；颂词",
+    "examples": [
+      "Her brother gave a moving eulogy that made everyone laugh and cry.",
+      "The article read like a eulogy for the local newspaper."
+    ],
+    "cloze": {
+      "text": "He was asked to deliver the ___ at his best friend’s funeral.",
+      "answer": "eulogy"
+    },
+    "syn": ["tribute", "elegy"],
+    "ant": ["condemnation"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "give / deliver a eulogy. Pronounced YOO-luh-jee."
+  },
+  {
+    "id": "grim",
+    "term": "grim",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "very serious, gloomy or depressing; looking worried or unfriendly",
+    "zh": "严峻的；阴沉的；冷酷的",
+    "examples": [
+      "The doctor's face was grim as he walked in with the results.",
+      "The economic forecast for next year looks grim."
+    ],
+    "cloze": {
+      "text": "The news from the hospital was ___, and nobody spoke on the drive home.",
+      "answer": "grim"
+    },
+    "syn": ["bleak", "gloomy", "stern"],
+    "ant": ["cheerful", "hopeful"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "The Grim Reaper = Death shown as a skeleton holding a scythe (死神). Also: a grim reality, a grim smile."
+  },
+  {
+    "id": "ominous",
+    "term": "ominous",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "making you feel that something bad is going to happen",
+    "zh": "不祥的；预兆不好的",
+    "examples": [
+      "There was an ominous silence after the boss said, 'We need to talk.'",
+      "The sky turned an ominous shade of grey."
+    ],
+    "cloze": {
+      "text": "The engine made an ___ noise, and then the car stopped completely.",
+      "answer": "ominous"
+    },
+    "syn": ["threatening", "sinister", "foreboding"],
+    "ant": ["promising", "reassuring"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Adverb: ominously. Like 'harbinger' (a sign of what's coming), but easier and much more common."
+  },
+  {
+    "id": "dread",
+    "term": "dread",
+    "kind": "word",
+    "pos": "verb / noun",
+    "def": "to feel very worried or scared about something that is going to happen",
+    "zh": "害怕；担忧；恐惧",
+    "examples": [
+      "I dread having to tell my parents about my results.",
+      "She felt a sense of dread as the phone rang at 3 am."
+    ],
+    "cloze": {
+      "text": "Most students ___ the week before exams.",
+      "answer": "dread"
+    },
+    "syn": ["fear", "be terrified of"],
+    "ant": ["look forward to"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "dread + -ing or a noun: 'I dread going to the dentist.' Adjective: dreadful."
+  },
+  {
+    "id": "eerie",
+    "term": "eerie",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "strange and slightly frightening",
+    "zh": "怪异的；阴森的",
+    "examples": [
+      "The empty campus felt eerie during the holidays.",
+      "There's an eerie similarity between her dream and what happened the next day."
+    ],
+    "cloze": {
+      "text": "An ___ silence filled the abandoned hospital.",
+      "answer": "eerie"
+    },
+    "syn": ["creepy", "spooky", "uncanny"],
+    "ant": ["comforting", "ordinary"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Pronounced like 'ear-ee'. 'Creepy' is the casual version."
+  },
+  {
+    "id": "above-the-law",
+    "term": "above the law",
+    "kind": "idiom",
+    "pos": "adjective phrase",
+    "def": "not having to obey the laws or rules that apply to everyone else",
+    "zh": "凌驾于法律之上",
+    "examples": [
+      "No one, not even the president, should be above the law.",
+      "Some rich kids at my school acted like they were above the law."
+    ],
+    "cloze": {
+      "text": "Powerful people often behave as if they are ___.",
+      "answer": "above the law"
+    },
+    "syn": ["untouchable", "exempt"],
+    "ant": ["accountable"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Usually used in the negative: 'No one is above the law.'"
+  },
+  {
+    "id": "get-away-with",
+    "term": "get away with",
+    "kind": "phrasal verb",
+    "pos": "phrasal verb",
+    "def": "to do something wrong without being caught or punished",
+    "zh": "（做坏事）逃脱惩罚；侥幸逃过",
+    "examples": [
+      "He cheated on the test and thought he could get away with it.",
+      "You won't get away with lying to me forever."
+    ],
+    "cloze": {
+      "text": "She thought she could ___ parking there, but she got a fine.",
+      "answer": "get away with"
+    },
+    "syn": ["escape punishment", "go unpunished"],
+    "ant": ["get caught", "pay for"],
+    "formality": "casual",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "get away with + noun or -ing. 'Get away with murder' = be allowed to do anything (often a joke)."
+  },
+  {
+    "id": "loophole",
+    "term": "loophole",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a gap or mistake in a law or rule that lets people avoid it legally",
+    "zh": "（法律、规定的）漏洞",
+    "examples": [
+      "The company used a tax loophole to pay almost nothing.",
+      "Lawyers are paid to find loopholes in contracts."
+    ],
+    "cloze": {
+      "text": "They found a ___ in the rules that let them keep the money.",
+      "answer": "loophole"
+    },
+    "syn": ["gap", "technicality"],
+    "ant": ["safeguard"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "close a loophole, exploit a loophole, a tax loophole."
+  },
+  {
+    "id": "bend-the-rules",
+    "term": "bend the rules",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to allow something that is not normally allowed, without completely breaking the rules",
+    "zh": "变通规则；通融",
+    "examples": [
+      "Sometimes you have to bend the rules a little to help someone.",
+      "Our manager is happy to bend the rules if you ask nicely."
+    ],
+    "cloze": {
+      "text": "The teacher ___ and let us hand in the essay a day late.",
+      "answer": "bent the rules"
+    },
+    "syn": ["make an exception"],
+    "ant": ["go by the book", "stick to the rules"],
+    "formality": "casual",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Softer than 'break the rules'. 'Go by the book' = follow the rules exactly."
+  },
+  {
+    "id": "ruthless",
+    "term": "ruthless",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "willing to hurt others to get what you want; having no pity",
+    "zh": "无情的；冷酷无情的",
+    "examples": [
+      "She's a ruthless negotiator who never leaves money on the table.",
+      "The new manager was ruthless about cutting costs."
+    ],
+    "cloze": {
+      "text": "The dictator was ___, crushing anyone who disagreed with him.",
+      "answer": "ruthless"
+    },
+    "syn": ["merciless", "cold-blooded", "heartless"],
+    "ant": ["merciful", "compassionate"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Can sound admiring in business ('ruthlessly efficient'), but it's usually negative."
+  },
+  {
+    "id": "corrupt",
+    "term": "corrupt",
+    "kind": "word",
+    "pos": "adjective / verb",
+    "def": "(adj.) using power dishonestly, for example by taking bribes; (verb) to make someone or something dishonest or bad",
+    "zh": "腐败的；使腐化",
+    "examples": [
+      "The corrupt official took bribes from builders for years.",
+      "There's an old saying that power corrupts."
+    ],
+    "cloze": {
+      "text": "Voters were tired of ___ politicians who only cared about money.",
+      "answer": "corrupt"
+    },
+    "syn": ["dishonest", "crooked"],
+    "ant": ["honest", "ethical"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "'Power tends to corrupt, and absolute power corrupts absolutely' (Lord Acton). Noun: corruption (腐败)."
+  },
+  {
+    "id": "wield",
+    "term": "wield",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to have and use power or influence; to hold and use a weapon or tool",
+    "zh": "行使（权力）；挥舞（武器）",
+    "examples": [
+      "Social media companies wield enormous power over what we see.",
+      "The knight wielded his sword with both hands."
+    ],
+    "cloze": {
+      "text": "A few billionaires ___ huge influence over politics.",
+      "answer": "wield"
+    },
+    "syn": ["exercise", "exert", "brandish"],
+    "ant": ["relinquish"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "wield power, wield influence, wield a weapon. Pronounced weeld."
+  },
+  {
+    "id": "accountable",
+    "term": "accountable",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "responsible for your actions and expected to explain them",
+    "zh": "负有责任的；须作出交代的",
+    "examples": [
+      "Politicians must be held accountable for their promises.",
+      "I asked a friend to keep me accountable so I'd actually go to the gym."
+    ],
+    "cloze": {
+      "text": "The company should be held ___ for the pollution.",
+      "answer": "accountable"
+    },
+    "syn": ["responsible", "answerable"],
+    "ant": ["unaccountable"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "hold someone accountable (for something). Noun: accountability (问责)."
+  },
+  {
+    "id": "defy",
+    "term": "defy",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to openly refuse to obey a person, rule or law; to be impossible to explain",
+    "zh": "违抗；公然反抗；无法（解释）",
+    "examples": [
+      "The students decided to defy the ban and hold the protest anyway.",
+      "Her recovery seemed to defy medical science."
+    ],
+    "cloze": {
+      "text": "He ___ his parents and moved to another city.",
+      "answer": "defied"
+    },
+    "syn": ["disobey", "resist", "rebel against"],
+    "ant": ["obey", "comply with"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "defy the odds = succeed when it seemed impossible. Adjective: defiant. Past: defied."
+  },
+  {
+    "id": "tyrant",
+    "term": "tyrant",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a ruler who uses power cruelly and unfairly; anyone who behaves like this",
+    "zh": "暴君；专横的人",
+    "examples": [
+      "The tyrant jailed anyone who criticised him.",
+      "My old boss was a bit of a tyrant about deadlines."
+    ],
+    "cloze": {
+      "text": "The people finally overthrew the ___ who had ruled them for twenty years.",
+      "answer": "tyrant"
+    },
+    "syn": ["dictator", "despot", "oppressor"],
+    "ant": ["liberator"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Noun: tyranny (暴政). Adjective: tyrannical."
+  },
+  {
+    "id": "conscience",
+    "term": "conscience",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the inner sense that tells you whether what you do is right or wrong",
+    "zh": "良心；良知",
+    "examples": [
+      "My conscience wouldn't let me keep the extra change.",
+      "He has a guilty conscience about missing her birthday."
+    ],
+    "cloze": {
+      "text": "She couldn’t sleep; her ___ kept reminding her of the lie.",
+      "answer": "conscience"
+    },
+    "syn": ["moral sense", "scruples"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "a guilty conscience, a clear conscience, on your conscience. Pronounced KON-shuhns."
+  },
+  {
+    "id": "mercy",
+    "term": "mercy",
+    "kind": "word",
+    "pos": "noun",
+    "def": "kindness shown to someone you have the power to hurt or punish",
+    "zh": "仁慈；宽恕；怜悯",
+    "examples": [
+      "The prisoner begged the judge for mercy.",
+      "Out in the desert, we were at the mercy of the weather."
+    ],
+    "cloze": {
+      "text": "The soldiers showed no ___ to their enemies.",
+      "answer": "mercy"
+    },
+    "syn": ["compassion", "leniency", "clemency"],
+    "ant": ["cruelty", "ruthlessness"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "at the mercy of = completely controlled by. 'Clemency' (also in this deck) is the formal, legal word."
+  },
+  {
+    "id": "compassion",
+    "term": "compassion",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a strong feeling of sympathy for people who are suffering, and a wish to help them",
+    "zh": "同情；怜悯",
+    "examples": [
+      "The nurse treated every patient with compassion.",
+      "Compassion for animals made him become a vegetarian."
+    ],
+    "cloze": {
+      "text": "She showed great ___ towards the refugees.",
+      "answer": "compassion"
+    },
+    "syn": ["sympathy", "empathy", "kindness"],
+    "ant": ["indifference", "cruelty"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Adjective: compassionate. Empathy = understanding how someone feels; compassion = also wanting to help."
+  },
+  {
+    "id": "indifferent",
+    "term": "indifferent",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "not caring or interested at all",
+    "zh": "漠不关心的；冷漠的",
+    "examples": [
+      "He seemed completely indifferent to the suffering around him.",
+      "Most students were indifferent to the election results."
+    ],
+    "cloze": {
+      "text": "How can you be so ___ to what’s happening to your friends?",
+      "answer": "indifferent"
+    },
+    "syn": ["unconcerned", "apathetic"],
+    "ant": ["concerned", "caring", "passionate"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "indifferent TO something. Noun: indifference."
+  },
+  {
+    "id": "hypocrite",
+    "term": "hypocrite",
+    "kind": "word",
+    "pos": "noun",
+    "def": "someone who tells others how to behave but doesn't do it themselves",
+    "zh": "伪君子；虚伪的人",
+    "examples": [
+      "He lectures us about saving money but buys a new phone every year. What a hypocrite.",
+      "I'd be a hypocrite if I told you never to procrastinate."
+    ],
+    "cloze": {
+      "text": "She calls herself an environmentalist but flies every weekend; people call her a ___.",
+      "answer": "hypocrite"
+    },
+    "syn": ["phoney", "fraud"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Adjective: hypocritical. Noun: hypocrisy (虚伪). 'Sanctimonious' (also in this deck) describes the preachy kind."
+  },
+  {
+    "id": "integrity",
+    "term": "integrity",
+    "kind": "word",
+    "pos": "noun",
+    "def": "the quality of being honest and keeping to your moral principles",
+    "zh": "正直；诚信",
+    "examples": [
+      "She has the integrity to admit when she is wrong.",
+      "Accepting the gift would damage his integrity as a judge."
+    ],
+    "cloze": {
+      "text": "We need a leader with ___, someone who won’t take bribes.",
+      "answer": "integrity"
+    },
+    "syn": ["honesty", "principle", "honour"],
+    "ant": ["dishonesty", "corruption"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Also means 'being whole and undamaged': the building's structural integrity."
+  },
+  {
+    "id": "self-righteous",
+    "term": "self-righteous",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "believing you are morally better than other people",
+    "zh": "自以为是的；自以为道德高尚的",
+    "examples": [
+      "I hate his self-righteous tone whenever we talk about politics.",
+      "She was a bit self-righteous about recycling, but she had a point."
+    ],
+    "cloze": {
+      "text": "He gave a ___ speech about honesty, then got caught lying.",
+      "answer": "self-righteous"
+    },
+    "syn": ["sanctimonious", "holier-than-thou", "smug"],
+    "ant": ["humble", "modest"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "An easier word for 'sanctimonious'. 'Holier-than-thou' is the casual version."
+  },
+  {
+    "id": "vengeance",
+    "term": "vengeance",
+    "kind": "word",
+    "pos": "noun",
+    "def": "harm you do to someone because they harmed you or someone you love",
+    "zh": "复仇；报复",
+    "examples": [
+      "The film is about a mother seeking vengeance for her son's death.",
+      "When the storm finally hit, it came with a vengeance."
+    ],
+    "cloze": {
+      "text": "After his family was attacked, he swore ___ on the gang.",
+      "answer": "vengeance"
+    },
+    "syn": ["revenge", "retribution"],
+    "ant": ["forgiveness", "mercy"],
+    "formality": "formal",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "seek / swear vengeance. 'With a vengeance' = much more strongly than expected."
+  },
+  {
+    "id": "hold-a-grudge",
+    "term": "hold a grudge",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to keep feeling angry with someone for a long time because of something they did",
+    "zh": "记仇；怀恨在心",
+    "examples": [
+      "She still holds a grudge against me for forgetting her birthday in 2019.",
+      "Life's too short to hold a grudge."
+    ],
+    "cloze": {
+      "text": "He’s not the type to ___; he forgets arguments by the next day.",
+      "answer": "hold a grudge"
+    },
+    "syn": ["bear a grudge", "resent"],
+    "ant": ["forgive and forget", "let it go"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "hold a grudge AGAINST someone. Also: bear a grudge."
+  },
+  {
+    "id": "make-amends",
+    "term": "make amends",
+    "kind": "phrase",
+    "pos": "verb phrase",
+    "def": "to do something to show you are sorry for something wrong you did",
+    "zh": "弥补；赔罪",
+    "examples": [
+      "He tried to make amends by cooking dinner for her all week.",
+      "It's never too late to make amends."
+    ],
+    "cloze": {
+      "text": "She wanted to ___ for being rude to her flatmate.",
+      "answer": "make amends"
+    },
+    "syn": ["make up for it", "apologise"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "make amends FOR something. Like 'atone' (also in this deck), but everyday and not religious."
+  },
+  {
+    "id": "temptation",
+    "term": "temptation",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a strong wish to do or have something, especially something you know is wrong or bad for you",
+    "zh": "诱惑",
+    "examples": [
+      "I resisted the temptation to check my phone during the lecture.",
+      "Free food at work is a constant temptation."
+    ],
+    "cloze": {
+      "text": "She couldn’t resist the ___ to read his diary.",
+      "answer": "temptation"
+    },
+    "syn": ["urge", "lure"],
+    "ant": ["restraint", "self-control"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "resist / give in to temptation. Verb: tempt. Adjective: tempting."
+  },
+  {
+    "id": "reluctant",
+    "term": "reluctant",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "not wanting to do something, so you do it slowly or unwillingly",
+    "zh": "不情愿的；勉强的",
+    "examples": [
+      "He was reluctant to take the job because it meant moving away.",
+      "She gave a reluctant smile."
+    ],
+    "cloze": {
+      "text": "Many people are ___ to talk about death.",
+      "answer": "reluctant"
+    },
+    "syn": ["unwilling", "hesitant"],
+    "ant": ["willing", "eager", "keen"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "reluctant TO do something. Adverb: reluctantly."
+  },
+  {
+    "id": "resent",
+    "term": "resent",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to feel angry and bitter about something unfair, or about someone who treated you unfairly",
+    "zh": "怨恨；对…不满",
+    "examples": [
+      "She resented her brother for always getting his way.",
+      "I resent being told what to do by someone younger than me."
+    ],
+    "cloze": {
+      "text": "He ___ having to work weekends while his manager played golf.",
+      "answer": "resented"
+    },
+    "syn": ["begrudge", "be bitter about"],
+    "ant": ["appreciate", "welcome"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "resent + noun or -ing. Noun: resentment. Pronounced ri-ZENT."
+  },
+  {
+    "id": "haunt",
+    "term": "haunt",
+    "kind": "word",
+    "pos": "verb",
+    "def": "(of a memory or problem) to keep coming back and worrying you; (of a ghost) to appear in a place",
+    "zh": "萦绕心头；（鬼魂）出没",
+    "examples": [
+      "The image of the accident haunted him for years.",
+      "Locals say the old hotel is haunted."
+    ],
+    "cloze": {
+      "text": "The decision to leave her dog behind still ___ her.",
+      "answer": "haunts"
+    },
+    "syn": ["trouble", "torment", "plague"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "come back to haunt you = a past mistake causes problems later. Haunting = beautiful but sad (a haunting song)."
+  },
+  {
+    "id": "flinch",
+    "term": "flinch",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to make a quick small movement because of pain, fear or shock; to avoid something unpleasant",
+    "zh": "退缩；畏缩",
+    "examples": [
+      "She didn't even flinch when the nurse gave her the injection.",
+      "He never flinched from telling the truth."
+    ],
+    "cloze": {
+      "text": "The loud bang made everyone ___.",
+      "answer": "flinch"
+    },
+    "syn": ["wince", "recoil"],
+    "ant": ["stand firm"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "without flinching = bravely. Like 'without batting an eyelid' (also in this deck)."
+  },
+  {
+    "id": "numb",
+    "term": "numb",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "unable to feel anything, physically or emotionally",
+    "zh": "麻木的；失去知觉的",
+    "examples": [
+      "My fingers were numb from the cold.",
+      "After hearing the news, she just felt numb."
+    ],
+    "cloze": {
+      "text": "He was too ___ with shock to cry.",
+      "answer": "numb"
+    },
+    "syn": ["frozen", "dazed"],
+    "ant": ["sensitive", "alert"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Silent 'b': pronounced 'num'. Verb: to numb the pain."
+  },
+  {
+    "id": "steel-yourself",
+    "term": "steel yourself",
+    "kind": "phrase",
+    "pos": "verb phrase",
+    "def": "to prepare yourself mentally for something difficult or unpleasant",
+    "zh": "做好心理准备；硬起心肠",
+    "examples": [
+      "Steel yourself: the first week of placement is tough.",
+      "You need to steel yourself before you open the results."
+    ],
+    "cloze": {
+      "text": "He ___ for the difficult conversation with his parents.",
+      "answer": "steeled himself"
+    },
+    "syn": ["brace yourself", "prepare yourself"],
+    "ant": ["panic", "crumble"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "steel yourself FOR something or TO DO something. 'Brace yourself' is the everyday version."
+  },
+  {
+    "id": "mentor",
+    "term": "mentor",
+    "kind": "word",
+    "pos": "noun / verb",
+    "def": "an experienced person who advises and helps someone less experienced over a long time",
+    "zh": "导师；指导",
+    "examples": [
+      "My first manager became my mentor and taught me how to negotiate.",
+      "She mentors first-year students in the engineering faculty."
+    ],
+    "cloze": {
+      "text": "Every new employee is paired with a ___ for their first year.",
+      "answer": "mentor"
+    },
+    "syn": ["adviser", "guide", "coach"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "The person being mentored is a mentee, or a protégé (also in this deck)."
+  },
+  {
+    "id": "apprentice",
+    "term": "apprentice",
+    "kind": "word",
+    "pos": "noun",
+    "def": "someone who works for an expert for a period of time to learn a skill or trade",
+    "zh": "学徒",
+    "examples": [
+      "He started as an apprentice electrician at seventeen.",
+      "Every great chef was once somebody's apprentice."
+    ],
+    "cloze": {
+      "text": "The old carpenter took on a young ___ to pass on his skills.",
+      "answer": "apprentice"
+    },
+    "syn": ["trainee", "learner", "novice"],
+    "ant": ["master", "expert"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Noun: apprenticeship (学徒期)."
+  },
+  {
+    "id": "learn-the-ropes",
+    "term": "learn the ropes",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to learn how to do a new job or activity",
+    "zh": "摸清门道；学会窍门",
+    "examples": [
+      "It took me a month to learn the ropes at my new café job.",
+      "New interns usually need a few weeks to learn the ropes."
+    ],
+    "cloze": {
+      "text": "New staff spend their first week ___ before working alone.",
+      "answer": "learning the ropes"
+    },
+    "syn": ["get the hang of", "find your feet"],
+    "formality": "casual",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "show someone the ropes = teach them. From sailing: new sailors had to learn which rope did what."
+  },
+  {
+    "id": "rivalry",
+    "term": "rivalry",
+    "kind": "word",
+    "pos": "noun",
+    "def": "a situation where two people or groups compete with each other, often for a long time",
+    "zh": "竞争；较劲",
+    "examples": [
+      "There's a fierce rivalry between the two football clubs.",
+      "Their friendly rivalry pushed both of them to study harder."
+    ],
+    "cloze": {
+      "text": "The ___ between Apple and Samsung has lasted for years.",
+      "answer": "rivalry"
+    },
+    "syn": ["competition", "contest"],
+    "ant": ["cooperation", "partnership"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "rival = a competitor (also a verb and adjective). fierce / bitter / friendly rivalry."
+  },
+  {
+    "id": "cutthroat",
+    "term": "cutthroat",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "very competitive in a ruthless way",
+    "zh": "竞争残酷的；你死我活的",
+    "examples": [
+      "Law school can be a cutthroat environment.",
+      "The startup world is cutthroat; only a few survive."
+    ],
+    "cloze": {
+      "text": "The fashion industry is famously ___.",
+      "answer": "cutthroat"
+    },
+    "syn": ["ruthless", "dog-eat-dog", "fierce"],
+    "ant": ["cooperative", "friendly"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "cutthroat competition, a cutthroat business. Also written cut-throat."
+  },
+  {
+    "id": "rise-to-the-occasion",
+    "term": "rise to the occasion",
+    "kind": "idiom",
+    "pos": "verb phrase",
+    "def": "to do well in a difficult situation, often better than people expected",
+    "zh": "在关键时刻表现出色",
+    "examples": [
+      "She was nervous about the speech, but she managed to rise to the occasion.",
+      "When the captain got injured, the youngest player had to rise to the occasion."
+    ],
+    "cloze": {
+      "text": "Nobody expected much from him, but he ___ in the final.",
+      "answer": "rose to the occasion"
+    },
+    "syn": ["step up", "come through"],
+    "ant": ["crack under pressure", "fall short"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Past: rose to the occasion."
+  },
+  {
+    "id": "utopia",
+    "term": "utopia",
+    "kind": "word",
+    "pos": "noun",
+    "def": "an imaginary perfect society where everyone is happy",
+    "zh": "乌托邦；理想社会",
+    "examples": [
+      "The novel describes a utopia where nobody is poor or sick.",
+      "A city with no traffic? That sounds like utopia."
+    ],
+    "cloze": {
+      "text": "Every political movement promises some kind of ___.",
+      "answer": "utopia"
+    },
+    "syn": ["paradise", "ideal world"],
+    "ant": ["dystopia"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Opposite: dystopia (a frightening, controlled society) → dystopian. Many stories show a utopia with a dark side."
+  },
+  {
+    "id": "complacent",
+    "term": "complacent",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "too satisfied with yourself or your situation, so you stop trying or stop noticing danger",
+    "zh": "自满的；安于现状的",
+    "examples": [
+      "After winning three games, the team got complacent and lost the fourth.",
+      "We can't afford to be complacent about safety."
+    ],
+    "cloze": {
+      "text": "Don’t get ___ just because you passed the first test.",
+      "answer": "complacent"
+    },
+    "syn": ["smug", "self-satisfied"],
+    "ant": ["vigilant", "cautious"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Noun: complacency. Often in warnings: 'We must not become complacent.'"
+  },
+  {
+    "id": "a-sense-of-purpose",
+    "term": "a sense of purpose",
+    "kind": "collocation",
+    "pos": "noun phrase",
+    "def": "the feeling that your life or work has meaning and a goal",
+    "zh": "使命感；目标感",
+    "examples": [
+      "Volunteering gave him a sense of purpose after he retired.",
+      "Without a sense of purpose, even an easy life can feel empty."
+    ],
+    "cloze": {
+      "text": "Her new job gave her a strong ___.",
+      "answer": "sense of purpose"
+    },
+    "syn": ["meaning", "direction", "drive"],
+    "ant": ["aimlessness"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "give someone a sense of purpose; lack a sense of purpose."
+  },
+  {
+    "id": "tedious",
+    "term": "tedious",
+    "kind": "word",
+    "pos": "adjective",
+    "def": "boring and annoying because it goes on too long or is repetitive",
+    "zh": "冗长乏味的",
+    "examples": [
+      "Copying references into the right format is so tedious.",
+      "The meeting was long and tedious."
+    ],
+    "cloze": {
+      "text": "Filling in the same form five times was incredibly ___.",
+      "answer": "tedious"
+    },
+    "syn": ["boring", "monotonous", "dull"],
+    "ant": ["exciting", "interesting"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "An everyday cousin of 'ennui' (also in this deck). Noun: tedium."
+  },
+  {
+    "id": "glean",
+    "term": "glean",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to collect information or knowledge slowly, in small pieces, from different places",
+    "zh": "（一点点地）搜集（信息）",
+    "examples": [
+      "I gleaned a few useful tips from the lecturer's comments.",
+      "Researchers gleaned the data from thousands of old newspapers."
+    ],
+    "cloze": {
+      "text": "From his messages, I managed to ___ that he wasn’t coming.",
+      "answer": "glean"
+    },
+    "syn": ["gather", "pick up"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 2,
+    "note": "Originally: to gather the grain left behind after a harvest. Scythe gives this old farming word a much darker meaning."
+  },
+  {
+    "id": "revive",
+    "term": "revive",
+    "kind": "word",
+    "pos": "verb",
+    "def": "to bring someone or something back to life, health, strength or popularity",
+    "zh": "使复活；使苏醒；复兴",
+    "examples": [
+      "Paramedics managed to revive him at the scene.",
+      "Vinyl records have been revived by a new generation."
+    ],
+    "cloze": {
+      "text": "A strong coffee is the only thing that can ___ me after a night shift.",
+      "answer": "revive"
+    },
+    "syn": ["resuscitate", "restore", "bring back"],
+    "ant": ["kill off"],
+    "formality": "neutral",
+    "tags": ["scythe", "reading"],
+    "level": 1,
+    "note": "Noun: revival (复兴). revive the economy, revive a tradition."
   }
 ]

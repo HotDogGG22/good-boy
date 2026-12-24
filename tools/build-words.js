@@ -70,7 +70,8 @@ for (const file of readdirSync(join(root, 'data')).filter(f => f.endsWith('.json
   }
 }
 
-// Shuffle each deck deterministically, then interleave in proportion to deck size.
+// Shuffle each deck deterministically, put easier words first (level 1 → 3, still mixed
+// within each level), then interleave the decks in proportion to their size.
 const queues = DECKS.map(d => {
   const rand = rng(hash(d));
   const list = [...byDeck[d]];
@@ -78,6 +79,7 @@ const queues = DECKS.map(d => {
     const j = Math.floor(rand() * (i + 1));
     [list[i], list[j]] = [list[j], list[i]];
   }
+  list.sort((a, b) => (a.level ?? 2) - (b.level ?? 2));
   return { d, list, size: list.length, taken: 0 };
 }).filter(q => q.size);
 
